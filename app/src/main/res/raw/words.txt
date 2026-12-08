@@ -1,0 +1,180 @@
+Basics|hallo|hello|Hallo, wie geht’s?
+Basics|danke|thanks|Danke für deine Hilfe.
+Basics|bitte|please / you’re welcome|Einen Kaffee, bitte.
+Basics|ja|yes|Ja, gerne.
+Basics|nein|no|Nein, danke.
+Basics|Entschuldigung|excuse me / sorry|Entschuldigung, wo ist der Bahnhof?
+Basics|verstehen|to understand|Ich verstehe das nicht.
+Basics|sprechen|to speak|Sprichst du Englisch?
+Basics|langsam|slow|Bitte sprechen Sie langsam.
+Basics|haben|to have|Ich habe Zeit.
+Basics|sein|to be|Ich bin müde.
+Basics|heute|today|Heute ist Dienstag.
+Basics|morgen|tomorrow|Bis morgen!
+Basics|links|left|Gehen Sie links.
+Basics|rechts|right|Dann rechts.
+Daily life|das Wasser|water|Ein Glas Wasser, bitte.
+Daily life|das Brot|bread|Das Brot ist frisch.
+Daily life|das Haus|house|Das Haus ist groß.
+Daily life|der Freund|friend|Er ist mein Freund.
+Daily life|der Zug|train|Der Zug ist spät.
+Daily life|die Stadt|city|Die Stadt ist schön.
+Daily life|die Wohnung|apartment|Ich suche eine Wohnung.
+Daily life|wohnen|to live (reside)|Ich wohne in Berlin.
+Daily life|kaufen|to buy|Ich kaufe Brot.
+Daily life|der Preis|price|Was ist der Preis?
+Daily life|das Geld|money|Ich habe kein Geld.
+Daily life|der Schlüssel|key|Wo ist mein Schlüssel?
+Daily life|das Fenster|window|Mach das Fenster auf.
+Daily life|der Hunger|hunger|Ich habe Hunger.
+Daily life|wechseln|to change|Ich wechsle das Geld.
+Daily life|schnell|fast|Er läuft schnell.
+Daily life|die Straße|street|Die Straße ist lang.
+Study & work|studieren|to study|Ich studiere Informatik.
+Study & work|lernen|to learn|Wir lernen Deutsch.
+Study & work|arbeiten|to work|Ich arbeite heute.
+Study & work|die Arbeit|work / job|Die Arbeit macht Spaß.
+Study & work|die Universität|university|Die Universität ist neu.
+Study & work|die Prüfung|exam|Die Prüfung ist morgen.
+Study & work|der Antrag|application|Ich stelle einen Antrag.
+Study & work|das Visum|visa|Ich brauche ein Visum.
+Study & work|der Termin|appointment|Ich habe einen Termin.
+Study & work|die Bewerbung|job / course application|Meine Bewerbung ist fertig.
+Study & work|das Zeugnis|certificate / transcript|Ich brauche mein Zeugnis.
+Study & work|die Vorlesung|lecture|Die Vorlesung beginnt um neun.
+Study & work|das Semester|semester|Das Semester beginnt im Oktober.
+Study & work|die Gebühr|fee|Die Gebühr ist niedrig.
+Study & work|der Lebenslauf|CV / résumé|Ich schicke meinen Lebenslauf.
+Study & work|die Anmeldung|registration|Die Anmeldung dauert zehn Minuten.
+Study & work|das Konto|bank account|Ich öffne ein Konto.
+Study & work|die Versicherung|insurance|Ich brauche eine Versicherung.
+Study & work|der Vertrag|contract|Bitte unterschreiben Sie den Vertrag.
+Food|das Frühstück|breakfast|Ich esse um acht Frühstück.
+Food|das Mittagessen|lunch|Das Mittagessen ist fertig.
+Food|das Abendessen|dinner|Wir kochen das Abendessen.
+Food|der Kaffee|coffee|Ich trinke Kaffee.
+Food|die Milch|milk|Die Milch ist kalt.
+Food|der Apfel|apple|Der Apfel ist rot.
+Food|das Gemüse|vegetables|Ich esse viel Gemüse.
+Food|die Rechnung|bill|Die Rechnung, bitte.
+Food|lecker|tasty|Das ist sehr lecker.
+Food|kochen|to cook|Ich koche gern.
+Food|trinken|to drink|Ich trinke Tee.
+Food|essen|to eat|Wir essen zusammen.
+Travel|der Bahnhof|train station|Der Bahnhof ist nah.
+Travel|der Flughafen|airport|Der Flughafen ist weit.
+Travel|die Fahrkarte|ticket|Ich kaufe eine Fahrkarte.
+Travel|das Gleis|platform|Der Zug fährt auf Gleis fünf.
+Travel|die Haltestelle|bus stop|Die Haltestelle ist hier.
+Travel|der Ausweis|ID card|Haben Sie Ihren Ausweis?
+Travel|der Reisepass|passport|Mein Reisepass ist gültig.
+Travel|das Gepäck|luggage|Mein Gepäck ist schwer.
+Travel|reisen|to travel|Ich reise gern.
+Travel|die Grenze|border|Wir erreichen die Grenze.
+Travel|das Hotel|hotel|Das Hotel ist günstig.
+Travel|abfahren|to depart|Der Zug fährt um zehn ab.
+Travel|ankommen|to arrive|Wir kommen um zwei an.
+Travel|die Verspätung|delay|Der Zug hat Verspätung.
+Travel|geöffnet|open|Das Büro ist geöffnet.
+Travel|geschlossen|closed|Das Geschäft ist geschlossen.
+Verbs|gehen|to go|Ich gehe nach Hause.
+Verbs|kommen|to come|Woher kommst du?
+Verbs|machen|to do / make|Was machst du?
+Verbs|sagen|to say|Was sagst du?
+Verbs|fragen|to ask|Ich frage den Lehrer.
+Verbs|antworten|to answer|Bitte antworten Sie.
+Verbs|geben|to give|Gib mir das Buch.
+Verbs|nehmen|to take|Ich nehme den Bus.
+Verbs|sehen|to see|Ich sehe einen Vogel.
+Verbs|hören|to hear|Hörst du das?
+Verbs|lesen|to read|Ich lese ein Buch.
+Verbs|schreiben|to write|Ich schreibe eine E-Mail.
+Verbs|helfen|to help|Kannst du mir helfen?
+Verbs|brauchen|to need|Ich brauche Hilfe.
+Verbs|wollen|to want|Ich will Deutsch lernen.
+Verbs|können|can / to be able to|Ich kann schwimmen.
+Verbs|müssen|must / have to|Ich muss arbeiten.
+Verbs|warten|to wait|Ich warte auf dich.
+Verbs|finden|to find|Ich finde den Schlüssel nicht.
+Verbs|suchen|to look for|Ich suche meine Tasche.
+Verbs|bleiben|to stay|Ich bleibe hier.
+Verbs|fahren|to drive / go (by vehicle)|Wir fahren nach Berlin.
+Verbs|schlafen|to sleep|Ich schlafe acht Stunden.
+Verbs|spielen|to play|Die Kinder spielen.
+Verbs|bezahlen|to pay|Ich bezahle mit Karte.
+Verbs|öffnen|to open|Bitte öffnen Sie die Tür.
+Verbs|schließen|to close|Ich schließe das Fenster.
+Verbs|denken|to think|Ich denke an dich.
+Verbs|wissen|to know (a fact)|Ich weiß es nicht.
+Verbs|kennen|to know (a person)|Ich kenne ihn.
+Verbs|anrufen|to call (phone)|Ich rufe dich an.
+Verbs|vergessen|to forget|Ich habe es vergessen.
+Family|die Familie|family|Meine Familie ist groß.
+Family|die Mutter|mother|Meine Mutter kocht gern.
+Family|der Vater|father|Mein Vater arbeitet viel.
+Family|der Bruder|brother|Mein Bruder wohnt in Köln.
+Family|die Schwester|sister|Meine Schwester studiert.
+Family|das Kind|child|Das Kind spielt.
+Family|der Mann|man / husband|Der Mann wartet.
+Family|die Frau|woman / wife|Die Frau liest.
+Family|der Lehrer|teacher|Der Lehrer ist nett.
+Family|der Nachbar|neighbor|Mein Nachbar ist freundlich.
+Family|der Chef|boss|Der Chef ist im Büro.
+Family|der Kollege|colleague|Mein Kollege hilft mir.
+Time & numbers|eins|one|Ich habe eins.
+Time & numbers|zwei|two|Zwei Kaffee, bitte.
+Time & numbers|drei|three|Es sind drei Uhr.
+Time & numbers|zehn|ten|Ich warte zehn Minuten.
+Time & numbers|hundert|hundred|Das kostet hundert Euro.
+Time & numbers|tausend|thousand|Tausend Dank!
+Time & numbers|die Woche|week|Die Woche ist lang.
+Time & numbers|der Monat|month|Nächsten Monat reise ich.
+Time & numbers|das Jahr|year|Ein Jahr hat zwölf Monate.
+Time & numbers|die Stunde|hour|Eine Stunde dauert sechzig Minuten.
+Time & numbers|die Minute|minute|Warte bitte eine Minute.
+Time & numbers|der Morgen|morning|Guten Morgen!
+Time & numbers|der Abend|evening|Guten Abend!
+Time & numbers|die Nacht|night|Gute Nacht!
+Time & numbers|gestern|yesterday|Gestern war ich müde.
+Time & numbers|jetzt|now|Ich habe jetzt Zeit.
+Time & numbers|immer|always|Er ist immer pünktlich.
+Time & numbers|nie|never|Ich bin nie zu spät.
+Time & numbers|oft|often|Ich gehe oft spazieren.
+Time & numbers|manchmal|sometimes|Manchmal koche ich.
+Adjectives|gut|good|Das Essen ist gut.
+Adjectives|schlecht|bad|Das Wetter ist schlecht.
+Adjectives|groß|big / tall|Die Stadt ist groß.
+Adjectives|klein|small|Mein Zimmer ist klein.
+Adjectives|neu|new|Ich habe ein neues Handy.
+Adjectives|alt|old|Das Haus ist alt.
+Adjectives|teuer|expensive|Das ist zu teuer.
+Adjectives|billig|cheap|Das Brot ist billig.
+Adjectives|schön|beautiful|Es ist ein schöner Tag.
+Adjectives|schwer|heavy / difficult|Die Prüfung ist schwer.
+Adjectives|leicht|easy / light|Die Aufgabe ist leicht.
+Adjectives|kalt|cold|Heute ist es kalt.
+Adjectives|warm|warm|Das Wasser ist warm.
+Adjectives|müde|tired|Ich bin müde.
+Adjectives|glücklich|happy|Wir sind glücklich.
+Daily life|die Tür|door|Die Tür ist offen.
+Daily life|der Tisch|table|Der Tisch ist groß.
+Daily life|der Stuhl|chair|Der Stuhl ist bequem.
+Daily life|das Bett|bed|Das Bett ist weich.
+Daily life|die Küche|kitchen|Die Küche ist sauber.
+Daily life|das Bad|bathroom|Das Bad ist links.
+Daily life|das Zimmer|room|Das Zimmer kostet 400 Euro.
+Daily life|das Auto|car|Das Auto ist neu.
+Daily life|der Bus|bus|Der Bus kommt gleich.
+Daily life|das Telefon|phone|Mein Telefon klingelt.
+Daily life|die Tasche|bag|Meine Tasche ist schwer.
+Daily life|das Buch|book|Das Buch ist spannend.
+Study & work|das Studium|studies|Das Studium dauert zwei Jahre.
+Study & work|der Studiengang|degree programme|Der Studiengang ist beliebt.
+Study & work|der Masterstudiengang|master's programme|Ich bewerbe mich für einen Masterstudiengang.
+Study & work|die Note|grade|Meine Note ist gut.
+Study & work|das Stipendium|scholarship|Ich beantrage ein Stipendium.
+Study & work|die Bibliothek|library|Die Bibliothek ist offen.
+Study & work|der Abschluss|degree / graduation|Ich habe einen Abschluss in Betriebswirtschaft.
+Study & work|die Frist|deadline|Die Frist endet im Januar.
+Study & work|das Praktikum|internship|Ich mache ein Praktikum.
+Study & work|die Unterlagen|documents|Ich schicke die Unterlagen.
