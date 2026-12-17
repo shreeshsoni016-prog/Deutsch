@@ -37,11 +37,18 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
     )
     private var cat = "All"
     private var idx = 0
-    private var mode = 0 // 0 learn, 1 quiz, 2 saved, 3 dict, 4 grammar
+    private var mode = 0 // 0 learn, 1 quiz, 2 saved, 3 dict, 4 rules, 5 AI
     private var quizType = 0 // 0 meaning, 1 der/die/das, 2 saved only
     private var qN = 0
     private var qScore = 0
     private var dictDir = 0
+
+    // AI Tutor state
+    private var aiMode = 0 // 0 check sentence, 1 roleplay, 2 explain word, 3 quiz me
+    private var aiPrefill = ""
+    private var aiReply = ""
+    private var aiBusy = false
+    private var aiShowKey = false
 
     private val ink = Color.parseColor("#3B2D28")
     private val colDer = Color.parseColor("#1D5B9E") // Blue
@@ -53,7 +60,7 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
         tts = TextToSpeech(this, this)
         root = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
-            setPadding(dp(18), dp(26), dp(18), dp(24))
+            setPadding(dp(16), dp(24), dp(16), dp(24))
         }
         val sv = ScrollView(this).apply {
             isFillViewport = true
@@ -123,8 +130,8 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
 
     private fun row(vararg bs: Button) = LinearLayout(this).apply {
         bs.forEach {
-            it.textSize = 11f
-            it.setPadding(dp(2), dp(8), dp(2), dp(8))
+            it.textSize = 10.5f
+            it.setPadding(dp(1), dp(8), dp(1), dp(8))
             addView(it, LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f))
         }
     }
@@ -146,7 +153,6 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
         }
     }
 
-    // --- Custom dictionary saved words (persisted safely in SharedPreferences) ---
     private fun prefs() = getSharedPreferences("dd_extra", Context.MODE_PRIVATE)
 
     private fun customWords(): List<Word> {
@@ -191,14 +197,16 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
             btn("Quiz") { mode = 1; qN = 0; qScore = 0; render() },
             btn("Saved") { mode = 2; render() },
             btn("Dict") { mode = 3; render() },
-            btn("Rules") { mode = 4; render() }
+            btn("Rules") { mode = 4; render() },
+            btn("AI") { mode = 5; render() }
         ))
         when (mode) {
             0 -> learn()
             1 -> quiz()
             2 -> saved()
             3 -> dictTab()
-            else -> grammarTab()
+            4 -> grammarTab()
+            else -> aiTab()
         }
     }
 
@@ -237,6 +245,13 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
             btn(if (isKnown) "↺ Undo" else "✓ Know it") { Store.toggle(this, "known", w.de); render() },
             btn("Next →") { idx = (idx + 1) % pool().size; render() }
         ))
+        root.addView(btn("✨ Ask AI about \"${w.de}\"") {
+            aiMode = 2
+            aiPrefill = w.de
+            aiReply = ""
+            mode = 5
+            render()
+        })
         root.addView(reminderRow())
     }
 
@@ -331,7 +346,6 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
         root.addView(tv("Question ${qN + 1} of 10", 14f).apply { setPadding(0, dp(16), 0, 0) })
 
         if (quizType == 1) {
-            // der / die / das drill
             val correctArt = articleOf(w.de)!!
             val noun = nounWithoutArticle(w.de)
             root.addView(card {
@@ -359,7 +373,6 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
                 root.addView(b)
             }
         } else {
-            // Meaning or Saved Quiz
             val distractorSource = if (all.size >= 4) all else candidatePool
             val opts = (distractorSource.filter { it.en != w.en }.shuffled().take(3) + w).shuffled()
             root.addView(card {
@@ -501,5 +514,85 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
             addView(tv("• Akkusativ: für, ohne, gegen, um, durch", 14f, false, colDie).apply { gravity = Gravity.START })
             addView(tv("• Dativ: aus, bei, mit, nach, seit, von, zu", 14f, false, colDas).apply { gravity = Gravity.START })
         })
+    }
+
+    private fun aiTab() {
+        val hasKey = AiClient.getKey(this).isNotBlank()
+        if (!hasKey || aiShowKey) {
+            root.addView(card {
+                addView(tv("Gemini API Key (stored privately on your phone)", 14f, true).apply { gravity = Gravity.START })
+                val keyInput = EditText(this@MainActivity).apply {
+                    hint = "Paste AIza... key here"
+                    setText(AiClient.getKey(this@MainActivity))
+                    setSingleLine(true)
+                    setTextColor(ink)
+                }
+                addView(keyInput)
+                addView(btn("Save Key") {
+                    AiClient.setKey(this@MainActivity, keyInput.text.toString())
+                    aiShowKey = false
+                    render()
+                })
+            })
+        } else {
+            root.addView(btn("⚙ Change API Key") { aiShowKey = true; render() })
+        }
+
+        root.addView(row(
+            btn(if (aiMode == 0) "• Check" else "Check") { aiMode = 0; aiPrefill = ""; render() },
+            btn(if (aiMode == 1) "• Chat" else "Chat") { aiMode = 1; aiPrefill = ""; render() },
+            btn(if (aiMode == 2) "• Word" else "Word") { aiMode = 2; render() },
+            btn(if (aiMode == 3) "• Quiz" else "Quiz") { aiMode = 3; aiPrefill = ""; render() }
+        ))
+
+        val input = EditText(this).apply {
+            hint = when (aiMode) {
+                0 -> "Type a German sentence to check..."
+                1 -> "Say something in German (e.g. Einen Kaffee, bitte)"
+                2 -> "Enter a German word to explain..."
+                else -> "Topic (e.g. Akkusativ prepositions, Perfekt)"
+            }
+            if (aiPrefill.isNotBlank()) {
+                setText(aiPrefill)
+                aiPrefill = ""
+            }
+            setTextColor(ink)
+            minLines = 2
+        }
+        root.addView(input)
+
+        val askBtn = btn(if (aiBusy) "Thinking..." else "Ask AI Tutor") {
+            val q = input.text.toString().trim()
+            if (q.isBlank() || aiBusy) return@btn
+            val prompt = when (aiMode) {
+                0 -> "You are a helpful German tutor for an A1-A2 learner. Check this German sentence: \"$q\". Provide: 1) Corrected sentence, 2) Short, simple English explanation of any mistakes (articles, cases, word order, verbs). Keep it brief."
+                1 -> "You are a friendly German conversation partner for an A1-A2 learner. Reply briefly in simple German to: \"$q\". Then add one short line in English correcting any mistake they made (if any)."
+                2 -> "You are a German tutor for an A1-A2 learner. Explain the German word \"$q\" briefly: meaning, article & plural (if noun), 3 short example sentences with English translations, and one quick usage tip."
+                else -> "Create a short 5-question multiple-choice German quiz for an A1-A2 learner about: \"$q\". Show the questions clearly and put the answer key at the very bottom."
+            }
+            aiBusy = true
+            aiReply = "Thinking..."
+            render()
+            AiClient.ask(this, prompt) { res ->
+                runOnUiThread {
+                    aiBusy = false
+                    aiReply = res
+                    render()
+                }
+            }
+        }
+        root.addView(askBtn)
+
+        if (aiReply.isNotBlank()) {
+            root.addView(card {
+                addView(tv(aiReply, 14.5f).apply {
+                    gravity = Gravity.START
+                    setTextIsSelectable(true)
+                })
+                if (!aiBusy && aiReply.isNotBlank()) {
+                    addView(btn("\uD83D\uDD0A Read German aloud") { speak(aiReply.take(250)) })
+                }
+            })
+        }
     }
 }
