@@ -178,3 +178,38 @@ Study & work|der Abschluss|degree / graduation|Ich habe einen Abschluss in Betri
 Study & work|die Frist|deadline|Die Frist endet im Januar.
 Study & work|das Praktikum|internship|Ich mache ein Praktikum.
 Study & work|die Unterlagen|documents|Ich schicke die Unterlagen.
+Verbs|aufstehen|to get up (sep.)|Ich stehe jeden Tag um sieben Uhr auf.
+Verbs|einkaufen|to shop (sep.)|Wir kaufen am Samstag zusammen ein.
+Verbs|aufräumen|to tidy up (sep.)|Ich räume mein Zimmer auf.
+Verbs|mitbringen|to bring along (sep.)|Bringst du etwas zu essen mit?
+Verbs|fernsehen|to watch TV (sep.)|Abends sehe ich gern fern.
+Verbs|umziehen|to move house (sep.)|Wir ziehen nächsten Monat um.
+Verbs|zurückkommen|to come back (sep.)|Wann kommst du zurück?
+Verbs|einladen|to invite (sep.)|Ich lade meine Freunde zum Essen ein.
+Verbs|vorstellen|to introduce (sep.)|Darf ich mich kurz vorstellen?
+Verbs|anfangen|to start / begin (sep.)|Der Kurs fängt um neun Uhr an.
+Verbs|aufhören|to stop / finish (sep.)|Der Regen hört endlich auf.
+Verbs|ausfüllen|to fill out (sep.)|Bitte füllen Sie dieses Formular aus.
+Basics|für (+ Akk)|for|Das Geschenk ist für dich.
+Basics|ohne (+ Akk)|without|Ich trinke Kaffee ohne Zucker.
+Basics|mit (+ Dat)|with|Ich fahre mit dem Bus zur Arbeit.
+Basics|nach (+ Dat)|after / to (cities)|Nach dem Unterricht gehe ich nach Hause.
+Basics|seit (+ Dat)|since / for|Ich lerne seit zwei Monaten Deutsch.
+Basics|bei (+ Dat)|at / near|Ich bin bei meinem Freund.
+Basics|aus (+ Dat)|from / out of|Ich komme aus Indien.
+Basics|von (+ Dat)|from / of|Das ist ein Buch von meinem Bruder.
+Basics|zu (+ Dat)|to|Ich gehe zum Bahnhof.
+Verbs|gegangen|gone (Partizip II)|Ich bin gestern ins Kino gegangen.
+Verbs|gekommen|come (Partizip II)|Sie ist pünktlich gekommen.
+Verbs|gegessen|eaten (Partizip II)|Hast du schon gegessen?
+Verbs|getrunken|drunk (Partizip II)|Ich habe einen Kaffee getrunken.
+Verbs|geschrieben|written (Partizip II)|Ich habe dir eine E-Mail geschrieben.
+Verbs|gelesen|read (Partizip II)|Hast du das Buch gelesen?
+Verbs|geschlafen|slept (Partizip II)|Ich habe gut geschlafen.
+Verbs|gesehen|seen (Partizip II)|Ich habe ihn heute gesehen.
+Verbs|getroffen|met (Partizip II)|Wir haben uns im Café getroffen.
+Daily life|die Umzug|move / relocation|Der Umzug war sehr anstrengend.
+Daily life|die Nachbarschaft|neighborhood|Die Nachbarschaft ist sehr ruhig.
+Daily life|der Terminkalender|calendar / planner|Ich schaue in meinen Terminkalender.
+Study & work|die Aufgabe|task / exercise|Die Aufgabe ist für morgen.
+Study & work|das Wörterbuch|dictionary|Ich benutze ein Wörterbuch.
