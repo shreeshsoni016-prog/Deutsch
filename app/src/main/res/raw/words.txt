@@ -208,7 +208,7 @@ Verbs|gelesen|read (Partizip II)|Hast du das Buch gelesen?
 Verbs|geschlafen|slept (Partizip II)|Ich habe gut geschlafen.
 Verbs|gesehen|seen (Partizip II)|Ich habe ihn heute gesehen.
 Verbs|getroffen|met (Partizip II)|Wir haben uns im Café getroffen.
-Daily life|die Umzug|move / relocation|Der Umzug war sehr anstrengend.
+Daily life|der Umzug|move / relocation|Der Umzug war sehr anstrengend.
 Daily life|die Nachbarschaft|neighborhood|Die Nachbarschaft ist sehr ruhig.
 Daily life|der Terminkalender|calendar / planner|Ich schaue in meinen Terminkalender.
 Study & work|die Aufgabe|task / exercise|Die Aufgabe ist für morgen.
