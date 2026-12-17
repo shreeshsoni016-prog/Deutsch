@@ -3,6 +3,7 @@ package com.dailydeutsch
 import android.Manifest
 import android.app.Activity
 import android.app.TimePickerDialog
+import android.content.Context
 import android.graphics.Color
 import android.graphics.Typeface
 import android.graphics.drawable.GradientDrawable
@@ -11,12 +12,12 @@ import android.os.Bundle
 import android.speech.tts.TextToSpeech
 import android.text.Editable
 import android.text.TextWatcher
-import android.widget.EditText
 import android.view.Gravity
 import android.view.View
 import android.widget.AdapterView
 import android.widget.ArrayAdapter
 import android.widget.Button
+import android.widget.EditText
 import android.widget.LinearLayout
 import android.widget.ScrollView
 import android.widget.Spinner
@@ -30,21 +31,29 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
 
     private lateinit var tts: TextToSpeech
     private lateinit var root: LinearLayout
-    private val cats = listOf("All", "Basics", "Daily life", "Study & work", "Food", "Travel", "Verbs", "Family", "Time & numbers", "Adjectives")
+    private val cats = listOf(
+        "All", "Basics", "Daily life", "Study & work", "Food",
+        "Travel", "Verbs", "Family", "Time & numbers", "Adjectives"
+    )
     private var cat = "All"
     private var idx = 0
-    private var mode = 0 // 0 learn, 1 quiz, 2 saved
+    private var mode = 0 // 0 learn, 1 quiz, 2 saved, 3 dict, 4 grammar
+    private var quizType = 0 // 0 meaning, 1 der/die/das, 2 saved only
     private var qN = 0
     private var qScore = 0
     private var dictDir = 0
+
     private val ink = Color.parseColor("#3B2D28")
+    private val colDer = Color.parseColor("#1D5B9E") // Blue
+    private val colDie = Color.parseColor("#B5332A") // Red
+    private val colDas = Color.parseColor("#2A7B4C") // Green
 
     override fun onCreate(b: Bundle?) {
         super.onCreate(b)
         tts = TextToSpeech(this, this)
         root = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
-            setPadding(dp(20), dp(28), dp(20), dp(24))
+            setPadding(dp(18), dp(26), dp(18), dp(24))
         }
         val sv = ScrollView(this).apply {
             isFillViewport = true
@@ -74,10 +83,34 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
 
     private fun dp(v: Int) = (v * resources.displayMetrics.density).toInt()
 
-    private fun tv(t: String, size: Float, bold: Boolean = false) = TextView(this).apply {
+    private fun articleColor(word: String): Int {
+        val low = word.trim().lowercase()
+        return when {
+            low.startsWith("der ") -> colDer
+            low.startsWith("die ") -> colDie
+            low.startsWith("das ") -> colDas
+            else -> ink
+        }
+    }
+
+    private fun articleOf(word: String): String? {
+        val low = word.trim().lowercase()
+        return when {
+            low.startsWith("der ") -> "der"
+            low.startsWith("die ") -> "die"
+            low.startsWith("das ") -> "das"
+            else -> null
+        }
+    }
+
+    private fun nounWithoutArticle(word: String): String {
+        return word.trim().substringAfter(" ", word.trim())
+    }
+
+    private fun tv(t: String, size: Float, bold: Boolean = false, color: Int = ink) = TextView(this).apply {
         text = t
         textSize = size
-        setTextColor(ink)
+        setTextColor(color)
         gravity = Gravity.CENTER
         if (bold) setTypeface(null, Typeface.BOLD)
     }
@@ -90,13 +123,59 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
 
     private fun row(vararg bs: Button) = LinearLayout(this).apply {
         bs.forEach {
-            it.textSize = 12f
+            it.textSize = 11f
+            it.setPadding(dp(2), dp(8), dp(2), dp(8))
             addView(it, LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f))
         }
     }
 
+    private fun card(content: LinearLayout.() -> Unit): LinearLayout {
+        return LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            setPadding(dp(14), dp(14), dp(14), dp(14))
+            background = GradientDrawable().apply {
+                setColor(Color.parseColor("#55FFFFFF"))
+                cornerRadius = dp(12).toFloat()
+            }
+            val lp = LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT,
+                LinearLayout.LayoutParams.WRAP_CONTENT
+            ).apply { setMargins(0, dp(8), 0, dp(8)) }
+            layoutParams = lp
+            content()
+        }
+    }
+
+    // --- Custom dictionary saved words (persisted safely in SharedPreferences) ---
+    private fun prefs() = getSharedPreferences("dd_extra", Context.MODE_PRIVATE)
+
+    private fun customWords(): List<Word> {
+        val raw = prefs().getStringSet("custom_words", emptySet()) ?: emptySet()
+        return raw.mapNotNull { line ->
+            val parts = line.split("|||")
+            if (parts.size >= 2) Word("Saved (Dict)", parts[0], parts[1], "") else null
+        }
+    }
+
+    private fun addCustomWord(de: String, en: String) {
+        val cur = (prefs().getStringSet("custom_words", emptySet()) ?: emptySet()).toMutableSet()
+        cur.add("${de.trim()}|||${en.trim()}")
+        prefs().edit().putStringSet("custom_words", cur).apply()
+        if (de.trim() !in Store.set(this, "saved")) {
+            Store.toggle(this, "saved", de.trim())
+        }
+    }
+
+    private fun removeCustomWord(de: String) {
+        val cur = (prefs().getStringSet("custom_words", emptySet()) ?: emptySet()).toMutableSet()
+        cur.removeAll { it.startsWith("${de.trim()}|||") }
+        prefs().edit().putStringSet("custom_words", cur).apply()
+    }
+
+    private fun allWords(): List<Word> = Words.all(this) + customWords()
+
     private fun pool(): List<Word> {
-        val base = Words.all(this).filter { cat == "All" || it.cat == cat }
+        val base = allWords().filter { cat == "All" || it.cat == cat }
         val known = Store.set(this, "known")
         val unknown = base.filter { it.de !in known }
         return if (unknown.size >= 5) unknown else base
@@ -105,32 +184,55 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
     private fun render() {
         root.removeAllViews()
         val known = Store.set(this, "known").size
-        root.addView(tv("\uD83D\uDD25 ${Store.streak(this)} day streak · $known/${Words.all(this).size} learned", 14f))
+        val total = allWords().size
+        root.addView(tv("\uD83D\uDD25 ${Store.streak(this)} day streak · $known/$total learned", 13f))
         root.addView(row(
             btn("Learn") { mode = 0; render() },
             btn("Quiz") { mode = 1; qN = 0; qScore = 0; render() },
             btn("Saved") { mode = 2; render() },
-            btn("Dict") { mode = 3; render() }
+            btn("Dict") { mode = 3; render() },
+            btn("Rules") { mode = 4; render() }
         ))
         when (mode) {
             0 -> learn()
             1 -> quiz()
             2 -> saved()
-            else -> dictTab()
+            3 -> dictTab()
+            else -> grammarTab()
         }
     }
 
     private fun learn() {
         val p = pool()
+        if (p.isEmpty()) {
+            root.addView(tv("No words in this category.", 16f).apply { setPadding(0, dp(30), 0, 0) })
+            return
+        }
         val w = p[idx % p.size]
         root.addView(categoryPicker())
-        root.addView(tv(w.de, 38f, true).apply { setPadding(0, dp(28), 0, dp(4)) })
-        root.addView(tv(w.en, 20f))
-        root.addView(tv(w.ex, 16f).apply { setPadding(0, dp(8), 0, dp(20)) })
+        root.addView(card {
+            val a = articleOf(w.de)
+            if (a != null) {
+                addView(tv(
+                    when (a) {
+                        "der" -> "MASCULINE (der)"
+                        "die" -> "FEMININE (die)"
+                        else -> "NEUTER (das)"
+                    },
+                    11f, true, articleColor(w.de)
+                ))
+            }
+            addView(tv(w.de, 36f, true, articleColor(w.de)).apply { setPadding(0, dp(10), 0, dp(4)) })
+            addView(tv(w.en, 20f))
+            if (w.ex.isNotBlank()) {
+                addView(tv(w.ex, 15f).apply { setPadding(0, dp(10), 0, dp(6)) })
+            }
+        })
+
         val isSaved = w.de in Store.set(this, "saved")
         val isKnown = w.de in Store.set(this, "known")
         root.addView(row(
-            btn("\uD83D\uDD0A") { speak(w.de + ". " + w.ex) },
+            btn("\uD83D\uDD0A Speak") { speak(w.de + (if (w.ex.isNotBlank()) ". " + w.ex else "")) },
             btn(if (isSaved) "★ Saved" else "☆ Save") { Store.toggle(this, "saved", w.de); render() },
             btn(if (isKnown) "↺ Undo" else "✓ Know it") { Store.toggle(this, "known", w.de); render() },
             btn("Next →") { idx = (idx + 1) % pool().size; render() }
@@ -140,7 +242,7 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
 
     private fun categoryPicker(): View = Spinner(this).apply {
         adapter = ArrayAdapter(this@MainActivity, android.R.layout.simple_spinner_dropdown_item, cats)
-        setSelection(cats.indexOf(cat))
+        setSelection(cats.indexOf(cat).coerceAtLeast(0))
         onItemSelectedListener = object : AdapterView.OnItemSelectedListener {
             override fun onItemSelected(parent: AdapterView<*>?, v: View?, pos: Int, id: Long) {
                 if (cats[pos] != cat) { cat = cats[pos]; idx = 0; render() }
@@ -153,7 +255,7 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
         val a = this
         val box = LinearLayout(a).apply {
             orientation = LinearLayout.VERTICAL
-            setPadding(0, dp(30), 0, 0)
+            setPadding(0, dp(24), 0, 0)
         }
         val sw = Switch(a).apply {
             text = "Daily word notification at ${Store.hour(a)}:00"
@@ -188,39 +290,109 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
     }
 
     private fun quiz() {
+        root.addView(row(
+            btn(if (quizType == 0) "• Meaning" else "Meaning") { quizType = 0; qN = 0; qScore = 0; render() },
+            btn(if (quizType == 1) "• der/die/das" else "der/die/das") { quizType = 1; qN = 0; qScore = 0; render() },
+            btn(if (quizType == 2) "• Saved" else "Saved") { quizType = 2; qN = 0; qScore = 0; render() }
+        ))
+
         if (qN >= 10) {
-            root.addView(tv("Score: $qScore / 10", 32f, true).apply { setPadding(0, dp(40), 0, dp(20)) })
+            root.addView(card {
+                addView(tv("Score: $qScore / 10", 32f, true).apply { setPadding(0, dp(24), 0, dp(12)) })
+                addView(tv(
+                    when {
+                        qScore >= 9 -> "Ausgezeichnet! 🎉"
+                        qScore >= 7 -> "Sehr gut! Keep going."
+                        else -> "Good practice—try again!"
+                    }, 16f
+                ).apply { setPadding(0, 0, 0, dp(16)) })
+            })
             root.addView(btn("Play again") { qN = 0; qScore = 0; render() })
             return
         }
-        val w = pool().random()
-        val opts = (Words.all(this).filter { it.en != w.en }.shuffled().take(3) + w).shuffled()
-        root.addView(tv("Question ${qN + 1} of 10", 14f).apply { setPadding(0, dp(24), 0, 0) })
-        root.addView(tv(w.de, 34f, true).apply { setPadding(0, dp(8), 0, dp(8)) })
-        root.addView(btn("\uD83D\uDD0A") { speak(w.de) })
-        val bs = mutableListOf<Button>()
-        var answered = false
-        opts.forEach { o ->
-            val b = btn(o.en) {}
-            b.setOnClickListener {
-                if (answered) return@setOnClickListener
-                answered = true
-                if (o == w) qScore++
-                bs.forEach { x ->
-                    if (x.text.toString() == w.en) x.setBackgroundColor(Color.parseColor("#2E9E5B"))
-                    else if (x === b) x.setBackgroundColor(Color.parseColor("#D64545"))
+
+        val all = allWords()
+        val candidatePool = when (quizType) {
+            1 -> all.filter { articleOf(it.de) != null }
+            2 -> all.filter { it.de in Store.set(this, "saved") }
+            else -> pool()
+        }
+
+        if (candidatePool.isEmpty()) {
+            root.addView(tv(
+                if (quizType == 2) "Save a few words first to use Saved Quiz."
+                else "No words available for this quiz mode.",
+                16f
+            ).apply { setPadding(0, dp(32), 0, 0) })
+            return
+        }
+
+        val w = candidatePool.random()
+        root.addView(tv("Question ${qN + 1} of 10", 14f).apply { setPadding(0, dp(16), 0, 0) })
+
+        if (quizType == 1) {
+            // der / die / das drill
+            val correctArt = articleOf(w.de)!!
+            val noun = nounWithoutArticle(w.de)
+            root.addView(card {
+                addView(tv("___ $noun", 34f, true).apply { setPadding(0, dp(12), 0, dp(4)) })
+                addView(tv(w.en, 16f).apply { setPadding(0, 0, 0, dp(8)) })
+            })
+            val arts = listOf("der" to colDer, "die" to colDie, "das" to colDas)
+            val bs = mutableListOf<Button>()
+            var answered = false
+            arts.forEach { (art, col) ->
+                val b = btn(art) {}
+                b.setOnClickListener {
+                    if (answered) return@setOnClickListener
+                    answered = true
+                    if (art == correctArt) qScore++
+                    bs.forEach { x ->
+                        if (x.text.toString() == correctArt) x.setBackgroundColor(col)
+                        else if (x === b) x.setBackgroundColor(Color.parseColor("#888888"))
+                    }
+                    speak("$correctArt $noun")
+                    qN++
+                    root.addView(btn(if (qN >= 10) "See score" else "Next →") { render() })
                 }
-                qN++
-                root.addView(btn(if (qN >= 10) "See score" else "Next") { render() })
+                bs.add(b)
+                root.addView(b)
             }
-            bs.add(b)
-            root.addView(b)
+        } else {
+            // Meaning or Saved Quiz
+            val distractorSource = if (all.size >= 4) all else candidatePool
+            val opts = (distractorSource.filter { it.en != w.en }.shuffled().take(3) + w).shuffled()
+            root.addView(card {
+                addView(tv(w.de, 34f, true, articleColor(w.de)).apply { setPadding(0, dp(12), 0, dp(6)) })
+            })
+            root.addView(btn("\uD83D\uDD0A Listen") { speak(w.de) })
+            val bs = mutableListOf<Button>()
+            var answered = false
+            opts.forEach { o ->
+                val b = btn(o.en) {}
+                b.setOnClickListener {
+                    if (answered) return@setOnClickListener
+                    answered = true
+                    if (o == w) qScore++
+                    bs.forEach { x ->
+                        if (x.text.toString() == w.en) x.setBackgroundColor(Color.parseColor("#2E9E5B"))
+                        else if (x === b) x.setBackgroundColor(Color.parseColor("#D64545"))
+                    }
+                    qN++
+                    root.addView(btn(if (qN >= 10) "See score" else "Next →") { render() })
+                }
+                bs.add(b)
+                root.addView(b)
+            }
         }
     }
 
     private fun dictTab() {
         if (!DictDb.available(this)) {
-            root.addView(tv("The full dictionary is not included in this build. Build the app with the GitHub workflow described in the README to include it.", 15f).apply { setPadding(0, dp(40), 0, 0) })
+            root.addView(tv(
+                "The full dictionary is not included in this build. Build the app with the GitHub workflow described in the README to include it.",
+                15f
+            ).apply { setPadding(0, dp(40), 0, 0) })
             return
         }
         val toggle = btn(if (dictDir == 0) "German → English (tap to switch)" else "English → German (tap to switch)") {
@@ -246,13 +418,23 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
             if (hits.isEmpty() && q.isNotBlank()) results.addView(tv("No results", 14f))
             hits.forEach { h ->
                 val box = LinearLayout(this).apply {
-                    orientation = LinearLayout.VERTICAL
-                    setPadding(0, dp(8), 0, dp(8))
+                    orientation = LinearLayout.HORIZONTAL
+                    gravity = Gravity.CENTER_VERTICAL
+                    setPadding(0, dp(6), 0, dp(6))
                 }
-                val t = tv(h.word, 18f, true).apply { gravity = Gravity.START }
+                val textCol = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+                val t = tv(h.word, 17f, true, articleColor(h.word)).apply { gravity = Gravity.START }
                 if (dictDir == 0) t.setOnClickListener { speak(h.word) }
-                box.addView(t)
-                box.addView(tv(h.meaning, 14f).apply { gravity = Gravity.START })
+                textCol.addView(t)
+                textCol.addView(tv(h.meaning, 13f).apply { gravity = Gravity.START })
+
+                val saveBtn = btn("+ Save") {
+                    if (dictDir == 0) addCustomWord(h.word, h.meaning)
+                    else addCustomWord(h.meaning, h.word)
+                }.apply { textSize = 11f }
+
+                box.addView(textCol, LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f))
+                box.addView(saveBtn)
                 results.addView(box)
             }
         }
@@ -270,16 +452,54 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
 
     private fun saved() {
         val s = Store.set(this, "saved")
-        if (s.isEmpty()) root.addView(tv("No saved words yet.", 16f).apply { setPadding(0, dp(40), 0, 0) })
-        Words.all(this).filter { it.de in s }.forEach { w ->
-            val r = LinearLayout(this).apply { gravity = Gravity.CENTER_VERTICAL }
+        val savedList = allWords().filter { it.de in s }
+        if (savedList.isEmpty()) {
+            root.addView(tv("No saved words yet. Star words in Learn or tap + Save in Dict!", 15f).apply {
+                setPadding(0, dp(40), 0, 0)
+            })
+            return
+        }
+        savedList.forEach { w ->
+            val r = LinearLayout(this).apply {
+                gravity = Gravity.CENTER_VERTICAL
+                setPadding(0, dp(4), 0, dp(4))
+            }
             r.addView(
-                tv(w.de + " — " + w.en, 16f).apply { gravity = Gravity.START },
+                tv("${w.de} — ${w.en}", 15f, false, articleColor(w.de)).apply { gravity = Gravity.START },
                 LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
             )
             r.addView(btn("\uD83D\uDD0A") { speak(w.de) })
-            r.addView(btn("✕") { Store.toggle(this, "saved", w.de); render() })
+            r.addView(btn("✕") {
+                Store.toggle(this, "saved", w.de)
+                removeCustomWord(w.de)
+                render()
+            })
             root.addView(r)
         }
+    }
+
+    private fun grammarTab() {
+        root.addView(card {
+            addView(tv("Articles: der / die / das", 18f, true).apply { gravity = Gravity.START })
+            addView(tv("• Nominativ (subject): der | die | das | die (pl)", 14f, false, colDer).apply { gravity = Gravity.START })
+            addView(tv("• Akkusativ (direct obj): den | die | das | die (pl)", 14f, false, colDie).apply { gravity = Gravity.START })
+            addView(tv("• Dativ (indirect obj): dem | der | dem | den+n (pl)", 14f, false, colDas).apply { gravity = Gravity.START })
+        })
+        root.addView(card {
+            addView(tv("Present Tense Verb Endings", 18f, true).apply { gravity = Gravity.START })
+            addView(tv("ich → -e   |   du → -st   |   er/sie/es → -t", 14f).apply { gravity = Gravity.START })
+            addView(tv("wir → -en  |   ihr → -t   |   sie/Sie → -en", 14f).apply { gravity = Gravity.START })
+        })
+        root.addView(card {
+            addView(tv("Word Order Cheat Sheet", 18f, true).apply { gravity = Gravity.START })
+            addView(tv("• Normal sentence: Verb is in position 2.", 14f).apply { gravity = Gravity.START })
+            addView(tv("• With modal verb (können/müssen): Modal in pos 2, infinitive at the very end.", 14f).apply { gravity = Gravity.START })
+            addView(tv("• With weil / dass / wenn: Conjugated verb goes to the very end.", 14f).apply { gravity = Gravity.START })
+        })
+        root.addView(card {
+            addView(tv("Common Prepositions", 18f, true).apply { gravity = Gravity.START })
+            addView(tv("• Akkusativ: für, ohne, gegen, um, durch", 14f, false, colDie).apply { gravity = Gravity.START })
+            addView(tv("• Dativ: aus, bei, mit, nach, seit, von, zu", 14f, false, colDas).apply { gravity = Gravity.START })
+        })
     }
 }
