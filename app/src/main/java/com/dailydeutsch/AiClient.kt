@@ -12,7 +12,7 @@ import java.net.URL
 object AiClient {
     private const val PREFS = "dd_ai"
     private const val KEY_API = "gemini_api_key"
-    private const val MODEL = "gemini-2.0-flash"
+    private const val MODEL = "gemini-3.8-flash"
 
     fun getKey(c: Context): String {
         return c.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
