@@ -36,19 +36,25 @@ object AiClient {
                 val conn = (url.openConnection() as HttpURLConnection).apply {
                     requestMethod = "POST"
                     setRequestProperty("Content-Type", "application/json")
-                    connectTimeout = 15000
-                    readTimeout = 25000
+                    connectTimeout = 10000
+                    readTimeout = 15000
                     doOutput = true
                 }
-                val body = JSONObject().put(
-                    "contents", JSONArray().put(
-                        JSONObject().put(
-                            "parts", JSONArray().put(
-                                JSONObject().put("text", prompt)
+                val body = JSONObject()
+                    .put(
+                        "contents", JSONArray().put(
+                            JSONObject().put(
+                                "parts", JSONArray().put(
+                                    JSONObject().put("text", prompt)
+                                )
                             )
                         )
                     )
-                )
+                    .put(
+                        "generationConfig", JSONObject()
+                            .put("temperature", 0.4)
+                            .put("maxOutputTokens", 300)
+                    )
                 OutputStreamWriter(conn.outputStream).use { it.write(body.toString()) }
 
                 val stream = if (conn.responseCode in 200..299) conn.inputStream else conn.errorStream
