@@ -1,5 +1,7 @@
 package com.dailydeutsch
-
+import android.content.ClipData
+import android.content.ClipboardManager
+import android.widget.Toast
 import android.Manifest
 import android.app.Activity
 import android.app.TimePickerDialog
@@ -285,7 +287,40 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
         cur.removeAll { it.contains("|||${de.trim()}|||") || it.startsWith("${de.trim()}|||") }
         prefs().edit().putStringSet("custom_words", cur).apply()
     }
+private fun exportProgress(): String {
+        val sb = StringBuilder()
+        sb.appendLine("DD_BACKUP_V1")
+        sb.appendLine("STREAK=${Store.streak(this)}")
+        sb.appendLine("KNOWN=${Store.set(this, "known").joinToString(";;")}")
+        sb.appendLine("SAVED=${Store.set(this, "saved").joinToString(";;")}")
+        sb.appendLine("MISTAKES=${mistakes().joinToString(";;")}")
+        val custom = prefs().getStringSet("custom_words", emptySet()) ?: emptySet()
+        sb.appendLine("CUSTOM=${custom.joinToString("@@")}")
+        return sb.toString()
+    }
 
+    private fun importProgress(raw: String): Boolean {
+        if (!raw.startsWith("DD_BACKUP_V1")) return false
+        val lines = raw.lines().associate { line ->
+            val idx = line.indexOf('=')
+            if (idx > 0) line.substring(0, idx) to line.substring(idx + 1) else line to ""
+        }
+        val knownSet = lines["KNOWN"]?.split(";;")?.filter { it.isNotBlank() }?.toSet() ?: emptySet()
+        val savedSet = lines["SAVED"]?.split(";;")?.filter { it.isNotBlank() }?.toSet() ?: emptySet()
+        val mistakeSet = lines["MISTAKES"]?.split(";;")?.filter { it.isNotBlank() }?.toSet() ?: emptySet()
+        val customSet = lines["CUSTOM"]?.split("@@")?.filter { it.isNotBlank() }?.toSet() ?: emptySet()
+
+        prefs().edit()
+            .putStringSet("mistakes", mistakeSet)
+            .putStringSet("custom_words", customSet)
+            .apply()
+        val storePrefs = getSharedPreferences("dd", Context.MODE_PRIVATE)
+        storePrefs.edit()
+            .putStringSet("known", knownSet)
+            .putStringSet("saved", savedSet)
+            .apply()
+        return true
+    }
     private fun allWords(): List<Word> = Words.all(this) + customWords()
 
     private fun pool(): List<Word> {
@@ -731,7 +766,30 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
         }.start()
     }
 
-    private fun saved() {
+   private fun saved() {
+        // Backup & Restore Card
+        root.addView(card {
+            addView(tv("Backup & Restore Progress", 14.5f, true, ink).apply { gravity = Gravity.START })
+            addView(row(
+                styledBtn("Copy Backup", active = true) {
+                    val cm = getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
+                    cm.setPrimaryClip(ClipData.newPlainText("DailyDeutschBackup", exportProgress()))
+                    Toast.makeText(this@MainActivity, "Backup copied to clipboard!", Toast.LENGTH_SHORT).show()
+                },
+                styledBtn("Restore Backup") {
+                    val cm = getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
+                    val clip = cm.primaryClip?.getItemAt(0)?.text?.toString().orEmpty()
+                    val ok = importProgress(clip)
+                    Toast.makeText(
+                        this@MainActivity,
+                        if (ok) "Progress restored!" else "No valid backup found in clipboard.",
+                        Toast.LENGTH_SHORT
+                    ).show()
+                    if (ok) render()
+                }
+            ))
+        })
+
         val s = Store.set(this, "saved")
         val savedList = allWords().filter { it.de in s }
         if (savedList.isEmpty()) {
@@ -787,7 +845,7 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
         })
     }
 
-    private fun aiTab() {
+   private fun aiTab() {
         val hasKey = AiClient.getKey(this).isNotBlank()
         if (!hasKey || aiShowKey) {
             root.addView(card {
@@ -818,16 +876,44 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
             styledBtn("Verb", active = aiMode == 5) { aiMode = 5; aiPrefill = ""; render() }
         ))
 
-        if (aiMode == 1 && chatHistory.isNotEmpty()) {
-            root.addView(card {
-                chatHistory.takeLast(6).forEach { (who, msg) ->
-                    addView(tv(
-                        "$who: $msg", 13.5f, who == "You", if (who == "You") accent else ink
-                    ).apply { gravity = Gravity.START; setPadding(0, dp(3), 0, dp(3)) })
-                }
-                addView(styledBtn("Clear chat") { chatHistory.clear(); aiReply = ""; render() })
-            })
+        val chatBox = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+        val replyBox = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+
+        fun refreshChat() {
+            chatBox.removeAllViews()
+            if (aiMode == 1 && chatHistory.isNotEmpty()) {
+                chatBox.addView(card {
+                    chatHistory.takeLast(8).forEach { (who, msg) ->
+                        addView(tv(
+                            "$who: $msg", 13.5f, who == "You", if (who == "You") accent else ink
+                        ).apply { gravity = Gravity.START; setPadding(0, dp(3), 0, dp(3)) })
+                    }
+                    addView(styledBtn("Clear chat") {
+                        chatHistory.clear()
+                        aiReply = ""
+                        refreshChat()
+                    })
+                })
+            }
         }
+
+        fun refreshReply() {
+            replyBox.removeAllViews()
+            if (aiReply.isNotBlank() && aiMode != 1) {
+                replyBox.addView(card {
+                    addView(tv(aiReply, 14.5f, false, ink).apply {
+                        gravity = Gravity.START
+                        setTextIsSelectable(true)
+                    })
+                    if (!aiBusy) {
+                        addView(styledBtn("\uD83D\uDD0A Read aloud", active = true) { speak(aiReply.take(250)) })
+                    }
+                })
+            }
+        }
+
+        refreshChat()
+        root.addView(chatBox)
 
         val input = inputBox(
             when (aiMode) {
@@ -846,16 +932,16 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
         }
         root.addView(input)
 
-        val btnLabel = when {
-            aiBusy -> "Thinking..."
-            aiMode == 4 -> "Generate & Save 10 Words"
-            aiMode == 5 -> "Conjugate Verb"
+        val defaultBtnLabel = when (aiMode) {
+            4 -> "Generate & Save 10 Words"
+            5 -> "Conjugate Verb"
             else -> "Ask AI Tutor"
         }
 
-        root.addView(styledBtn(btnLabel, primary = true) {
+        val submitBtn = styledBtn(if (aiBusy) "Thinking..." else defaultBtnLabel, primary = true) {}
+        submitBtn.setOnClickListener {
             val q = input.text.toString().trim()
-            if (q.isBlank() || aiBusy) return@styledBtn
+            if (q.isBlank() || aiBusy) return@setOnClickListener
             val prompt = when (aiMode) {
                 0 -> "A1-A2 German tutor. Be very brief (max 4 short lines). Check: \"$q\". Give: 1) Corrected sentence, 2) Short English reason."
                 1 -> {
@@ -867,16 +953,23 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
                 4 -> "Generate 10 useful A1-A2 German words for the topic \"$q\". Format STRICTLY one per line as: GermanWithArticle|English|ShortGermanExample. No numbering, no extra text."
                 else -> "A1-A2 German verb helper for \"$q\". Show: Präsens (ich/du/er/wir/ihr/sie), Präteritum (ich/er), Perfekt (with haben or sein). Keep it compact."
             }
-            if (aiMode == 1) chatHistory.add("You" to q)
+            if (aiMode == 1) {
+                chatHistory.add("You" to q)
+                input.setText("")
+                refreshChat()
+            }
             aiBusy = true
+            submitBtn.text = "Thinking..."
             aiReply = "Thinking..."
-            render()
+            refreshReply()
             AiClient.ask(this, prompt) { res ->
                 runOnUiThread {
                     aiBusy = false
+                    submitBtn.text = defaultBtnLabel
                     if (aiMode == 1) {
                         chatHistory.add("AI" to res)
                         aiReply = res
+                        refreshChat()
                     } else if (aiMode == 4) {
                         var added = 0
                         res.lines().forEach { line ->
@@ -887,24 +980,16 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
                             }
                         }
                         aiReply = if (added > 0) "Saved $added new words to \"AI Pack\" in your Learn tab!\n\n$res" else res
+                        refreshReply()
                     } else {
                         aiReply = res
+                        refreshReply()
                     }
-                    render()
                 }
             }
-        })
-
-        if (aiReply.isNotBlank() && aiMode != 1) {
-            root.addView(card {
-                addView(tv(aiReply, 14.5f, false, ink).apply {
-                    gravity = Gravity.START
-                    setTextIsSelectable(true)
-                })
-                if (!aiBusy) {
-                    addView(styledBtn("\uD83D\uDD0A Read aloud", active = true) { speak(aiReply.take(250)) })
-                }
-            })
         }
+        root.addView(submitBtn)
+        refreshReply()
+        root.addView(replyBox)
     }
 }
