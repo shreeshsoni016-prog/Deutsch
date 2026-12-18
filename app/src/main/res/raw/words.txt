@@ -1,215 +1,2580 @@
-Basics|hallo|hello|Hallo, wie geht’s?
-Basics|danke|thanks|Danke für deine Hilfe.
+Basics|abends|in the evenings|Abends lese ich oft ein Buch.
+Basics|abgesehen|apart / aside|Abgesehen davon war das Konzert toll.
+Basics|abgesehen davon|apart from that|Abgesehen davon war der Tag sehr schön.
+Basics|abgesehen von|apart from|Abgesehen von dem Regen war es schön.
+Basics|alle|all / everyone|Alle sind heute da.
+Basics|allein|alone|Ich wohne allein.
+Basics|allenthalben|everywhere|Man sieht allenthalben neue Gebäude.
+Basics|allerdings|though / however|Das Kleid ist schön, allerdings sehr teuer.
+Basics|alles|everything|Ist alles in Ordnung?
+Basics|allmählich|gradually|Allmählich wird es draußen wieder wärmer.
+Basics|am liebsten|most of all|Am liebsten esse ich Pizza.
+Basics|an (+ Akk/Dat)|at / on / to|Das Bild hängt an der Wand.
+Basics|andererseits|on the other hand|Andererseits lerne ich dabei viel Neues.
+Basics|anders|differently / otherwise|Ich würde das anders machen.
+Basics|angesichts|in view of / given|Angesichts des Wetters bleiben wir zu Hause.
+Basics|anhand|on the basis of / using|Anhand des Beispiels ist es klar.
+Basics|ansatzweise|partially / to some extent|Das stimmt nur ansatzweise.
+Basics|anscheinend|apparently|Anscheinend ist er heute nicht im Büro.
+Basics|ansonsten|otherwise / besides|Ansonsten bin ich sehr zufrieden.
+Basics|anstatt|instead of|Er nimmt den Bus anstatt des Zuges.
+Basics|auch|also / too|Ich komme auch mit.
+Basics|auch wenn|even if / even though|Auch wenn es regnet, gehe ich laufen.
+Basics|auf (+ Akk/Dat)|on / onto|Das Buch liegt auf dem Tisch.
+Basics|auf Wiedersehen|goodbye|Auf Wiedersehen und einen schönen Tag!
+Basics|aufgrund|due to / because of|Aufgrund des Sturms fällt der Zug aus.
+Basics|aus (+ Dat)|from / out of|Ich komme aus Indien.
+Basics|ausschließlich|exclusively / solely|Das Angebot gilt ausschließlich online.
+Basics|außer|except / besides|Alle sind da außer meinem Bruder.
+Basics|außerdem|besides / moreover|Es ist billig, außerdem schmeckt es gut.
+Basics|außerhalb|outside of|Das Hotel liegt außerhalb der Stadt.
+Basics|bald|soon|Wir sehen uns bald wieder.
+Basics|bei (+ Dat)|at / near|Ich bin bei meinem Freund.
+Basics|beinahe|almost / nearly|Ich hätte beinahe den Bus verpasst.
+Basics|beispielsweise|for example|Wir können beispielsweise ins Kino gehen.
+Basics|bereits|already|Der Kurs hat bereits begonnen.
+Basics|besonders|especially|Dieses Buch ist besonders interessant.
+Basics|bestimmt|definitely / certainly|Du schaffst die Prüfung bestimmt.
+Basics|bevor|before|Bevor ich gehe, schließe ich das Fenster.
+Basics|beziehungsweise|or rather / respectively|Ich komme am Montag beziehungsweise Dienstag.
+Basics|bezüglich|regarding|Bezüglich Ihrer Anfrage schreibe ich Ihnen.
+Basics|binnen|within|Binnen einer Woche ist das fertig.
+Basics|bis|until / up to|Ich arbeite bis fünf Uhr.
+Basics|bisher|so far / until now|Bisher läuft alles sehr gut.
 Basics|bitte|please / you’re welcome|Einen Kaffee, bitte.
-Basics|ja|yes|Ja, gerne.
-Basics|nein|no|Nein, danke.
+Basics|bloß|just / merely|Vergiss bloß deinen Pass nicht!
+Basics|da|there / here|Da ist die Bäckerei.
+Basics|dabei|in doing so / at the same time|Er trinkt Kaffee und liest dabei Zeitung.
+Basics|dadurch|thereby / as a result|Er lernt viel und wird dadurch besser.
+Basics|dafür|for it / in favor|Ich bin absolut dafür!
+Basics|dagegen|against it / on the other hand|Sie ist müde, er dagegen ist noch wach.
+Basics|daher|hence / therefore|Es ist spät, daher gehen wir jetzt.
+Basics|damals|back then / at that time|Damals wohnte ich noch in einer kleinen Stadt.
+Basics|damit|so that|Ich spreche langsam, damit du alles verstehst.
+Basics|dank|thanks to|Dank deiner Hilfe habe ich es geschafft.
+Basics|danke|thanks|Danke für deine Hilfe.
+Basics|davor|before that|Davor hatte ich einen anderen Job.
+Basics|dein|your (informal)|Wo ist dein Handy?
+Basics|dementsprechend|accordingly|Die Prüfung war schwer, dementsprechend waren die Noten.
+Basics|demnach|accordingly|Er hat Fieber, demnach bleibt er zu Hause.
+Basics|demzufolge|consequently|Es gab Stau, demzufolge kam ich spät.
+Basics|dennoch|nevertheless / yet|Die Aufgabe war schwer, dennoch hat sie es geschafft.
+Basics|dermaßen|so / to such an extent|Es war dermaßen laut im Raum.
+Basics|derzeit|currently / at present|Derzeit arbeite ich an einem neuen Projekt.
+Basics|deswegen|that’s why / therefore|Ich habe Fieber, deswegen bleibe ich im Bett.
+Basics|dich|you (acc., informal)|Ich rufe dich morgen an.
+Basics|dienstags|on Tuesdays|Dienstags gehe ich ins Fitnessstudio.
+Basics|diesbezüglich|in this regard|Diesbezüglich melde ich mich morgen bei Ihnen.
+Basics|diesmal|this time|Diesmal mache ich keinen Fehler.
+Basics|diesseits|on this side of|Diesseits des Flusses gibt es einen Park.
+Basics|dir|you (dat., informal)|Wie geht es dir?
+Basics|donnerstags|on Thursdays|Donnerstags arbeite ich im Büro.
+Basics|dort|there|Dort vorne ist die Haltestelle.
+Basics|drittens|thirdly|Drittens regnet es draußen.
+Basics|drüben|over there|Die Bäckerei ist drüben auf der anderen Seite.
+Basics|du|you (informal)|Du bist sehr nett.
+Basics|durch (+ Akk)|through|Wir gehen durch den Park.
+Basics|durchaus|certainly / quite|Das ist durchaus möglich.
+Basics|eben|just / flat|Ich habe ihn eben noch gesehen.
+Basics|ebenfalls|likewise / also|Danke, ich wünsche Ihnen ebenfalls ein schönes Wochenende.
+Basics|ehemalig|former|Mein ehemaliger Lehrer wohnt in Köln.
+Basics|eher|rather / sooner|Ich trinke eher Tee als Kaffee.
+Basics|einerseits|on the one hand|Einerseits ist es günstig, andererseits ist es weit weg.
+Basics|einige|some / a few|Einige Freunde kommen zur Party.
+Basics|einigermaßen|somewhat / fairly|Ich habe den Text einigermaßen verstanden.
+Basics|einmal|once|Ich war einmal in Österreich.
 Basics|Entschuldigung|excuse me / sorry|Entschuldigung, wo ist der Bahnhof?
-Basics|verstehen|to understand|Ich verstehe das nicht.
-Basics|sprechen|to speak|Sprichst du Englisch?
-Basics|langsam|slow|Bitte sprechen Sie langsam.
+Basics|entsprechend|according to|Entsprechend den Regeln müssen wir warten.
+Basics|entweder ... oder|either ... or|Wir fahren entweder mit dem Bus oder mit dem Zug.
+Basics|er|he|Er wohnt in Berlin.
+Basics|erst|only / not until|Der Kurs beginnt erst um zehn Uhr.
+Basics|erstens|firstly|Erstens habe ich keine Zeit und zweitens kein Geld.
+Basics|es|it|Es ist kalt.
+Basics|etwa|approximately / about|Das kostet etwa zwanzig Euro.
+Basics|etwas|something|Ich möchte etwas trinken.
+Basics|euch|you (plural, acc./dat.)|Ich besuche euch bald.
+Basics|eventuell|possibly / perhaps|Wir fahren eventuell am Samstag nach Köln.
+Basics|falls|in case / if|Falls es regnet, nehmen wir ein Taxi.
+Basics|fast|almost|Ich bin fast fertig.
+Basics|ferner|furthermore|Ferner möchten wir darauf hinweisen.
+Basics|folgend|following|Lesen Sie bitte den folgenden Text.
+Basics|folgerichtig|consequently / logically|Er hat gut gelernt und folgerichtig bestanden.
+Basics|folglich|consequently|Es regnet, folglich bleiben wir drinnen.
+Basics|freitags|on Fridays|Freitags gehen wir manchmal essen.
+Basics|früher|formerly / in the past|Früher hatte ich weniger Zeit zum Lesen.
+Basics|für (+ Akk)|for|Das Geschenk ist für dich.
+Basics|ganz|whole / quite|Ich habe den ganzen Tag gearbeitet.
+Basics|gegebenenfalls|if necessary / possibly|Bringen Sie gegebenenfalls Ihren Ausweis mit.
+Basics|gegen (+ Akk)|against / around (time)|Ich komme gegen acht Uhr.
+Basics|genau|exactly / exact|Das ist genau richtig.
+Basics|genau genommen|strictly speaking|Genau genommen stimmt das nicht ganz.
+Basics|genauso|just as / equally|Deutsch ist genauso wichtig wie Englisch.
+Basics|genug|enough|Wir haben genug Zeit.
+Basics|gerade|just now / straight|Ich bin gerade nach Hause gekommen.
+Basics|geradeaus|straight ahead|Gehen Sie bitte geradeaus.
+Basics|gern / gerne|gladly / like to|Ich lese gern.
+Basics|gleich|in a moment / right away|Der Bus kommt gleich.
+Basics|gleichzeitig|at the same time|Er hört Musik und lernt gleichzeitig.
+Basics|grundsätzlich|in principle / basically|Grundsätzlich bin ich damit einverstanden.
+Basics|guten Tag|good day / hello|Guten Tag, Frau Müller.
 Basics|haben|to have|Ich habe Zeit.
-Basics|sein|to be|Ich bin müde.
+Basics|hallo|hello|Hallo, wie geht’s?
+Basics|halt|simply (particle)|Das ist halt so.
+Basics|hauptsächlich|mainly / primarily|Ich arbeite hauptsächlich im Homeoffice.
 Basics|heute|today|Heute ist Dienstag.
-Basics|morgen|tomorrow|Bis morgen!
+Basics|heutzutage|nowadays|Heutzutage lernt man oft mit Apps.
+Basics|hier|here|Hier ist es sehr schön.
+Basics|hiermit|hereby|Hiermit bestätige ich den Termin.
+Basics|hinsichtlich|with regard to|Hinsichtlich des Termins gibt es eine Änderung.
+Basics|hinter (+ Akk/Dat)|behind|Der Garten ist hinter dem Haus.
+Basics|höchstens|at most|Das dauert höchstens eine Stunde.
+Basics|hoffentlich|hopefully|Hoffentlich regnet es nicht.
+Basics|ich|I|Ich lerne Deutsch.
+Basics|ihm|him (dat.)|Ich gebe ihm das Buch.
+Basics|ihn|him (acc.)|Ich kenne ihn nicht.
+Basics|ihnen|them (dat.)|Ich helfe ihnen gern.
+Basics|ihr|you (plural, informal)|Ihr habt viel Arbeit.
+Basics|immerhin|after all / at least|Es hat geregnet, aber immerhin war es warm.
+Basics|in (+ Akk/Dat)|in / into|Ich wohne in Berlin.
+Basics|indem|by (doing something)|Du lernst besser, indem du laut sprichst.
+Basics|infolge|as a result of|Infolge des Unfalls gibt es Stau.
+Basics|innerhalb|within / inside|Innerhalb eines Monats ziehe ich um.
+Basics|insgesamt|altogether / in total|Insgesamt sind wir zwanzig Personen.
+Basics|insofern|insofar / in that respect|Insofern hast du vollkommen recht.
+Basics|inzwischen|meanwhile / by now|Inzwischen spricht er sehr gut Deutsch.
+Basics|irgendwann|sometime / someday|Irgendwann fahre ich nach Deutschland.
+Basics|irgendwie|somehow|Wir schaffen das irgendwie.
+Basics|irgendwo|somewhere|Mein Schlüssel liegt irgendwo hier.
+Basics|ja|yes|Ja, gerne.
+Basics|jedenfalls|in any case / anyway|Jedenfalls rufe ich dich morgen an.
+Basics|jeder|everyone / each|Jeder kann mitmachen.
+Basics|jedoch|however|Er ist klein, jedoch sehr stark.
+Basics|jemand|somebody|Ist jemand da?
+Basics|jenseits|on the other side of|Jenseits der Grenze spricht man Französisch.
+Basics|jeweils|respectively / each|Die Bücher kosten jeweils zehn Euro.
+Basics|kaum|hardly / barely|Ich habe kaum Zeit heute.
+Basics|kein / keine|no / not a|Ich habe keine Zeit.
+Basics|keinesfalls|by no means|Das darfst du keinesfalls vergessen.
+Basics|keineswegs|by no means / not at all|Das ist keineswegs ein Problem.
+Basics|kraft|by virtue of|Kraft seines Amtes entschied er das.
+Basics|kurz gesagt|in short|Kurz gesagt: Der Plan funktioniert.
+Basics|langsam|slow|Bitte sprechen Sie langsam.
+Basics|lediglich|merely / only|Ich habe lediglich eine kurze Frage.
+Basics|leider|unfortunately|Ich habe leider keine Zeit.
+Basics|lieber|rather / prefer to|Ich trinke lieber Tee.
 Basics|links|left|Gehen Sie links.
+Basics|mal|just / once (casual)|Komm mal her!
+Basics|man|one / you (in general)|Man spricht hier Deutsch.
+Basics|manche|some|Manche Leute mögen Regen.
+Basics|mangels|for lack of|Mangels Zeit haben wir das verschoben.
+Basics|mehr|more|Ich möchte mehr lernen.
+Basics|mein|my|Das ist mein Buch.
+Basics|meinetwegen|for all I care / fine by me|Meinetwegen können wir jetzt gehen.
+Basics|meistens|mostly / usually|Meistens trinke ich morgens Kaffee.
+Basics|mich|me (acc.)|Der Lehrer fragt mich.
+Basics|mindestens|at least|Warten Sie mindestens zehn Minuten.
+Basics|mir|me (dat.)|Kannst du mir helfen?
+Basics|mit (+ Dat)|with|Ich fahre mit dem Bus zur Arbeit.
+Basics|mittags|at noon|Mittags esse ich meistens warm.
+Basics|mittels|by means of|Mittels dieser App lerne ich schneller.
+Basics|mittwochs|on Wednesdays|Mittwochs koche ich mit Freunden.
+Basics|möglichst|as ... as possible|Komm bitte möglichst pünktlich.
+Basics|montags|on Mondays|Montags habe ich einen Kurs.
+Basics|morgen|tomorrow|Bis morgen!
+Basics|morgens|in the mornings|Morgens trinke ich schwarzen Kaffee.
+Basics|nach (+ Dat)|after / to (cities)|Nach dem Unterricht gehe ich nach Hause.
+Basics|nachdem|after|Nachdem ich gegessen habe, gehe ich spazieren.
+Basics|nachmittags|in the afternoons|Nachmittags mache ich Hausaufgaben.
+Basics|nachts|at night|Nachts ist die Straße sehr ruhig.
+Basics|nämlich|namely / because|Ich bleibe hier, ich bin nämlich müde.
+Basics|natürlich|of course / naturally|Natürlich helfe ich dir gern.
+Basics|neben (+ Akk/Dat)|next to|Die Bank ist neben der Post.
+Basics|nebenbei|on the side / by the way|Sie arbeitet nebenbei in einem Café.
+Basics|nein|no|Nein, danke.
+Basics|neulich|recently / the other day|Neulich habe ich ihn im Café getroffen.
+Basics|nicht|not|Ich komme heute nicht.
+Basics|nichts|nothing|Ich habe nichts gesehen.
+Basics|nichtsdestotrotz|nevertheless|Es war teuer, nichtsdestotrotz hat es sich gelohnt.
+Basics|niemals|never|Das mache ich niemals wieder.
+Basics|niemand|nobody|Niemand ist zu Hause.
+Basics|nirgends|nowhere|Ich habe meine Schlüssel nirgends gesehen.
+Basics|nirgendwo|nowhere|Ich finde meine Brille nirgendwo.
+Basics|noch|still / yet|Ich bin noch im Büro.
+Basics|normalerweise|normally / usually|Normalerweise stehe ich um sieben Uhr auf.
+Basics|notfalls|if necessary / in an emergency|Notfalls nehmen wir ein Taxi.
+Basics|nun|now / well|Nun gut, fangen wir an.
+Basics|nur|only|Ich habe nur fünf Euro dabei.
+Basics|oben|upstairs / above|Das Schlafzimmer ist oben.
+Basics|offensichtlich|obviously|Er ist offensichtlich sehr müde.
+Basics|oftmals|often|Oftmals ist der Zug pünktlich.
+Basics|ohne (+ Akk)|without|Ich trinke Kaffee ohne Zucker.
+Basics|ohnehin|anyway / regardless|Ich fahre ohnehin an der Post vorbei.
+Basics|plötzlich|suddenly|Plötzlich hat es angefangen zu regnen.
+Basics|quasi|practically / virtually|Der Kurs ist quasi schon vorbei.
 Basics|rechts|right|Dann rechts.
-Daily life|das Wasser|water|Ein Glas Wasser, bitte.
+Basics|samstags|on Saturdays|Samstags kaufe ich auf dem Markt ein.
+Basics|schließlich|after all / finally|Schließlich hat doch alles geklappt.
+Basics|schon|already|Hast du schon gefrühstückt?
+Basics|sehr|very|Vielen Dank, das ist sehr nett.
+Basics|sein|to be|Ich bin müde.
+Basics|seit (+ Dat)|since / for|Ich lerne seit zwei Monaten Deutsch.
+Basics|seitdem|since (then)|Seitdem ich hier wohne, bin ich sehr glücklich.
+Basics|selbst|even / self|Selbst der Lehrer wusste es nicht.
+Basics|selbstverständlich|of course / naturally|Selbstverständlich können Sie hier parken.
+Basics|Sie (formal)|you (formal)|Wie heißen Sie?
+Basics|sie|she / they|Sie arbeitet im Büro.
+Basics|so|so / like this|Es ist so schön hier.
+Basics|sobald|as soon as|Ruf mich an, sobald du ankommst.
+Basics|sofort|right away / immediately|Ich komme sofort zu dir.
+Basics|sogar|even|Sogar am Sonntag muss er arbeiten.
+Basics|solange|as long as|Solange die Sonne scheint, sitzen wir draußen.
+Basics|sonntags|on Sundays|Sonntags schlafe ich lange.
+Basics|sonst|otherwise|Beeil dich, sonst verpassen wir den Bus.
+Basics|sowieso|anyway|Ich gehe sowieso in die Stadt.
+Basics|sozusagen|so to speak|Er ist sozusagen mein bester Freund.
+Basics|sprechen|to speak|Sprichst du Englisch?
+Basics|stattdessen|instead|Ich habe keinen Kaffee, ich trinke stattdessen Tee.
+Basics|tatsächlich|actually / indeed|Er hat die Prüfung tatsächlich bestanden!
+Basics|total|totally|Das ist total interessant.
+Basics|trotz|despite / in spite of|Trotz der Kälte gehe ich spazieren.
+Basics|tschüss|bye|Tschüss, bis morgen!
+Basics|über (+ Akk/Dat)|over / about|Wir sprechen über das Wetter.
+Basics|überall|everywhere|Es gibt hier überall schöne Cafés.
+Basics|überhaupt|at all|Das stimmt überhaupt nicht.
+Basics|übrigens|by the way|Übrigens, morgen habe ich frei.
+Basics|um (+ Akk)|at (time) / around|Der Kurs beginnt um neun Uhr.
+Basics|ungefähr|approximately / about|Das dauert ungefähr zwanzig Minuten.
+Basics|uns|us|Er besucht uns am Sonntag.
+Basics|unser|our|Unser Lehrer ist nett.
+Basics|unten|downstairs / below|Die Küche ist unten.
+Basics|unter (+ Akk/Dat)|under / among|Die Katze sitzt unter dem Tisch.
+Basics|unterwegs|on the way|Ich bin gerade unterwegs zum Bahnhof.
+Basics|verstehen|to understand|Ich verstehe das nicht.
+Basics|viel|much / a lot|Ich habe viel Arbeit.
+Basics|viele|many|Viele Leute lernen Deutsch.
+Basics|vielleicht|maybe / perhaps|Vielleicht kommen wir morgen vorbei.
+Basics|von (+ Dat)|from / of|Das ist ein Buch von meinem Bruder.
+Basics|vor (+ Akk/Dat)|in front of / before|Vor dem Haus steht ein Auto.
+Basics|vorausgesetzt|provided that|Wir gehen spazieren, vorausgesetzt es regnet nicht.
+Basics|vorhin|a moment ago|Vorhin hat es noch geregnet.
+Basics|während|while / during|Während des Kurses darf man nicht telefonieren.
+Basics|wahrscheinlich|probably|Es wird wahrscheinlich heute regnen.
+Basics|wann|when|Wann beginnt der Kurs?
+Basics|wann?|when?|Wann beginnt der Unterricht?
+Basics|warum|why|Warum lernst du Deutsch?
+Basics|warum?|why?|Warum lernst du Deutsch?
+Basics|was|what|Was machst du?
+Basics|was?|what?|Was machst du heute?
+Basics|wegen (+ Gen)|because of|Wegen des Regens bleiben wir zu Hause.
+Basics|welcher / welche / welches|which|Welches Buch möchtest du?
+Basics|wenig|little / few|Ich habe wenig Zeit.
+Basics|weniger|less / fewer|Ich trinke weniger Kaffee.
+Basics|wenigstens|at least|Trink wenigstens ein Glas Wasser.
+Basics|wer|who|Wer ist das?
+Basics|wer?|who?|Wer ist das?
+Basics|wie|how / like|Wie geht es dir?
+Basics|wie viel|how much|Wie viel kostet das?
+Basics|wie viel?|how much?|Wie viel kostet das?
+Basics|wie viele|how many|Wie viele Kinder hast du?
+Basics|wieder|again|Ich rufe dich morgen wieder an.
+Basics|willkommen|welcome|Herzlich willkommen!
+Basics|wir|we|Wir gehen ins Kino.
+Basics|wirklich|really|Das ist wirklich gut.
+Basics|wo|where|Wo wohnst du?
+Basics|wo?|where?|Wo wohnst du?
+Basics|woher|from where|Woher kommst du?
+Basics|woher?|where from?|Woher kommst du?
+Basics|wohin|where to|Wohin gehst du?
+Basics|wohin?|where to?|Wohin fährst du?
+Basics|wohl|probably / well|Er ist wohl krank.
+Basics|ziemlich|quite / pretty|Es ist heute ziemlich kalt.
+Basics|zu|too|Der Kaffee ist zu heiß.
+Basics|zu (+ Dat)|to|Ich gehe zum Bahnhof.
+Basics|zumindest|at least|Zumindest haben wir es versucht.
+Basics|zusammen|together|Wir lernen zusammen.
+Basics|zwar|indeed / admittedly|Es ist zwar kalt, aber sonnig.
+Basics|zweitens|secondly|Zweitens ist der Weg zu weit.
+Basics|zwischen (+ Akk/Dat)|between|Der Park liegt zwischen der Schule und dem Bahnhof.
+Connectors|aber|but|Es ist klein, aber sehr gemütlich.
+Connectors|als|when (past) / than|Als ich klein war, wohnte ich in Köln.
+Connectors|also|so / therefore|Es regnet, also bleiben wir zu Hause.
+Connectors|am Ende|in the end|Am Ende war alles gut.
+Connectors|anschließend|afterwards|Anschließend gehen wir essen.
+Connectors|danach|after that|Danach mache ich Hausaufgaben.
+Connectors|dann|then|Dann gehe ich zum Kurs.
+Connectors|darum|that’s why|Ich bin krank, darum bleibe ich zu Hause.
+Connectors|dass|that (verb end)|Ich glaube, dass die Prüfung leicht ist.
+Connectors|denn|because (pos 0)|Ich bleibe zu Hause, denn ich bin krank.
+Connectors|deshalb|therefore (verb pos 2)|Ich bin müde, deshalb gehe ich schlafen.
+Connectors|doch|but / yet / yes (contradicting)|Du kommst nicht? Doch, ich komme!
+Connectors|eigentlich|actually|Eigentlich habe ich keine Zeit.
+Connectors|endlich|finally|Endlich ist Wochenende!
+Connectors|das heißt|that is / i.e.|Der Kurs ist günstig, das heißt, ich melde mich an.
+Connectors|nicht nur ... sondern auch|not only ... but also|Er spricht nicht nur Englisch, sondern auch Deutsch.
+Connectors|ob|whether / if (verb end)|Ich weiß nicht, ob er kommt.
+Connectors|obwohl|although (verb end)|Er geht zur Arbeit, obwohl er krank ist.
+Connectors|oder|or|Möchtest du Tee oder Kaffee?
+Connectors|ohne ... zu|without ...ing|Er geht, ohne sich zu verabschieden.
+Connectors|sodass|so that (result, verb end)|Es regnete stark, sodass wir zu Hause blieben.
+Connectors|sondern|but rather|Ich trinke nicht Tee, sondern Kaffee.
+Connectors|sowie|as well as|Wir brauchen Brot sowie Milch.
+Connectors|sowohl ... als auch|both ... and|Ich spreche sowohl Englisch als auch Hindi.
+Connectors|später|later|Ich rufe dich später an.
+Connectors|trotzdem|nevertheless (verb pos 2)|Es ist kalt, trotzdem gehe ich spazieren.
+Connectors|um ... zu|in order to|Ich lerne Deutsch, um in Deutschland zu arbeiten.
+Connectors|und|and|Ich trinke Kaffee und esse ein Brot.
+Connectors|weder ... noch|neither ... nor|Ich habe weder Zeit noch Geld.
+Connectors|weil|because (verb end)|Ich lerne Deutsch, weil ich in Deutschland arbeiten will.
+Connectors|wenn|if / when (verb end)|Wenn es regnet, nehme ich den Bus.
+Connectors|zuerst|first|Zuerst trinke ich Kaffee.
+Connectors|zuletzt|lastly|Zuletzt putze ich das Bad.
+Connectors|zum Beispiel|for example|Ich mag Obst, zum Beispiel Äpfel.
+Connectors|zum Schluss|finally / in conclusion|Zum Schluss danke ich allen.
+Time & numbers|der Abend|evening|Guten Abend!
+Time & numbers|acht|eight|Der Kurs beginnt um acht Uhr.
+Time & numbers|achtzehn|eighteen|Mit achtzehn darf man Auto fahren.
+Time & numbers|achtzig|eighty|Die Fahrt dauert achtzig Minuten.
+Time & numbers|der April|April|Im April regnet es oft.
+Time & numbers|der August|August|Im August fahren wir ans Meer.
+Time & numbers|das Datum|date|Welches Datum haben wir heute?
+Time & numbers|der Dezember|December|Im Dezember schneit es.
+Time & numbers|der Dienstag|Tuesday|Am Dienstag gehe ich einkaufen.
+Time & numbers|der Donnerstag|Thursday|Am Donnerstag kommt mein Bruder.
+Time & numbers|drei|three|Es ist drei Uhr.
+Time & numbers|dreißig|thirty|Der Kurs dauert dreißig Minuten.
+Time & numbers|dreizehn|thirteen|Mein Bruder ist dreizehn Jahre alt.
+Time & numbers|dritte|third|Das ist mein dritter Versuch.
+Time & numbers|eins|one|Eins plus eins ist zwei.
+Time & numbers|elf|eleven|Elf Spieler stehen auf dem Feld.
+Time & numbers|erste|first|Heute ist der erste Mai.
+Time & numbers|der Februar|February|Im Februar ist es noch kalt.
+Time & numbers|der Feiertag|public holiday|Der Montag ist ein Feiertag.
+Time & numbers|die Ferien|holidays / school break|Im Sommer haben wir Ferien.
+Time & numbers|der Freitag|Friday|Am Freitag gehen wir essen.
+Time & numbers|früh|early|Ich stehe früh auf.
+Time & numbers|fünf|five|Der Kurs dauert fünf Wochen.
+Time & numbers|fünfzehn|fifteen|Der Bus kommt in fünfzehn Minuten.
+Time & numbers|fünfzig|fifty|Die Jacke kostet fünfzig Euro.
+Time & numbers|der Geburtstag|birthday|Mein Geburtstag ist im Mai.
+Time & numbers|gestern|yesterday|Gestern war ich müde.
+Time & numbers|halb|half (past)|Es ist halb drei.
+Time & numbers|hundert|hundred|Das kostet hundert Euro.
+Time & numbers|immer|always|Er ist immer pünktlich.
+Time & numbers|das Jahr|year|Ein Jahr hat zwölf Monate.
+Time & numbers|das Jahrhundert|century|Das Haus ist ein Jahrhundert alt.
+Time & numbers|der Januar|January|Im Januar ist es kalt.
+Time & numbers|jetzt|now|Ich habe jetzt Zeit.
+Time & numbers|der Juli|July|Im Juli ist es sehr heiß.
+Time & numbers|der Juni|June|Im Juni haben wir Urlaub.
+Time & numbers|der Mai|May|Im Mai ist das Wetter schön.
+Time & numbers|manchmal|sometimes|Manchmal koche ich.
+Time & numbers|der März|March|Im März beginnt der Frühling.
+Time & numbers|die Million|million|Die Stadt hat eine Million Einwohner.
+Time & numbers|die Minute|minute|Warte bitte eine Minute.
+Time & numbers|der Mittag|noon / midday|Zu Mittag esse ich Reis.
+Time & numbers|die Mitternacht|midnight|Um Mitternacht gehe ich schlafen.
+Time & numbers|der Mittwoch|Wednesday|Am Mittwoch habe ich frei.
+Time & numbers|der Monat|month|Nächsten Monat reise ich.
+Time & numbers|der Montag|Monday|Am Montag habe ich Deutschkurs.
+Time & numbers|der Morgen|morning|Guten Morgen!
+Time & numbers|der Nachmittag|afternoon|Am Nachmittag lerne ich Deutsch.
+Time & numbers|die Nacht|night|Gute Nacht!
+Time & numbers|neun|nine|Neun Personen sind da.
+Time & numbers|neunzehn|nineteen|Das Hotel hat neunzehn Zimmer.
+Time & numbers|neunzig|ninety|Das Ticket kostet neunzig Euro.
+Time & numbers|nie|never|Ich bin nie zu spät.
+Time & numbers|der November|November|Im November ist es oft neblig.
+Time & numbers|null|zero|Es sind null Grad.
+Time & numbers|oft|often|Ich gehe oft spazieren.
+Time & numbers|der Oktober|October|Im Oktober fallen die Blätter.
+Time & numbers|der Samstag|Saturday|Am Samstag schlafe ich lange.
+Time & numbers|sechs|six|Es ist sechs Uhr.
+Time & numbers|sechzehn|sixteen|Sie ist sechzehn Jahre alt.
+Time & numbers|sechzig|sixty|Eine Stunde hat sechzig Minuten.
+Time & numbers|die Sekunde|second|Warte bitte eine Sekunde.
+Time & numbers|der September|September|Im September beginnt der neue Kurs.
+Time & numbers|sieben|seven|Ich stehe um sieben Uhr auf.
+Time & numbers|siebzehn|seventeen|Er wird bald siebzehn.
+Time & numbers|siebzig|seventy|Mein Großvater ist siebzig Jahre alt.
+Time & numbers|der Sonntag|Sunday|Am Sonntag besuche ich meine Eltern.
+Time & numbers|spät|late|Es ist schon spät.
+Time & numbers|die Stunde|hour|Eine Stunde dauert sechzig Minuten.
+Time & numbers|der Tag|day|Der Tag ist heute sehr lang.
+Time & numbers|täglich|daily|Ich lerne täglich Deutsch.
+Time & numbers|tausend|thousand|Tausend Dank!
+Time & numbers|übermorgen|the day after tomorrow|Übermorgen habe ich Urlaub.
+Time & numbers|die Uhrzeit|time of day|Welche Uhrzeit ist es?
+Time & numbers|vier|four|Wir sind vier Personen.
+Time & numbers|das Viertel|quarter|Es ist Viertel nach vier.
+Time & numbers|vierzehn|fourteen|Ich bleibe vierzehn Tage.
+Time & numbers|vierzig|forty|Er arbeitet vierzig Stunden pro Woche.
+Time & numbers|vorgestern|the day before yesterday|Vorgestern war ich krank.
+Time & numbers|der Vormittag|morning (before noon)|Am Vormittag arbeite ich im Büro.
+Time & numbers|die Woche|week|Die Woche ist lang.
+Time & numbers|das Wochenende|weekend|Am Wochenende schlafe ich lange.
+Time & numbers|wöchentlich|weekly|Wir haben wöchentlich Unterricht.
+Time & numbers|zehn|ten|Ich warte zehn Minuten.
+Time & numbers|die Zeit|time|Ich habe keine Zeit.
+Time & numbers|zwanzig|twenty|Das kostet zwanzig Euro.
+Time & numbers|zwei|two|Zwei Kaffee, bitte.
+Time & numbers|zweite|second|Ich wohne im zweiten Stock.
+Time & numbers|zwölf|twelve|Es ist zwölf Uhr.
+Family|das Baby|baby|Das Baby schläft ruhig.
+Family|der Bekannte|acquaintance (male)|Ein Bekannter hilft mir bei der Wohnungssuche.
+Family|die Beziehung|relationship|Sie haben eine gute Beziehung.
+Family|der Bruder|brother|Mein Bruder wohnt in Köln.
+Family|der Cousin|male cousin|Mein Cousin studiert Medizin.
+Family|die Cousine|female cousin|Meine Cousine kommt zu Besuch.
+Family|die Dame|lady|Die Dame wartet vor dem Büro.
+Family|die Ehefrau|wife|Seine Ehefrau arbeitet im Krankenhaus.
+Family|der Ehemann|husband|Mein Ehemann kocht heute Abend.
+Family|das Ehepaar|married couple|Das Ehepaar hat zwei Kinder.
+Family|die Eltern|parents|Meine Eltern wohnen in Pune.
+Family|der Enkel|grandson / grandchild|Mein Enkel ist fünf Jahre alt.
+Family|die Enkelin|granddaughter|Die Enkelin besucht ihre Oma.
+Family|der Erwachsene|adult|Die Erwachsenen arbeiten.
+Family|die Familie|family|Meine Familie ist groß.
+Family|die Frau|woman / wife|Die Frau liest.
+Family|die Freundin|girlfriend / female friend|Meine Freundin kommt aus Berlin.
+Family|die Freundschaft|friendship|Freundschaft ist mir sehr wichtig.
+Family|der Gast|guest|Heute Abend kommen Gäste.
+Family|die Geburt|birth|Die Geburt des Babys war im Mai.
+Family|geschieden|divorced|Meine Tante ist geschieden.
+Family|die Geschwister|siblings|Ich habe zwei Geschwister.
+Family|die Großeltern|grandparents|Wir besuchen die Großeltern.
+Family|die Großmutter|grandmother|Meine Großmutter backt gern.
+Family|der Großvater|grandfather|Mein Großvater erzählt Geschichten.
+Family|der Herr|Mr / gentleman|Herr Müller ist mein Lehrer.
+Family|die Hochzeit|wedding|Die Hochzeit ist im Juni.
+Family|der Jugendliche|teenager|Die Jugendlichen spielen draußen.
+Family|der Junge|boy|Der Junge spielt Fußball.
+Family|das Kind|child|Das Kind spielt.
+Family|ledig|single (unmarried)|Er ist noch ledig.
+Family|die Leute|people|Die Leute sind sehr nett.
+Family|das Mädchen|girl|Das Mädchen liest ein Buch.
+Family|die Mama|mum|Mama kocht heute Abend.
+Family|der Mann|man / husband|Der Mann wartet.
+Family|der Mensch|human being / person|Er ist ein netter Mensch.
+Family|der Mitbewohner|male flatmate|Mein Mitbewohner kocht gern.
+Family|die Mitbewohnerin|female flatmate|Meine Mitbewohnerin studiert Medizin.
+Family|die Mutter|mother|Meine Mutter kocht gern.
+Family|der Neffe|nephew|Mein Neffe spielt gern Fußball.
+Family|die Nichte|niece|Meine Nichte ist drei Jahre alt.
+Family|die Oma|grandma|Meine Oma backt gern Kuchen.
+Family|der Onkel|uncle|Mein Onkel arbeitet als Arzt.
+Family|der Opa|grandpa|Mein Opa liest die Zeitung.
+Family|das Paar|couple|Das Paar wohnt in München.
+Family|der Papa|dad|Papa arbeitet heute lange.
+Family|der Partner|partner|Mein Partner ist sehr nett.
+Family|die Person|person|Wir sind vier Personen.
+Family|die Schwester|sister|Meine Schwester studiert.
+Family|die Schwiegermutter|mother-in-law|Meine Schwiegermutter kocht sehr gut.
+Family|der Schwiegervater|father-in-law|Mein Schwiegervater liest viel.
+Family|der Sohn|son|Ihr Sohn geht in die Schule.
+Family|die Tante|aunt|Meine Tante wohnt in London.
+Family|die Tochter|daughter|Ihre Tochter spielt Klavier.
+Family|der Vater|father|Mein Vater arbeitet viel.
+Family|verheiratet|married|Meine Schwester ist verheiratet.
+Family|die Verwandten|relatives|Meine Verwandten wohnen in Indien.
+Family|der Zwilling|twin|Meine Schwester hat einen Zwilling.
+Daily life|der Abfall|waste / trash|Trennst du den Abfall richtig?
+Daily life|der Abfalleimer|wastebin|Der Abfalleimer ist schon voll.
+Daily life|der Abflussreiniger|drain cleaner|Ich kaufe Abflussreiniger in der Drogerie.
+Daily life|die Adresse|address|Wie ist Ihre Adresse?
+Daily life|der Akku|battery (rechargeable)|Mein Akku ist fast leer.
+Daily life|der Alltag|everyday life|Mein Alltag ist sehr strukturiert.
+Daily life|das Alter|age|Sie ist in meinem Alter.
+Daily life|die Altkleidersammlung|clothes donation bin|Alte Jacken kommen in die Altkleidersammlung.
+Daily life|die Altpapiertonne|paper recycling bin|Die Zeitungen gehören in die Altpapiertonne.
+Daily life|die Alufolie|aluminum foil|Wickel das Brot in Alufolie ein.
+Daily life|der Anfang|beginning|Am Anfang war alles neu.
+Daily life|das Angebot|offer|Das Angebot gilt nur heute.
+Daily life|die Angst|fear|Ich habe Angst vor Hunden.
+Daily life|anprobieren|to try on|Kann ich die Jacke anprobieren?
+Daily life|der Anruf|phone call|Ich warte auf einen Anruf.
+Daily life|der Anrufbeantworter|answering machine|Sprich bitte auf den Anrufbeantworter.
+Daily life|die Anweisung|instruction|Folgen Sie bitte den Anweisungen.
+Daily life|die Anzeige|advert / notice|Ich lese die Anzeige in der Zeitung.
+Daily life|der Aschenbecher|ashtray|Der Aschenbecher steht auf dem Balkon.
+Daily life|die Aufbewahrungsbox|storage box|Die Kabel sind in der Aufbewahrungsbox.
+Daily life|der Aufkleber|sticker|Auf dem Laptop ist ein bunter Aufkleber.
+Daily life|der Auslöser|trigger / shutter button|Drück den Auslöser an der Kamera.
+Daily life|die Auswahl|selection / choice|Das Geschäft hat eine große Auswahl.
+Daily life|das Auto|car|Das Auto ist neu.
+Daily life|der Automat|vending machine|Ich kaufe eine Fahrkarte am Automaten.
+Daily life|das Backblech|baking tray|Leg die Brötchen auf das Backblech.
+Daily life|die Bäckerei|bakery|Die Bäckerei hat frisches Brot.
+Daily life|das Backpapier|parchment paper|Leg Backpapier auf das Blech.
+Daily life|das Backpulver|baking powder|Für den Kuchen fehlt Backpulver.
+Daily life|das Bad|bathroom|Das Bad ist links.
+Daily life|das Badezimmer|bathroom|Das Badezimmer ist klein.
+Daily life|die Bank|bank / bench|Die Bank öffnet um neun Uhr.
+Daily life|die Batterie|battery|Die Uhr braucht eine neue Batterie.
+Daily life|die Batterien|batteries|Wir brauchen zwei neue Batterien.
+Daily life|der Becher|cup / mug / beaker|Ich trinke einen Becher Joghurt.
+Daily life|der Bedarf|need / demand|Bei Bedarf können Sie mich anrufen.
+Daily life|der Beleg|receipt / slip|Heben Sie den Beleg für die Steuer auf.
+Daily life|die Beleuchtung|lighting|Die Beleuchtung im Flur ist kaputt.
+Daily life|die Benutzung|use / usage|Die Benutzung des Internets ist kostenlos.
+Daily life|der Bereich|area / section|In diesem Bereich ist Rauchen verboten.
+Daily life|der Bescheid|notice / information|Geben Sie mir bitte Bescheid.
+Daily life|die Beschreibung|description|Die Beschreibung ist sehr einfach.
+Daily life|der Besen|broom|Ich fege die Küche mit dem Besen.
+Daily life|das Besteck|cutlery / silverware|Das Besteck liegt in der Schublade.
+Daily life|der Besuch|visit / visitor|Wir bekommen am Sonntag Besuch.
+Daily life|der Betrag|amount|Der Betrag ist zu hoch.
+Daily life|das Bett|bed|Das Bett ist weich.
+Daily life|die Bezahlung|payment|Die Bezahlung erfolgt in bar oder mit Karte.
+Daily life|das Bild|picture|Das Bild hängt an der Wand.
+Daily life|das Blatt|sheet / leaf|Gib mir bitte ein Blatt.
+Daily life|die Bluse|blouse|Sie trägt eine weiße Bluse.
+Daily life|der Brief|letter|Ich habe einen Brief bekommen.
+Daily life|der Briefbeschwerer|paperweight|Der Briefbeschwerer liegt auf dem Schreibtisch.
+Daily life|die Briefmarke|stamp|Ich brauche eine Briefmarke für diesen Brief.
+Daily life|der Brieföffner|letter opener|Der Brieföffner liegt neben dem Telefon.
+Daily life|der Briefträger|mailman / postman|Der Briefträger kommt immer um elf.
+Daily life|der Briefumschlag|envelope|Steck den Brief in den Briefumschlag.
+Daily life|die Brille|glasses|Ohne Brille kann ich nicht lesen.
 Daily life|das Brot|bread|Das Brot ist frisch.
-Daily life|das Haus|house|Das Haus ist groß.
-Daily life|der Freund|friend|Er ist mein Freund.
-Daily life|der Zug|train|Der Zug ist spät.
-Daily life|die Stadt|city|Die Stadt ist schön.
-Daily life|die Wohnung|apartment|Ich suche eine Wohnung.
-Daily life|wohnen|to live (reside)|Ich wohne in Berlin.
-Daily life|kaufen|to buy|Ich kaufe Brot.
-Daily life|der Preis|price|Was ist der Preis?
-Daily life|das Geld|money|Ich habe kein Geld.
-Daily life|der Schlüssel|key|Wo ist mein Schlüssel?
+Daily life|die Brotdose|lunchbox|Mein Sohn hat seine Brotdose dabei.
+Daily life|das Buch|book|Das Buch ist spannend.
+Daily life|das Bügelbrett|ironing board|Ich klappe das Bügelbrett auf.
+Daily life|das Bügeleisen|iron|Das Bügeleisen ist noch heiß.
+Daily life|der Bürger|citizen|Jeder Bürger hat Rechte.
+Daily life|die Bürgschaft|guarantee / surety|Der Vermieter verlangt eine Bürgschaft.
+Daily life|die Bürste|brush|Die Bürste liegt im Badezimmer.
+Daily life|der Bus|bus|Der Bus kommt gleich.
+Daily life|der Cent|cent|Das kostet fünfzig Cent.
+Daily life|die Chance|chance|Das ist eine gute Chance.
+Daily life|der Computer|computer|Mein Computer ist neu.
+Daily life|die Creme|cream / lotion|Diese Creme ist für trockene Haut.
+Daily life|der Dachboden|attic|Alte Kisten liegen auf dem Dachboden.
+Daily life|die Decke|blanket / ceiling|Die Decke ist sehr warm.
+Daily life|der Deckel|lid / cover|Mach bitte den Deckel auf den Topf.
+Daily life|die Dichtung|seal / gasket|Die Dichtung am Wasserhahn ist kaputt.
+Daily life|der Dienst|service / duty|Mein Bruder hat heute Dienst.
+Daily life|das Ding|thing|Was ist das für ein Ding?
+Daily life|der Dosenöffner|can opener|Wo liegt unser Dosenöffner?
+Daily life|der Draht|wire|Der Draht ist sehr dünn.
+Daily life|die Drogerie|drugstore|Ich kaufe Shampoo in der Drogerie.
+Daily life|das Duschgel|shower gel|Das Duschgel riecht nach Zitrone.
+Daily life|die Ecke|corner|Das Café ist gleich um die Ecke.
+Daily life|der Eimer|bucket|Füll den Eimer mit warmem Wasser.
+Daily life|der Eindruck|impression|Mein erster Eindruck war sehr positiv.
+Daily life|der Einkaufskorb|shopping basket|Ich nehme nur einen kleinen Einkaufskorb.
+Daily life|die Einkaufsliste|shopping list|Ich schreibe zuerst eine Einkaufsliste.
+Daily life|der Einkaufswagen|shopping cart|Wo sind die Einkaufswagen?
+Daily life|der Einkaufszettel|grocery list|Ich habe meinen Einkaufszettel vergessen.
+Daily life|die Einladung|invitation|Danke für die freundliche Einladung!
+Daily life|die Einwegtüte|disposable bag|Ich benutze keine Einwegtüten mehr.
+Daily life|der Einwohner|inhabitant|Die Stadt hat viele Einwohner.
+Daily life|das Ende|end|Das Ende des Films war schön.
+Daily life|die Entscheidung|decision|Das war eine gute Entscheidung.
+Daily life|die Erlaubnis|permission|Brauche ich dafür eine Erlaubnis?
+Daily life|der Ersatz|replacement|Ich suche einen Ersatz für das alte Kabel.
+Daily life|das Etikett|label / tag|Der Preis steht auf dem Etikett.
+Daily life|der Euro|euro|Das kostet zehn Euro.
+Daily life|der Faden|thread|Ich brauche Nadel und Faden.
+Daily life|das Fahrradschloss|bike lock|Schließ dein Rad mit dem Fahrradschloss ab.
+Daily life|der Fall|case / instance|Auf jeden Fall komme ich mit.
+Daily life|die Faltkarte|folding map|Ich habe eine Faltkarte von München.
+Daily life|die Farbe|color / paint|Welche Farbe magst du am liebsten?
 Daily life|das Fenster|window|Mach das Fenster auf.
+Daily life|die Fernbedienung|remote control|Wo ist die Fernbedienung für den Fernseher?
+Daily life|der Fernseher|television|Der Fernseher läuft den ganzen Tag.
+Daily life|der Feuerlöscher|fire extinguisher|Der Feuerlöscher hängt im Flur.
+Daily life|das Feuerzeug|lighter|Mein Feuerzeug liegt auf dem Tisch.
+Daily life|die Flasche|bottle|Ich kaufe eine Flasche Apfelsaft.
+Daily life|der Flaschenöffner|bottle opener|Hast du einen Flaschenöffner?
+Daily life|der Fleck|stain / spot|Auf meinem Hemd ist ein Fleck.
+Daily life|der Föhn|hairdryer|Mein Föhn ist leider kaputt.
+Daily life|die Form|shape / form|Das Fenster hat eine runde Form.
+Daily life|die Freude|joy|Das Geschenk macht mir Freude.
+Daily life|der Freund|friend|Er ist mein Freund.
+Daily life|der Frieden|peace|Wir wünschen uns Frieden.
+Daily life|der Friseur|hairdresser / barber|Ich muss nächste Woche zum Friseur.
+Daily life|der Fussel|lint|Auf deinem Mantel ist ein Fussel.
+Daily life|die Fußmatte|doormat|Die Schuhe stehen auf der Fußmatte.
+Daily life|die Gabel|fork|Gib mir bitte eine Gabel.
+Daily life|die Garantie|warranty / guarantee|Das Handy hat zwei Jahre Garantie.
+Daily life|der Garderobenständer|coat rack|Häng den Mantel an den Garderobenständer.
+Daily life|der Garten|garden|Im Garten wachsen viele Blumen.
+Daily life|der Gartenzaun|garden fence|Der Gartenzaun muss gestrichen werden.
+Daily life|die Gefriertruhe|freezer|Das Eis ist in der Gefriertruhe.
+Daily life|das Gefühl|feeling|Ich habe ein gutes Gefühl.
+Daily life|das Geld|money|Ich habe kein Geld.
+Daily life|der Geldautomat|ATM|Wo ist der nächste Geldautomat?
+Daily life|der Geldbeutel|purse / wallet|Mein Geldbeutel ist leider leer.
+Daily life|der Geldschein|banknote / bill|Ich habe nur einen Fünfzig-Euro-Schein.
+Daily life|das Geschäft|shop / store|Das Geschäft öffnet um neun Uhr.
+Daily life|das Geschenk|gift / present|Ich kaufe ein Geschenk für meinen Bruder.
+Daily life|das Geschirr|dishes / crockery|Wir müssen das Geschirr abwaschen.
+Daily life|das Geschirrtuch|dish towel|Trockne die Teller mit dem Geschirrtuch ab.
+Daily life|das Gewicht|weight|Das Gewicht des Koffers ist zwanzig Kilo.
+Daily life|die Gießkanne|watering can|Ich gieße die Blumen mit der Gießkanne.
+Daily life|das Glas|glass|Ein Glas Wasser, bitte.
+Daily life|der Glastisch|glass table|Auf dem Glastisch steht eine Vase.
+Daily life|die Glühbirne|light bulb|Die Glühbirne im Flur ist kaputt.
+Daily life|der Griff|handle|Der Griff der Tasche ist kaputt.
+Daily life|die Größe|size|Welche Größe haben Sie?
+Daily life|der Grund|reason|Was ist der Grund?
+Daily life|der Gruß|greeting|Viele Grüße an deine Familie!
+Daily life|der Gummihandschuh|rubber glove|Beim Putzen trage ich Gummihandschuhe.
+Daily life|die Gummistiefel|rubber boots|Bei Regen ziehe ich Gummistiefel an.
+Daily life|der Gurt|belt / strap|Bitte legen Sie den Gurt an.
+Daily life|der Gürtel|belt|Der Gürtel ist aus Leder.
+Daily life|der Haartrockner|hair dryer|Der Haartrockner liegt im Bad.
+Daily life|der Haken|hook|Häng deine Jacke an den Haken.
+Daily life|der Hammer|hammer|Hast du einen Hammer für den Nagel?
+Daily life|der Handschuh|glove|Der Handschuh ist zu klein.
+Daily life|das Handtuch|towel|Hier ist ein frisches Handtuch.
+Daily life|das Handy|mobile phone|Mein Handy ist leer.
+Daily life|das Haus|house|Das Haus ist groß.
+Daily life|der Hausflur|hallway / corridor|Das Fahrrad darf nicht im Hausflur stehen.
+Daily life|die Heimat|home (country)|Ich vermisse meine Heimat.
+Daily life|das Hemd|shirt|Er trägt ein weißes Hemd.
+Daily life|die Hilfe|help|Ich brauche Hilfe.
+Daily life|die Hose|pants / trousers|Diese Hose passt mir gut.
 Daily life|der Hunger|hunger|Ich habe Hunger.
-Daily life|wechseln|to change|Ich wechsle das Geld.
+Daily life|die Idee|idea|Das ist eine gute Idee.
+Daily life|der Inhalt|content|Der Inhalt des Buches ist interessant.
+Daily life|das Interesse|interest|Ich habe Interesse an Musik.
+Daily life|das Internet|internet|Das Internet ist heute langsam.
+Daily life|die Isolierkanne|thermos flask|Die Isolierkanne hält den Tee heiß.
+Daily life|die Jacke|jacket|Es ist kalt, zieh eine Jacke an.
+Daily life|das Kabel|cable / cord|Das Kabel ist zu kurz.
+Daily life|die Kaffeemaschine|coffee maker|Die Kaffeemaschine läuft schon.
+Daily life|der Kamm|comb|Hast du einen Kamm dabei?
+Daily life|die Kanne|pot / jug|Eine Kanne Kaffee, bitte.
+Daily life|die Kasse|checkout / register|Bitte zahlen Sie an der Kasse.
+Daily life|der Kassenbon|receipt|Hier ist Ihr Kassenbon.
+Daily life|kaufen|to buy|Ich kaufe Brot.
+Daily life|der Keller|basement / cellar|Das Fahrrad steht im Keller.
+Daily life|die Kerze|candle|Wir zünden abends eine Kerze an.
+Daily life|die Kette|necklace / chain|Die Kette war ein Geschenk.
+Daily life|der Kiosk|kiosk / convenience shop|Der Kiosk ist bis spät geöffnet.
+Daily life|die Kirche|church|Die Kirche ist sehr alt.
+Daily life|das Kissen|pillow / cushion|Ich brauche ein zweites Kissen.
+Daily life|die Kiste|box / crate|Die alten Bücher sind in der Kiste.
+Daily life|der Kleber|glue|Der Kleber liegt auf dem Tisch.
+Daily life|das Kleid|dress|Das Kleid ist rot.
+Daily life|der Kleiderbügel|clothes hanger|Häng die Jacke auf einen Kleiderbügel.
+Daily life|der Kleiderschrank|wardrobe|Meine Hemden hängen im Kleiderschrank.
+Daily life|der Kleiderständer|clothes rail|Die Hemden hängen auf dem Kleiderständer.
+Daily life|die Kleidung|clothes|Die Kleidung ist im Angebot.
+Daily life|das Kleingeld|small change|Haben Sie Kleingeld?
+Daily life|die Kleinigkeit|small thing|Ich habe dir eine Kleinigkeit mitgebracht.
+Daily life|der Knopf|button|An meinem Mantel fehlt ein Knopf.
+Daily life|der Knoten|knot|Der Knoten im Seil ist sehr fest.
+Daily life|der Kochtopf|cooking pot|Stell den Kochtopf auf den Herd.
+Daily life|der Koffer|suitcase|Ich packe meinen Koffer für die Reise.
+Daily life|der Kontakt|contact|Wir haben noch Kontakt.
+Daily life|der Kopfhörer|headphones|Ich höre Musik mit Kopfhörern.
+Daily life|der Korkenzieher|corkscrew|Wir brauchen einen Korkenzieher.
+Daily life|der Kreis|circle|Der Kreis ist rund.
+Daily life|die Küche|kitchen|Die Küche ist sauber.
+Daily life|das Küchentuch|kitchen towel|Gib mir bitte ein sauberes Küchentuch.
+Daily life|die Kultur|culture|Ich interessiere mich für die deutsche Kultur.
+Daily life|die Kunst|art|Ich interessiere mich für Kunst.
+Daily life|das Ladegerät|charger|Kann ich dein Ladegerät benutzen?
+Daily life|die Lampe|lamp|Mach bitte die Lampe an.
+Daily life|der Laptop|laptop|Ich arbeite am Laptop.
+Daily life|die Lebensmittel|groceries|Wir kaufen Lebensmittel im Supermarkt.
+Daily life|das Licht|light|Mach bitte das Licht an.
+Daily life|die Lieferung|delivery|Die Lieferung kommt morgen.
+Daily life|der Löffel|spoon|Ich esse die Suppe mit einem Löffel.
+Daily life|die Luft|air|Die Luft ist heute frisch.
+Daily life|die Luftpumpe|air pump|Ich brauche eine Luftpumpe für mein Fahrrad.
+Daily life|die Lust|desire / feeling like|Ich habe Lust auf Pizza.
+Daily life|der Mantel|coat|Im Winter trage ich einen Mantel.
+Daily life|der Markt|market|Auf dem Markt kauft man frisches Obst.
+Daily life|das Maßband|tape measure|Miss den Tisch mit dem Maßband ab.
+Daily life|die Meinung|opinion|Was ist deine Meinung?
+Daily life|der Messbecher|measuring cup|Miss die Milch im Messbecher ab.
+Daily life|das Messer|knife|Das Messer ist scharf.
+Daily life|die Mitte|middle|Der Tisch steht in der Mitte.
+Daily life|der Moment|moment|Einen Moment, bitte.
+Daily life|der Müll|trash / garbage|Bitte bring den Müll raus.
+Daily life|der Müllbeutel|trash bag|Wir brauchen neue Müllbeutel.
+Daily life|der Mülleimer|trash can|Wirf das Papier in den Mülleimer.
+Daily life|die Mülltonne|garbage bin|Die blaue Mülltonne ist für Papier.
+Daily life|die Münze|coin|Hast du eine Zwei-Euro-Münze?
+Daily life|die Mütze|cap / hat|Die Mütze ist warm.
+Daily life|die Nachbarschaft|neighborhood|Die Nachbarschaft ist sehr ruhig.
+Daily life|der Nachname|surname|Wie ist Ihr Nachname?
+Daily life|der Nachttisch|nightstand|Die Lampe steht auf dem Nachttisch.
+Daily life|der Nagel|nail|Schlag den Nagel in die Wand.
+Daily life|die Nagelschere|nail scissors|Wo ist die kleine Nagelschere?
+Daily life|die Nähmaschine|sewing machine|Meine Mutter näht mit der Nähmaschine.
+Daily life|der Name|name|Wie ist Ihr Name?
+Daily life|die Nummer|number|Wie ist Ihre Nummer?
+Daily life|die Öffnungszeiten|opening hours|Die Öffnungszeiten finden Sie im Internet.
+Daily life|die Ordnung|order / tidiness|In meinem Zimmer ist Ordnung.
+Daily life|die Packung|packet|Eine Packung Reis, bitte.
+Daily life|das Paket|package / parcel|Das Paket kommt morgen an.
+Daily life|das Papier|paper|Ich brauche ein Blatt Papier.
+Daily life|die Pfanne|pan|Ich brate die Eier in der Pfanne.
+Daily life|der Pfannenwender|spatula|Reich mir bitte den Pfannenwender.
+Daily life|der Plan|plan|Hast du einen Plan für morgen?
+Daily life|das Portemonnaie|wallet|Ich habe mein Portemonnaie vergessen.
+Daily life|die Post|post office / mail|Ich gehe heute zur Post.
+Daily life|der Preis|price|Was ist der Preis?
+Daily life|das Problem|problem|Kein Problem!
+Daily life|das Programm|programme|Das Programm beginnt um acht Uhr.
+Daily life|der Pullover|sweater|Der Pullover ist warm.
+Daily life|der Punkt|point / full stop|Das ist ein wichtiger Punkt.
+Daily life|der Pyjama|pyjamas|Ich schlafe im Pyjama.
+Daily life|die Quittung|receipt|Brauchen Sie eine Quittung?
+Daily life|der Rabatt|discount|Auf diese Schuhe gibt es 20 Prozent Rabatt.
+Daily life|das Radio|radio|Ich höre morgens Radio.
+Daily life|der Rasierer|razor|Mein Rasierer ist im Schrank.
+Daily life|der Rat|advice|Ich brauche deinen Rat.
+Daily life|das Rathaus|town hall|Das Rathaus ist im Zentrum.
+Daily life|der Raum|room / space|Der Raum ist sehr groß.
+Daily life|der Regenschirm|umbrella|Nimm einen Regenschirm mit!
+Daily life|die Reinigung|dry cleaner|Ich bringe den Anzug zur Reinigung.
+Daily life|der Reißverschluss|zipper|Der Reißverschluss an meiner Tasche klemmt.
+Daily life|der Rest|rest / remainder|Den Rest esse ich morgen.
+Daily life|der Ring|ring|Er trägt einen goldenen Ring.
+Daily life|der Rock|skirt|Sie trägt einen Rock.
+Daily life|die Rolle|role|Er spielt die Hauptrolle.
+Daily life|der Rucksack|backpack|Mein Laptop ist im Rucksack.
+Daily life|die Sache|thing / matter|Das ist eine andere Sache.
+Daily life|der Schal|scarf|Im Winter trage ich einen Schal.
+Daily life|die Schaufel|shovel / dustpan|Gib mir bitte Handfeger und Schaufel.
+Daily life|der Schein|banknote|Ich habe nur einen Zehn-Euro-Schein.
+Daily life|die Schere|scissors|Gib mir bitte die Schere.
+Daily life|die Schlange|queue / line|Die Schlange an der Kasse ist heute lang.
+Daily life|der Schluss|end / conclusion|Am Schluss gab es Applaus.
+Daily life|der Schlüssel|key|Wo ist mein Schlüssel?
+Daily life|der Schmuck|jewelry|Sie trägt schönen silbernen Schmuck.
+Daily life|das Schneidebrett|cutting board|Ich schneide das Gemüse auf dem Schneidebrett.
 Daily life|schnell|fast|Er läuft schnell.
+Daily life|der Schnürsenkel|shoelace|Dein Schnürsenkel ist offen.
+Daily life|die Schraube|screw|Die Schraube am Stuhl ist locker.
+Daily life|der Schraubenzieher|screwdriver|Ich brauche einen kleinen Schraubenzieher.
+Daily life|der Schritt|step|Ein Schritt nach vorne, bitte.
+Daily life|der Schuh|shoe|Meine neuen Schuhe sind bequem.
+Daily life|die Schuhcreme|shoe polish|Er putzt seine Schuhe mit Schuhcreme.
+Daily life|die Schüssel|bowl|Die Suppe ist in der großen Schüssel.
+Daily life|der Schwamm|sponge|Ich putze das Waschbecken mit einem Schwamm.
+Daily life|die Seife|soap|Die Seife liegt neben dem Waschbecken.
+Daily life|die Seite|side / page|Lesen Sie bitte Seite zehn.
+Daily life|das Shampoo|shampoo|Wir müssen neues Shampoo kaufen.
+Daily life|die Sicherheit|safety / security|Sicherheit ist wichtig.
+Daily life|das Sieb|strainer / sieve|Gieß die Nudeln durch das Sieb ab.
+Daily life|der Sinn|sense / meaning|Das hat keinen Sinn.
+Daily life|die Situation|situation|Die Situation ist schwierig.
+Daily life|die Socken|socks|Ich habe frische Socken an.
+Daily life|das Sonderangebot|special offer|Die Äpfel sind heute im Sonderangebot.
+Daily life|der Spaß|fun|Deutsch lernen macht Spaß.
+Daily life|der Spiegel|mirror|Er schaut in den Spiegel.
+Daily life|das Spülmittel|dish soap|Das Spülmittel steht neben der Spüle.
+Daily life|die Stadt|city|Die Stadt ist schön.
+Daily life|der Staubsauger|vacuum cleaner|Ich kaufe einen neuen Staubsauger.
+Daily life|die Steckdose|power outlet / socket|Wo ist hier eine Steckdose?
+Daily life|die Stecknadel|pin|Pass auf die scharfe Stecknadel auf.
+Daily life|die Stimme|voice|Sie hat eine schöne Stimme.
 Daily life|die Straße|street|Die Straße ist lang.
-Study & work|studieren|to study|Ich studiere Informatik.
-Study & work|lernen|to learn|Wir lernen Deutsch.
-Study & work|arbeiten|to work|Ich arbeite heute.
-Study & work|die Arbeit|work / job|Die Arbeit macht Spaß.
-Study & work|die Universität|university|Die Universität ist neu.
-Study & work|die Prüfung|exam|Die Prüfung ist morgen.
-Study & work|der Antrag|application|Ich stelle einen Antrag.
-Study & work|das Visum|visa|Ich brauche ein Visum.
-Study & work|der Termin|appointment|Ich habe einen Termin.
-Study & work|die Bewerbung|job / course application|Meine Bewerbung ist fertig.
-Study & work|das Zeugnis|certificate / transcript|Ich brauche mein Zeugnis.
-Study & work|die Vorlesung|lecture|Die Vorlesung beginnt um neun.
-Study & work|das Semester|semester|Das Semester beginnt im Oktober.
-Study & work|die Gebühr|fee|Die Gebühr ist niedrig.
-Study & work|der Lebenslauf|CV / résumé|Ich schicke meinen Lebenslauf.
+Daily life|das Streichholz|match|Hast du ein Streichholz für die Kerze?
+Daily life|das Stück|piece|Ein Stück Kuchen, bitte.
+Daily life|der Stuhl|chair|Der Stuhl ist bequem.
+Daily life|der Supermarkt|supermarket|Ich gehe nach der Arbeit in den Supermarkt.
+Daily life|die Tasche|bag|Meine Tasche ist schwer.
+Daily life|das Taschentuch|tissue / handkerchief|Ich brauche ein Taschentuch.
+Daily life|die Tasse|cup / mug|Ich trinke eine Tasse Tee.
+Daily life|das Telefon|phone|Mein Telefon klingelt.
+Daily life|die Telefonnummer|phone number|Wie ist deine Telefonnummer?
+Daily life|der Teller|plate|Der Teller ist leer.
+Daily life|der Teppich|carpet / rug|Der Teppich ist sehr weich.
+Daily life|der Terminkalender|calendar / planner|Ich schaue in meinen Terminkalender.
+Daily life|die Thermoskanne|thermos|Ich nehme Kaffee in der Thermoskanne mit.
+Daily life|der Tisch|table|Der Tisch ist groß.
+Daily life|der Topf|pot|Die Suppe kocht im Topf.
+Daily life|das Tor|gate|Mach bitte das Tor zu.
+Daily life|das T-Shirt|T-shirt|Im Sommer trage ich T-Shirts.
+Daily life|die Tür|door|Die Tür ist offen.
+Daily life|die Tüte|plastic/paper bag|Brauchen Sie eine Tüte?
+Daily life|die Uhr|clock / watch|Meine Uhr geht fünf Minuten vor.
+Daily life|der Umtausch|exchange|Der Umtausch ist innerhalb von 14 Tagen möglich.
+Daily life|umtauschen|to exchange|Ich möchte das Hemd umtauschen.
+Daily life|die Umwelt|environment|Wir schützen die Umwelt.
+Daily life|der Umzug|move / relocation|Der Umzug war sehr anstrengend.
+Daily life|der Unterschied|difference|Was ist der Unterschied?
+Daily life|die Unterwäsche|underwear|Die Unterwäsche liegt in der Schublade.
+Daily life|der Verein|club|Ich bin in einem Sportverein.
+Daily life|die Vergangenheit|past|In der Vergangenheit war es anders.
+Daily life|der Vorname|first name|Wie ist Ihr Vorname?
+Daily life|der Vorschlag|suggestion|Das ist ein guter Vorschlag.
+Daily life|die Wahl|choice / election|Ich habe keine Wahl.
+Daily life|die Wahrheit|truth|Sag bitte die Wahrheit!
+Daily life|die Wäscheklammer|clothespin|Hast du noch eine Wäscheklammer?
+Daily life|der Wäscheständer|drying rack|Die Hemden hängen auf dem Wäscheständer.
+Daily life|die Waschmaschine|washing machine|Die Waschmaschine läuft gerade.
+Daily life|das Waschmittel|laundry detergent|Wir brauchen neues Waschmittel.
+Daily life|das Wasser|water|Ein Glas Wasser, bitte.
+Daily life|der Wasserkocher|electric kettle|Der Wasserkocher kocht das Wasser schnell.
+Daily life|das Wechselgeld|change (money)|Das Wechselgeld ist für Sie.
+Daily life|wechseln|to change|Ich wechsle das Geld.
+Daily life|der Wecker|alarm clock|Mein Wecker klingelt um sechs Uhr.
+Daily life|die Werbung|advertisement|Ich mag die Werbung im Fernsehen nicht.
+Daily life|die Werkstatt|repair shop / garage|Mein Auto ist in der Werkstatt.
+Daily life|wohnen|to live (reside)|Ich wohne in Berlin.
+Daily life|der Wohnort|place of residence|Mein Wohnort ist Köln.
+Daily life|die Wohnung|apartment|Ich suche eine Wohnung.
+Daily life|die Zahl|number / figure|Schreiben Sie die Zahl auf.
+Daily life|die Zahnbürste|toothbrush|Wo ist meine Zahnbürste?
+Daily life|die Zahnpasta|toothpaste|Wir brauchen neue Zahnpasta.
+Daily life|die Zange|pliers|Reich mir bitte die Zange.
+Daily life|der Zaun|fence|Der Zaun ist aus Holz.
+Daily life|die Zeitschrift|magazine|Ich kaufe eine Zeitschrift am Kiosk.
+Daily life|die Zeitung|newspaper|Mein Vater liest jeden Morgen Zeitung.
+Daily life|das Ziel|goal|Mein Ziel ist ein guter Job.
+Daily life|das Zimmer|room|Das Zimmer kostet 400 Euro.
+Daily life|der Zug|train|Der Zug ist spät.
+Daily life|die Zukunft|future|In der Zukunft möchte ich in Deutschland leben.
+Daily life|der Zustand|condition / state|Der Zustand des Autos ist gut.
+Food|das Abendessen|dinner|Wir kochen das Abendessen.
+Food|der Ahornsirup|maple syrup|Pfannkuchen schmecken mit Ahornsirup toll.
+Food|die Ananas|pineapple|Die Ananas schmeckt sehr süß.
+Food|der Apfel|apple|Der Apfel ist rot.
+Food|der Apfelkuchen|apple cake|Sonntags essen wir oft Apfelkuchen.
+Food|der Apfelsaft|apple juice|Ich trinke gern kalten Apfelsaft.
+Food|die Aprikose|apricot|Ich esse gern frische Aprikosen.
+Food|die Artischocke|artichoke|Auf der Pizza sind Artischocken.
+Food|die Aubergine|eggplant|Wir grillen heute Auberginen.
+Food|die Avocado|avocado|Ich esse Toast mit Avocado.
+Food|die Backform|baking pan|Fette die Backform gut ein.
+Food|die Backware|baked good|Die Backwaren sind hier immer frisch.
+Food|der Bagel|bagel|Zum Frühstück gibt es einen Bagel.
+Food|das Baguette|baguette|Wir kaufen ein frisches Baguette.
+Food|der Balsamico|balsamic vinegar|Über den Salat kommt etwas Balsamico.
+Food|die Banane|banana|Ich esse morgens gern eine Banane.
+Food|das Basilikum|basil|Tomaten mit Mozzarella und Basilikum.
+Food|die Beilage|side dish|Welches Gemüse gibt es als Beilage?
+Food|das Bier|beer|Ein Bier, bitte.
+Food|die Birne|pear|Diese Birne ist sehr saftig.
+Food|der Blumenhonig|flower honey|Ich kaufe ein Glas Blumenhonig.
+Food|der Blumenkohl|cauliflower|Ich koche Blumenkohl mit Kartoffeln.
+Food|die Bohne|bean|Grüne Bohnen schmecken lecker.
+Food|das Bonbon|sweet / candy|Die Kinder essen Bonbons.
+Food|die Bouillon|broth / bouillon|Die Bouillon ist sehr würzig.
+Food|die Boulette|meatball / patty|Dazu gibt es Kartoffelsalat und Bouletten.
+Food|der Braten|roast|Sonntags essen wir oft einen Braten.
+Food|die Bratwurst|fried sausage|Auf dem Markt gibt es leckere Bratwurst.
+Food|die Brezel|pretzel|In Bayern isst man gern Brezeln.
+Food|der Brokkoli|broccoli|Brokkoli ist sehr gesund.
+Food|die Brombeere|blackberry|Im Spätsommer pflücken wir Brombeeren.
+Food|das Brötchen|bread roll|Morgens hole ich frische Brötchen.
+Food|die Butter|butter|Stell die Butter in den Kühlschrank.
+Food|die Butterbrezel|buttered pretzel|Ich kaufe mir eine Butterbrezel am Bahnhof.
+Food|der Cashewkern|cashew nut|Ich knabbere gern Cashewkerne.
+Food|das Chutney|chutney|Zum Curry passt Mango-Chutney.
+Food|das Ciabatta|ciabatta|Wir essen Ciabatta zur Suppe.
+Food|die Cola|cola|Ein Glas Cola mit Eis, bitte.
+Food|der Couscous|couscous|Couscous ist in fünf Minuten fertig.
+Food|die Crème fraîche|crème fraîche|Ein Löffel Crème fraîche kommt in die Suppe.
+Food|das Croissant|croissant|Zum Kaffee nehme ich ein Croissant.
+Food|das Curry|curry|Ich mache heute ein scharfes Curry.
+Food|die Dattel|date (fruit)|Datteln sind sehr süß.
+Food|die Delikatesse|delicacy|Das ist eine lokale Delikatesse.
+Food|das Dessert|dessert|Was gibt es als Dessert?
+Food|der Dill|dill|Dill passt gut zu Fisch.
+Food|der Dinkel|spelt|Dieses Brot ist aus Dinkel.
+Food|der Döner|doner kebab|Nach dem Kurs esse ich manchmal Döner.
+Food|die Dose|can / tin|Ich kaufe eine Dose Tomaten.
+Food|der Durst|thirst|Ich habe Durst.
+Food|das Ei|egg|Ich esse morgens zwei Eier.
+Food|der Eintopf|stew|Meine Mutter kocht einen leckeren Eintopf.
+Food|das Eis|ice cream / ice|Im Sommer essen wir viel Eis.
+Food|der Eisbergsalat|iceberg lettuce|Der Eisbergsalat ist sehr knackig.
+Food|die Eiswaffel|ice cream cone|Das Kind isst eine Eiswaffel.
+Food|die Erbse|pea|Die Suppe hat Erbsen und Karotten.
+Food|die Erdbeere|strawberry|Im Sommer esse ich Erdbeeren.
+Food|die Erdnuss|peanut|Bist du allergisch gegen Erdnüsse?
+Food|der Espresso|espresso|Nach dem Essen trinke ich einen Espresso.
+Food|essen|to eat|Wir essen zusammen.
+Food|die Essenszeit|mealtime|Abends ist unsere gemeinsame Essenszeit.
+Food|der Essig|vinegar|Ich mache Salat mit Öl und Essig.
+Food|der Esslöffel|tablespoon|Gib zwei Esslöffel Öl in die Pfanne.
+Food|die Feige|fig|Frische Feigen sind sehr süß.
+Food|der Fenchel|fennel|Fencheltee hilft bei Bauchschmerzen.
+Food|der Feta|feta cheese|In den griechischen Salat kommt Feta.
+Food|das Fett|fat / grease|Das Fleisch hat wenig Fett.
+Food|das Filet|fillet|Er bestellt ein Stück Filet.
+Food|der Fisch|fish|Am Freitag essen wir Fisch.
+Food|das Fleisch|meat|Ich esse kein Fleisch.
+Food|die Fleischerei|butcher shop|Wir kaufen das Fleisch in der Fleischerei.
+Food|die Forelle|trout|Im Restaurant bestellen wir Forelle.
+Food|der Frischkäse|cream cheese|Ich esse Toast mit Frischkäse.
+Food|die Frühlingszwiebel|spring onion|Schneide die Frühlingszwiebeln klein.
+Food|das Frühstück|breakfast|Ich esse um acht Frühstück.
+Food|die Garnele|shrimp / prawn|Ich mag Nudeln mit Garnelen.
+Food|die Gaststätte|restaurant / pub|In der Gaststätte gibt es lokale Küche.
+Food|das Geflügel|poultry|Ich esse lieber Geflügel als Rind.
+Food|das Gemüse|vegetables|Ich esse viel Gemüse.
+Food|die Gemüsebrühe|vegetable broth|Für die Suppe brauchen wir Gemüsebrühe.
+Food|das Gericht|dish / meal|Dieses Gericht schmeckt wunderbar.
+Food|das Getränk|drink / beverage|Welches Getränk möchten Sie bestellen?
+Food|das Gewürz|spice|Pfeffer ist ein bekanntes Gewürz.
+Food|die Gewürze|spices|Indische Küche benutzt viele Gewürze.
+Food|die Gnocchi|gnocchi|Heute kochen wir Gnocchi mit Tomatensoße.
+Food|der Granatapfel|pomegranate|Im Salat sind Kerne vom Granatapfel.
+Food|die Grapefruit|grapefruit|Zum Frühstück esse ich eine Grapefruit.
+Food|das Graubrot|brown/rye bread|Graubrot bleibt lange frisch.
+Food|die Grüne Bohne|green bean|Wir kochen grüne Bohnen als Beilage.
+Food|der Grüne Tee|green tea|Grüner Tee ist sehr gesund.
+Food|die Gurke|cucumber|Ich schneide die Gurke in den Salat.
+Food|der Haferdrink|oat milk|Ich trinke Kaffee mit Haferdrink.
+Food|die Haferflocken|oats|Haferflocken sind gut zum Frühstück.
+Food|das Hähnchen|chicken|Das Hähnchen schmeckt sehr gut.
+Food|der Hamburger|hamburger|Wir essen selten Hamburger.
+Food|die Haselnuss|hazelnut|Ich mag Eis mit Haselnuss.
+Food|das Hauptgericht|main course|Das Hauptgericht ist Fisch.
+Food|die Hefe|yeast|Für das Brot brauchen wir Hefe.
+Food|die Heidelbeere|blueberry|Ich mische Heidelbeeren ins Müsli.
+Food|die Himbeere|raspberry|Der Kuchen hat frische Himbeeren.
+Food|der Honig|honey|Ich trinke Tee mit Honig.
+Food|die Hühnerbrühe|chicken broth|Hühnerbrühe hilft bei Erkältung.
+Food|der Ingwer|ginger|Tee mit Ingwer hilft bei Erkältung.
+Food|der Joghurt|yogurt|Ich esse morgens Joghurt mit Obst.
+Food|die Johannisbeere|currant|Die Johannisbeeren sind etwas sauer.
+Food|der Kaffee|coffee|Ich trinke Kaffee.
+Food|der Kaffeefilter|coffee filter|Wir haben keine Kaffeefilter mehr.
+Food|der Kakao|cocoa / hot chocolate|Die Kinder trinken warmen Kakao.
+Food|die Kalorie|calorie|Das Eis hat viele Kalorien.
+Food|die Karotte|carrot|Die Karotte ist gesund.
+Food|die Kartoffel|potato|Wir kochen heute Kartoffeln.
+Food|der Käse|cheese|Ich kaufe ein Stück Käse.
+Food|der Keks|cookie / biscuit|Möchtest du einen Keks zum Kaffee?
+Food|der Kellner|waiter|Der Kellner bringt die Speisekarte.
+Food|der Ketchup|ketchup|Die Kinder mögen Pommes mit Ketchup.
+Food|die Kichererbse|chickpea|Hummus wird aus Kichererbsen gemacht.
+Food|die Kirsche|cherry|Kirschen sind im Juni reif.
+Food|die Kiwi|kiwi|Die Kiwi hat viel Vitamin C.
+Food|der Knoblauch|garlic|Ich koche gern mit Knoblauch.
+Food|die Knolle|bulb / tuber|Das ist eine Knolle Knoblauch.
+Food|kochen|to cook|Ich koche gern.
+Food|der Kochlöffel|wooden spoon|Rühr die Soße mit dem Kochlöffel um.
+Food|der Kohl|cabbage|Kohl ist im Winter sehr günstig.
+Food|die Kokosnuss|coconut|Das Wasser aus der Kokosnuss schmeckt frisch.
+Food|der Koriander|coriander / cilantro|Magst du Koriander im Curry?
+Food|die Kresse|cress|Auf dem Brot ist frische Kresse.
+Food|der Kuchen|cake|Meine Oma backt einen Kuchen.
+Food|der Kümmel|caraway / cumin|Brot mit Kümmel schmeckt würzig.
+Food|der Kürbis|pumpkin / squash|Im Herbst kochen wir Kürbissuppe.
+Food|die Lasagne|lasagna|Sonntags gibt es bei uns Lasagne.
+Food|der Lauch|leek|Wir kochen eine Suppe mit Lauch.
+Food|lecker|tasty|Das ist sehr lecker.
+Food|die Limette|lime|Ich trinke Wasser mit Limette.
+Food|die Limonade|lemonade / soda|Die Limonade ist mir zu süß.
+Food|die Linse|lentil|Linsen haben viel Protein.
+Food|die Linsensuppe|lentil soup|Die Linsensuppe schmeckt wunderbar.
+Food|der Mais|corn / maize|Mais mag ich im Salat.
+Food|die Mandel|almond|Ich esse gern geröstete Mandeln.
+Food|die Mango|mango|Die Mango ist reif und saftig.
+Food|die Marmelade|jam / marmalade|Ich esse Brot mit Marmelade.
+Food|das Mehl|flour|Für den Kuchen brauchen wir Mehl.
+Food|die Melone|melon|Im Sommer esse ich kalte Melone.
+Food|die Milch|milk|Die Milch ist kalt.
+Food|das Mineralwasser|mineral water|Ein Mineralwasser mit Kohlensäure, bitte.
+Food|das Mittagessen|lunch|Das Mittagessen ist fertig.
+Food|die Möhre|carrot|Die Möhren sind sehr knackig.
+Food|der Mozzarella|mozzarella|Auf der Pizza ist viel Mozzarella.
+Food|das Müsli|muesli / cereal|Ich esse Müsli mit Milch und Obst.
+Food|der Nachtisch|dessert|Zum Nachtisch gibt es Eis.
+Food|die Nudeln|noodles / pasta|Ich esse gern Nudeln.
+Food|die Nuss|nut|Nüsse sind ein gesunder Snack.
+Food|der Nusskuchen|nut cake|Meine Tante hat Nusskuchen gebacken.
+Food|das Obst|fruit|Ich esse jeden Tag Obst.
+Food|das Öl|oil|Wir braten das Gemüse in Olivenöl.
+Food|die Olive|olive|Auf der Pizza sind schwarze Oliven.
+Food|die Orange|orange|Die Orange ist süß.
+Food|der Oregano|oregano|Gib etwas Oregano auf die Pizza.
+Food|die Paprika|bell pepper|Rote Paprika schmeckt süß.
+Food|die Petersilie|parsley|Gib etwas Petersilie über die Kartoffeln.
+Food|der Pfannkuchen|pancake|Sonntags backen wir Pfannkuchen.
+Food|der Pfeffer|pepper|Gib ein bisschen Pfeffer auf die Suppe.
+Food|der Pfefferstreuer|pepper shaker|Der Pfefferstreuer steht links.
+Food|der Pfirsich|peach|Ich kaufe vier reife Pfirsiche.
+Food|die Pflaume|plum|Im Herbst backen wir Pflaumenkuchen.
+Food|der Pilz|mushroom|Magst du Pizza mit Pilzen?
+Food|die Pizza|pizza|Ich bestelle eine Pizza.
+Food|die Pommes|french fries|Einmal Pommes, bitte!
+Food|der Puderzucker|powdered sugar|Streu Puderzucker auf den Kuchen.
+Food|der Quark|quark / curd cheese|Quark ist in Deutschland sehr beliebt.
+Food|die Rechnung|bill|Die Rechnung, bitte.
+Food|der Reis|rice|Zu dem Curry essen wir Reis.
+Food|das Restaurant|restaurant|Das Restaurant ist sehr gut.
+Food|das Rindfleisch|beef|Wir essen heute Rindfleisch mit Reis.
+Food|der Rosmarin|rosemary|Kartoffeln mit Rosmarin schmecken toll.
+Food|der Safran|saffron|Safran ist ein sehr teures Gewürz.
+Food|der Saft|juice|Möchtest du ein Glas Orangensaft?
+Food|die Sahne|cream|Möchtest du Kuchen mit Sahne?
+Food|die Salami|salami|Auf der Pizza ist Salami.
+Food|der Salat|salad|Ich esse einen Salat zum Mittagessen.
+Food|das Salz|salt|Gib mir bitte das Salz.
+Food|der Salzstreuer|salt shaker|Reich mir bitte den Salzstreuer.
+Food|die Schalotte|shallot|Die Schalotte ist milder als die Zwiebel.
+Food|die Scheibe|slice|Möchtest du noch eine Scheibe Brot?
+Food|der Schinken|ham|Er isst ein Brot mit Schinken.
+Food|der Schnittlauch|chives|Auf das Brot kommt frischer Schnittlauch.
+Food|die Schokolade|chocolate|Ich mag dunkle Schokolade.
+Food|der Schwarze Tee|black tea|Ich trinke gern schwarzen Tee.
+Food|das Schweinefleisch|pork|Ich esse kein Schweinefleisch.
+Food|der Sellerie|celery|Wir brauchen Sellerie für die Suppe.
+Food|der Senf|mustard|Ich esse Würstchen mit Senf.
+Food|der Sesam|sesame|Das Brötchen ist mit Sesam bestreut.
+Food|die Sojasoße|soy sauce|Ich esse Reis mit Sojasoße.
+Food|die Soße|sauce|Die Soße passt perfekt zu den Nudeln.
+Food|der Spargel|asparagus|Im Frühling isst man gern Spargel.
+Food|die Speisekarte|menu|Die Speisekarte, bitte.
+Food|der Spinat|spinach|Spinat enthält viel Eisen.
+Food|die Suppe|soup|Eine heiße Suppe tut im Winter gut.
+Food|der Tee|tea|Ich trinke gern Tee.
+Food|der Teelöffel|teaspoon|Ich nehme einen Teelöffel Zucker.
+Food|der Thunfisch|tuna|Der Thunfischsalat schmeckt frisch.
+Food|der Thymian|thyme|Gib eine Prise Thymian in die Soße.
+Food|die Tiefkühlpizza|frozen pizza|Heute mache ich schnell eine Tiefkühlpizza.
+Food|der Toast|toast|Morgens mache ich mir zwei Toast.
+Food|die Tomate|tomato|Die Tomaten sind frisch.
+Food|die Traube|grape|Die Trauben sind grün.
+Food|trinken|to drink|Ich trinke Tee.
+Food|das Trinkgeld|tip|Ich gebe fünf Euro Trinkgeld.
+Food|die Vanille|vanilla|Ich mag Eis mit Vanillegeschmack.
+Food|das Vollkornbrot|whole grain bread|Vollkornbrot ist sehr gesund.
+Food|die Vorspeise|starter|Als Vorspeise nehme ich eine Suppe.
+Food|die Wassermelone|watermelon|Im Sommer liebe ich Wassermelone.
+Food|der Wein|wine|Möchten Sie ein Glas Wein?
+Food|das Weißbrot|white bread|Ich esse lieber Vollkorn- als Weißbrot.
+Food|die Wurst|sausage|Auf dem Brot liegt eine Wurst.
+Food|der Zimt|cinnamon|Apfelkuchen schmeckt mit Zimt am besten.
+Food|die Zitrone|lemon|Ich trinke Tee mit Zitrone.
+Food|die Zucchini|zucchini|Wir braten Zucchini in der Pfanne.
+Food|der Zucker|sugar|Ich nehme keinen Zucker.
+Food|die Zwiebel|onion|Ich schneide eine Zwiebel.
+Housing|der Abfluss|drain|Der Abfluss in der Küche ist verstopft.
+Housing|der Abstellraum|storage room|Der Staubsauger steht im Abstellraum.
+Housing|die Altbauwohnung|old-building apartment|Altbauwohnungen haben hohe Decken.
+Housing|der Anstrich|coat of paint|Die Wand braucht einen neuen Anstrich.
+Housing|die Arbeitsplatte|countertop|Die Arbeitsplatte ist sauber.
+Housing|das Arbeitszimmer|home office / study|Er arbeitet im Arbeitszimmer.
+Housing|der Aufzug|elevator|Leider ist der Aufzug kaputt.
+Housing|der Backofen|oven|Die Pizza ist im Backofen.
+Housing|die Badewanne|bathtub|Ich entspanne mich in der Badewanne.
+Housing|der Balkon|balcony|Die Wohnung hat einen kleinen Balkon.
+Housing|der Balkonblick|balcony view|Wir haben einen schönen Balkonblick.
+Housing|der Balkonboden|balcony floor|Wir reinigen den Balkonboden.
+Housing|der Balkonkasten|balcony planter|Ich pflanze Blumen in den Balkonkasten.
+Housing|der Balkontisch|balcony table|Auf dem Balkontisch stehen zwei Tassen.
+Housing|das Baujahr|year built|Das Baujahr des Hauses ist 1995.
+Housing|der Besitzer|owner|Er ist der Besitzer der Wohnung.
+Housing|die Bettwäsche|bed linen|Ich wechsle die Bettwäsche.
+Housing|der Boden|floor / ground|Der Boden ist aus Holz.
+Housing|der Bodenbelag|flooring|Der Bodenbelag im Flur ist neu.
+Housing|der Briefkasten|mailbox|Ich schaue jeden Tag in den Briefkasten.
+Housing|das Dach|roof|Das Dach ist nach dem Sturm kaputt.
+Housing|der Dachdecker|roofer|Der Dachdecker repariert das Dach.
+Housing|das Dachfenster|skylight / roof window|Im Schlafzimmer gibt es ein Dachfenster.
+Housing|die Dachgeschosswohnung|attic apartment|Eine Dachgeschosswohnung ist im Sommer warm.
+Housing|die Deckenlampe|ceiling light|Die Deckenlampe ist sehr hell.
+Housing|der Dielenboden|wooden floorboards|Der Dielenboden sieht sehr schön aus.
+Housing|die Doppelverglasung|double glazing|Die Fenster haben Doppelverglasung.
+Housing|die Dusche|shower|Die Dusche ist heute kalt.
+Housing|der Duschvorhang|shower curtain|Wir kaufen einen neuen Duschvorhang.
+Housing|die Eigentumswohnung|condominium / owned flat|Sie haben eine Eigentumswohnung gekauft.
+Housing|die Einbauküche|fitted kitchen|Die Wohnung hat eine moderne Einbauküche.
+Housing|das Einfamilienhaus|single-family house|Sie wohnen in einem Einfamilienhaus.
+Housing|der Eingangsbereich|entrance area|Der Eingangsbereich ist sehr hell.
+Housing|die Einzimmerwohnung|studio apartment|Eine Einzimmerwohnung reicht mir aus.
+Housing|der Elektriker|electrician|Der Elektriker prüft die Steckdose.
+Housing|der Energieausweis|energy certificate|Der Vermieter zeigt den Energieausweis.
+Housing|das Erdgeschoss|ground floor|Der Briefkasten ist im Erdgeschoss.
+Housing|der Esstisch|dining table|Wir sitzen alle am Esstisch.
+Housing|der Estrich|screed / subfloor|Der Estrich muss noch trocknen.
+Housing|die Etage|floor / level|Mein Büro ist in der zweiten Etage.
+Housing|die Fassade|facade|Die Fassade wird gerade renoviert.
+Housing|die Fensterbank|windowsill|Die Katze sitzt auf der Fensterbank.
+Housing|das Fensterbrett|windowsill|Auf dem Fensterbrett stehen Blumen.
+Housing|die Fernwärme|district heating|Das Haus wird mit Fernwärme geheizt.
+Housing|die Fliese|tile|Die Fliesen im Bad sind weiß.
+Housing|der Flur|hallway / corridor|Die Schuhe stehen im Flur.
+Housing|die Fußbodenheizung|floor heating|Im Bad gibt es eine Fußbodenheizung.
+Housing|die Garage|garage|Das Auto steht in der Garage.
+Housing|die Gardine|curtain / drape|Die Gardinen sind weiß.
+Housing|der Gartenschuppen|garden shed|Die Werkzeuge sind im Gartenschuppen.
+Housing|das Gas|gas|Wir kochen mit Gas.
+Housing|der Gasherd|gas stove|Sie kocht gern auf einem Gasherd.
+Housing|das Gebäude|building|Das Gebäude ist sehr modern.
+Housing|die Glasfaser|fiber optic|Das Haus hat schnelles Glasfaser.
+Housing|die Grundmiete|base rent|Die Grundmiete bleibt gleich.
+Housing|der Handtuchhalter|towel rack|Das Handtuch hängt am Handtuchhalter.
+Housing|der Hausanschluss|house utility connection|Der Hausanschluss wurde geprüft.
+Housing|der Hausmeister|caretaker / janitor|Bei Problemen hilft der Hausmeister.
+Housing|die Hausordnung|house rules|Bitte beachten Sie die Hausordnung.
+Housing|die Hausratversicherung|household insurance|Wir haben eine Hausratversicherung abgeschlossen.
+Housing|die Haustür|front door|Mach bitte die Haustür zu.
+Housing|die Hausverwaltung|property management|Ich schreibe der Hausverwaltung.
+Housing|der Heizkörper|radiator|Der Heizkörper im Schlafzimmer bleibt kalt.
+Housing|die Heizperiode|heating season|Die Heizperiode beginnt im Oktober.
+Housing|die Heizung|heating|Die Heizung funktioniert nicht.
+Housing|der Herd|stove / cooker|Das Essen steht auf dem Herd.
+Housing|das Hochhaus|high-rise building|Ich wohne in einem Hochhaus.
+Housing|der Hof|courtyard / yard|Die Kinder spielen im Hof.
+Housing|die Immobilie|real estate / property|Immobilien sind in der Stadt sehr teuer.
+Housing|die Kaltmiete|base rent (without utilities)|Die Kaltmiete beträgt 600 Euro.
+Housing|die Kaution|security deposit|Die Kaution beträgt zwei Monatsmieten.
+Housing|der Kellerraum|basement storage room|Der Kellerraum ist trocken.
+Housing|die Kellerwohnung|basement apartment|Die Kellerwohnung ist im Sommer kühl.
+Housing|der Klempner|plumber|Der Klempner kommt heute Nachmittag.
+Housing|die Klimaanlage|air conditioning|Im Sommer brauchen wir die Klimaanlage.
+Housing|die Klingel|doorbell|Die Klingel funktioniert nicht.
+Housing|die Kücheneinrichtung|kitchen fittings|Die Kücheneinrichtung ist modern.
+Housing|die Küchenzeile|kitchenette|Die Wohnung hat eine kleine Küchenzeile.
+Housing|der Kühlschrank|fridge|Die Milch steht im Kühlschrank.
+Housing|die Lage|location|Die Lage der Wohnung ist perfekt.
+Housing|der Lichtschalter|light switch|Der Lichtschalter ist neben der Tür.
+Housing|der Maler|painter|Der Maler streicht das Wohnzimmer.
+Housing|die Markise|awning|Wir machen die Markise auf dem Balkon auf.
+Housing|die Matratze|mattress|Die neue Matratze ist sehr bequem.
+Housing|die Miete|rent|Die Miete kostet 700 Euro pro Monat.
+Housing|der Mieter|tenant|Der Mieter zahlt die Miete pünktlich.
+Housing|die Mietpreisbremse|rent control|In der Stadt gilt die Mietpreisbremse.
+Housing|der Mietvertrag|rental contract / lease|Ich unterschreibe morgen den Mietvertrag.
+Housing|die Mikrowelle|microwave|Das Essen ist in der Mikrowelle.
+Housing|die Möbel|furniture|Die Möbel sind neu.
+Housing|die Mülltrennung|waste separation|In Deutschland ist Mülltrennung wichtig.
+Housing|der Nachbar|neighbor|Mein Nachbar ist freundlich.
+Housing|die Nachbarin|female neighbor|Meine Nachbarin gießt die Blumen.
+Housing|der Nachbarort|neighboring town|Er wohnt im Nachbarort.
+Housing|die Nachbarschaftshilfe|neighborhood help|Hier gibt es tolle Nachbarschaftshilfe.
+Housing|der Nachmieter|next tenant|Ich suche einen Nachmieter für Juni.
+Housing|die Nebenkosten|utility costs|Die Nebenkosten sind dieses Jahr gestiegen.
+Housing|das Parkett|parquet flooring|Im Schlafzimmer liegt Parkett.
+Housing|die Putzfrau|cleaner|Einmal pro Woche kommt eine Putzfrau.
+Housing|der Rauchmelder|smoke detector|Jedes Zimmer braucht einen Rauchmelder.
+Housing|die Raumtemperatur|room temperature|Die Raumtemperatur ist angenehm.
+Housing|das Regal|shelf / bookcase|Die Bücher stehen im Regal.
+Housing|die Renovierung|renovation|Die Renovierung der Küche dauert eine Woche.
+Housing|der Rohbau|shell construction|Der Rohbau ist schon fertig.
+Housing|der Rohrbruch|pipe burst|Es gibt einen Rohrbruch im Keller.
+Housing|der Rollladen|roller shutter|Abends mache ich die Rollläden runter.
+Housing|die Schalldämmung|soundproofing|Die Schalldämmung ist sehr gut.
+Housing|das Schlafzimmer|bedroom|Mein Schlafzimmer ist sehr ruhig.
+Housing|das Schloss|lock|Der Schlüssel passt nicht ins Schloss.
+Housing|der Schornstein|chimney|Aus dem Schornstein kommt Rauch.
+Housing|der Schrank|wardrobe / cupboard|Die Kleidung ist im Schrank.
+Housing|der Schreibtisch|desk|Mein Laptop steht auf dem Schreibtisch.
+Housing|die Schublade|drawer|Die Stifte sind in der Schublade.
+Housing|der Schuhschrank|shoe cabinet|Die Schuhe stehen im Schuhschrank.
+Housing|der Sessel|armchair|Mein Großvater sitzt im Sessel.
+Housing|die Sicherung|fuse / circuit breaker|Die Sicherung ist rausgeflogen.
+Housing|das Sofa|sofa / couch|Abends sitze ich gern auf dem Sofa.
+Housing|der Sperrmüll|bulky waste|Morgen wird der Sperrmüll abgeholt.
+Housing|der Spiegelschrank|mirrored cabinet|Im Bad hängt ein Spiegelschrank.
+Housing|die Spüle|kitchen sink|Das Geschirr steht in der Spüle.
+Housing|die Spülmaschine|dishwasher|Die Spülmaschine ist kaputt.
+Housing|der Stock|floor / story|Ich wohne im dritten Stock.
+Housing|der Strom|electricity|Der Strom ist im Preis inklusive.
+Housing|die Tapete|wallpaper|Die neue Tapete sieht hell aus.
+Housing|der Toaster|toaster|Der Toaster steht neben dem Kühlschrank.
+Housing|die Toilette|toilet|Wo ist die Toilette, bitte?
+Housing|die Treppe|stairs|Ich nehme die Treppe.
+Housing|die Türglocke|doorbell|Die Türglocke ist leider zu leise.
+Housing|die Untermiete|sublet|Ich wohne zur Untermiete.
+Housing|der Vermieter|landlord|Mein Vermieter wohnt im Erdgeschoss.
+Housing|der Vorhang|curtain|Mach bitte den Vorhang zu.
+Housing|der Vorraum|vestibule / foyer|Im Vorraum ist Platz für Jacken.
+Housing|die Wand|wall|Die Wand ist weiß gestrichen.
+Housing|die Warmmiete|total rent (with utilities)|In der Warmmiete sind Heizung und Wasser enthalten.
+Housing|das Waschbecken|bathroom sink|Die Seife liegt auf dem Waschbecken.
+Housing|der Wäschekorb|laundry basket|Die schmutzige Wäsche liegt im Wäschekorb.
+Housing|der Wasserhahn|faucet / tap|Der Wasserhahn in der Küche tropft.
+Housing|die WG|shared flat|Ich wohne in einer WG.
+Housing|die Wohnungstür|apartment door|Vergiss nicht, die Wohnungstür abzuschließen.
+Housing|das Wohnzimmer|living room|Wir sitzen abends im Wohnzimmer.
+Travel|abfahren|to depart|Der Zug fährt um zehn ab.
+Travel|die Abfahrt|departure (train/bus)|Die Abfahrt ist von Gleis vier.
+Travel|der Abflug|departure (flight)|Unser Abflug ist früh am Morgen.
+Travel|das Abteil|compartment|Wir sitzen in einem ruhigen Abteil.
+Travel|die Ampel|traffic light|An der Ampel müssen Sie links abbiegen.
+Travel|ankommen|to arrive|Wir kommen um zwei an.
+Travel|die Ankunft|arrival|Die Ankunft ist um 18:30 Uhr.
+Travel|der Anschluss|connection|Ich habe den Anschluss verpasst.
+Travel|der Aufenthalt|stay|Ich wünsche Ihnen einen angenehmen Aufenthalt.
+Travel|der Ausflug|day trip / excursion|Am Wochenende machen wir einen Ausflug.
+Travel|der Ausflugsdampfer|excursion boat|Wir fahren mit dem Ausflugsdampfer.
+Travel|der Ausflugsort|excursion destination|Der See ist ein beliebter Ausflugsort.
+Travel|der Ausgang|exit|Wo ist der Ausgang?
+Travel|die Auskunft|information / inquiry|Fragen Sie bitte an der Auskunft.
+Travel|das Ausland|abroad|Ich möchte im Ausland arbeiten.
+Travel|die Ausreise|exit / departure (from a country)|Bei der Ausreise wird der Pass kontrolliert.
+Travel|die Aussicht|view|Von hier hat man eine tolle Aussicht.
+Travel|der Ausweis|ID card|Haben Sie Ihren Ausweis?
+Travel|die Autobahn|highway / motorway|Auf der Autobahn gibt es Stau.
+Travel|die Autovermietung|car rental|Die Autovermietung ist gleich links.
+Travel|die Bahn|rail / train|Ich reise oft mit der Bahn.
+Travel|die BahnCard|rail discount card|Mit der BahnCard spart man Geld.
+Travel|der Bahnhof|train station|Der Bahnhof ist nah.
+Travel|der Bahnhofsvorplatz|station square|Wir treffen uns am Bahnhofsvorplatz.
+Travel|die Bahnlinie|railway line|Diese Bahnlinie wird gerade gebaut.
+Travel|der Bahnsteig|platform|Wir treffen uns auf dem Bahnsteig.
+Travel|das Bahnticket|train ticket|Mein Bahnticket ist auf dem Handy.
+Travel|der Bahnübergang|railroad crossing|Am Bahnübergang müssen wir warten.
+Travel|die Bahnverbindung|train connection|Die Bahnverbindung nach Berlin ist gut.
+Travel|die Baustelle|construction site|Auf der Baustelle ist viel Lärm.
+Travel|die Beinfreiheit|legroom|Im Flugzeug ist wenig Beinfreiheit.
+Travel|das Bergsteigen|mountaineering|Bergsteigen ist ein beliebtes Hobby.
+Travel|der Bergweg|mountain trail|Der Bergweg ist ziemlich steil.
+Travel|das Boarding|boarding|Das Boarding beginnt in zwanzig Minuten.
+Travel|das Bordbistro|onboard bistro|Im Bordbistro gibt es Kaffee und Snacks.
+Travel|die Bordkarte|boarding pass|Zeigen Sie bitte Ihre Bordkarte.
+Travel|die Botschaft|embassy|Ich habe einen Termin bei der Botschaft.
+Travel|die Brücke|bridge|Wir gehen über die Brücke.
+Travel|die Buchung|booking|Meine Buchung wurde bestätigt.
+Travel|die Bundesstraße|federal highway|Wir fahren auf der Bundesstraße.
+Travel|der Busfahrer|bus driver|Frag bitte den Busfahrer nach dem Weg.
+Travel|der Campingplatz|campsite|Der Campingplatz liegt direkt am See.
+Travel|der Check-in-Schalter|check-in counter|Gehen Sie zum Check-in-Schalter zwei.
+Travel|das Doppelzimmer|double room|Wir haben ein Doppelzimmer reserviert.
+Travel|das Dorf|village|Mein Opa wohnt in einem kleinen Dorf.
+Travel|die Durchfahrt|passage / through traffic|Die Durchfahrt ist hier verboten.
+Travel|die Durchsage|announcement|Hörst du die Durchsage am Gleis?
+Travel|die Einbahnstraße|one-way street|Das ist eine Einbahnstraße.
+Travel|der Eingang|entrance|Der Eingang ist links.
+Travel|die Einreise|entry (into a country)|Für die Einreise braucht man einen Pass.
+Travel|der Eintritt|admission|Der Eintritt kostet fünf Euro.
+Travel|die Eintrittskarte|admission ticket|Die Eintrittskarte kostet zehn Euro.
+Travel|die Einzelfahrkarte|single ticket|Eine Einzelfahrkarte kostet drei Euro.
+Travel|das Einzelzimmer|single room|Ich möchte ein ruhiges Einzelzimmer.
+Travel|die Entfernung|distance|Die Entfernung ist nicht groß.
+Travel|die Ermäßigung|discount / concession|Gibt es eine Ermäßigung für Studenten?
+Travel|die Fähre|ferry|Wir fahren mit der Fähre zur Insel.
+Travel|der Fahrer|driver|Der Fahrer wartet vor dem Hotel.
+Travel|der Fahrgast|passenger|Alle Fahrgäste müssen ein Ticket haben.
+Travel|die Fahrgemeinschaft|carpool|Wir bilden eine Fahrgemeinschaft zur Arbeit.
+Travel|die Fahrkarte|ticket|Ich kaufe eine Fahrkarte.
+Travel|die Fahrkartenkontrolle|ticket inspection|Heute war eine Fahrkartenkontrolle im Zug.
+Travel|der Fahrplan|schedule / timetable|Laut Fahrplan kommt der Bus gleich.
+Travel|die Fahrplanauskunft|timetable info|Ich schaue in die Fahrplanauskunft.
+Travel|das Fahrrad|bicycle|Ich fahre oft mit dem Fahrrad.
+Travel|der Fahrschein|ticket|Hast du deinen Fahrschein schon entwertet?
+Travel|der Fensterplatz|window seat|Ich möchte einen Fensterplatz.
+Travel|der Fernbus|long-distance bus|Der Fernbus ist oft günstiger als der Zug.
+Travel|die Feuerwehr|fire department|Die Feuerwehr kommt sofort.
+Travel|der Flug|flight|Der Flug dauert acht Stunden.
+Travel|die Fluggesellschaft|airline|Welche Fluggesellschaft nehmen Sie?
+Travel|der Flughafen|airport|Der Flughafen ist weit.
+Travel|der Flughafenbus|airport bus|Der Flughafenbus fährt alle zwanzig Minuten.
+Travel|die Flugnummer|flight number|Wie lautet Ihre Flugnummer?
+Travel|der Flugsteig|gate / boarding bridge|Gehen Sie bitte zum Flugsteig sieben.
+Travel|die Flugstrecke|flight route|Die Flugstrecke ist sehr kurz.
+Travel|das Flugticket|plane ticket|Ich drucke mein Flugticket aus.
+Travel|das Flugzeug|airplane|Das Flugzeug landet um vier Uhr.
+Travel|der Fremdenverkehr|tourism|Der Fremdenverkehr ist hier wichtig.
+Travel|der Führerschein|driver’s license|Haben Sie Ihren Führerschein dabei?
+Travel|die Führung|guided tour|Die Führung beginnt um zwei Uhr.
+Travel|das Fundbüro|lost property office|Ich frage im Fundbüro.
+Travel|die Fußgängerzone|pedestrian zone|In der Fußgängerzone gibt es viele Läden.
+Travel|der Gangplatz|aisle seat|Er bevorzugt einen Gangplatz.
+Travel|das Gate|boarding gate|Wir warten am Gate B12.
+Travel|geöffnet|open|Das Büro ist geöffnet.
+Travel|das Gepäck|luggage|Mein Gepäck ist schwer.
+Travel|die Gepäckaufgabe|baggage drop|Die Gepäckaufgabe ist am Schalter vier.
+Travel|der Gepäckträger|porter / luggage rack|Das Fahrrad hat einen Gepäckträger.
+Travel|der Gepäckwagen|luggage cart|Ich hole einen Gepäckwagen.
+Travel|geschlossen|closed|Das Geschäft ist geschlossen.
+Travel|die Geschwindigkeit|speed|Die Geschwindigkeit ist hier begrenzt.
+Travel|das Gleis|platform|Der Zug fährt auf Gleis fünf.
+Travel|die Grenze|border|Wir erreichen die Grenze.
+Travel|die Grenzpolizei|border police|Die Grenzpolizei kontrolliert die Ausweise.
+Travel|der Grenzübergang|border crossing|Am Grenzübergang warten wir kurz.
+Travel|der Hafen|harbor / port|Die Schiffe liegen im Hafen.
+Travel|die Halbpension|half board|Das Hotel bietet Halbpension an.
+Travel|die Haltestelle|bus stop|Die Haltestelle ist hier.
+Travel|das Handgepäck|carry-on luggage|Mein Laptop ist im Handgepäck.
+Travel|der Hauptbahnhof|main station|Wir treffen uns vor dem Hauptbahnhof.
+Travel|die Hauptsaison|peak season|In der Hauptsaison ist alles ausgebucht.
+Travel|die Hauptstraße|main street|Fahren Sie geradeaus auf der Hauptstraße.
+Travel|die Hinfahrt|outbound journey|Die Hinfahrt war sehr angenehm.
+Travel|der Hochgeschwindigkeitszug|high-speed train|Der ICE ist ein Hochgeschwindigkeitszug.
+Travel|das Hostel|hostel|Das Hostel ist sehr günstig.
+Travel|das Hotel|hotel|Das Hotel ist günstig.
+Travel|die Hotelbuchung|hotel booking|Meine Hotelbuchung ist bestätigt.
+Travel|die Information|info desk|Die Information ist in der Mitte.
+Travel|die Insel|island|Im Sommer fliegen wir auf eine Insel.
+Travel|die Jugendherberge|youth hostel|Die Jugendherberge ist sehr günstig.
+Travel|die Jugendreise|youth trip|Er bucht eine Jugendreise nach Spanien.
+Travel|die Kabine|cabin|Unsere Kabine auf dem Schiff ist klein.
+Travel|die Karte|map / card|Hast du eine Karte von der Stadt?
+Travel|der Kreisverkehr|roundabout|Im Kreisverkehr nehmen Sie die zweite Ausfahrt.
+Travel|die Kreuzung|intersection|An der Kreuzung gehen Sie rechts.
+Travel|der Kurort|spa town|Baden-Baden ist ein bekannter Kurort.
+Travel|die Kurzstrecke|short-distance trip|Für die Kurzstrecke brauche ich ein billigeres Ticket.
+Travel|die Küste|coast|Die Küste ist sehr schön.
+Travel|das Land|country / countryside|Meine Eltern wohnen auf dem Land.
+Travel|die Landesgrenze|national border|Wir überqueren bald die Landesgrenze.
+Travel|die Landkarte|map|Auf der Landkarte sieht man den Weg.
+Travel|die Landschaft|landscape|Die Landschaft in den Alpen ist herrlich.
+Travel|die Landung|landing|Die Landung war sehr ruhig.
+Travel|die Langstrecke|long-distance trip|Auf der Langstrecke gibt es Essen an Bord.
+Travel|der Leihwagen|rental car|Wir haben einen Leihwagen reserviert.
+Travel|der Liegewagen|couchette car|Wir buchen Plätze im Liegewagen.
+Travel|der Mietwagen|rental car|Wir nehmen einen Mietwagen am Flughafen.
+Travel|die Monatskarte|monthly pass|Die Monatskarte lohnt sich für mich.
+Travel|der Nachtzug|night train|Ich fahre mit dem Nachtzug nach Zürich.
+Travel|der Nahverkehr|local transit|Der Nahverkehr in der Stadt ist zuverlässig.
+Travel|die Nebensaison|off-season|In der Nebensaison sind die Hotels billiger.
+Travel|der Notausgang|emergency exit|Der Notausgang ist grün markiert.
+Travel|der Ort|place / town|Der Ort ist sehr klein.
+Travel|die Panne|breakdown|Unser Auto hatte unterwegs eine Panne.
+Travel|der Parkplatz|parking lot|Gibt es hier einen Parkplatz?
+Travel|der Parkschein|parking ticket|Vergiss nicht, einen Parkschein zu kaufen.
+Travel|der Pass|passport|Vergessen Sie Ihren Pass nicht!
+Travel|der Passagier|passenger|Alle Passagiere sind an Bord.
+Travel|die Pension|guesthouse / B&B|Wir übernachten in einer kleinen Pension.
+Travel|der Pilot|pilot|Der Pilot begrüßt die Passagiere.
+Travel|der Platz|square / seat / space|Ist hier noch ein Platz frei?
+Travel|die Polizei|police|Rufen Sie bitte die Polizei!
+Travel|die Postkarte|postcard|Ich schreibe eine Postkarte.
+Travel|der Prospekt|brochure|Haben Sie einen Prospekt?
+Travel|die Radtour|bike tour|Am Sonntag machen wir eine Radtour.
+Travel|die Raststätte|rest stop / service area|Wir machen an der Raststätte Pause.
+Travel|die Reise|trip / journey|Gute Reise!
+Travel|das Reisebüro|travel agency|Wir buchen im Reisebüro.
+Travel|der Reisebus|coach / tour bus|Der Reisebus fährt pünktlich ab.
+Travel|der Reiseführer|travel guide|Ich lese einen Reiseführer über Wien.
+Travel|die Reisegruppe|tour group|Die Reisegruppe wartet vor dem Museum.
+Travel|die Reiseleitung|tour guide / management|Die Reiseleitung wartet am Ausgang.
+Travel|reisen|to travel|Ich reise gern.
+Travel|der Reisende|traveler|Die Reisenden warten am Gate.
+Travel|der Reisepass|passport|Mein Reisepass ist gültig.
+Travel|die Reiseroute|itinerary / route|Wir planen die Reiseroute für den Sommer.
+Travel|der Reisetermin|travel date|Unser Reisetermin steht schon fest.
+Travel|das Reiseziel|destination|Mein nächstes Reiseziel ist Österreich.
+Travel|die Reservierung|reservation|Ich habe eine Reservierung auf meinen Namen.
+Travel|die Richtung|direction|In welche Richtung fährt dieser Bus?
+Travel|die Rolltreppe|escalator|Nehmen Sie die Rolltreppe.
+Travel|die Rückfahrkarte|return ticket|Eine Rückfahrkarte nach Köln, bitte.
+Travel|die Rückfahrt|return journey|Auf der Rückfahrt haben wir geschlafen.
+Travel|der Rückflug|return flight|Mein Rückflug geht am Sonntagabend.
+Travel|der Ruhebereich|quiet zone (train)|Im Ruhebereich soll man leise sein.
+Travel|der Rundgang|walking tour|Der Rundgang durch die Altstadt dauert eine Stunde.
+Travel|die Rundreise|round trip / tour|Wir machen eine Rundreise durch Bayern.
+Travel|die S-Bahn|commuter train|Die S-Bahn hat fünf Minuten Verspätung.
+Travel|der Schaffner|conductor|Der Schaffner prüft die Fahrkarten.
+Travel|der Schalter|counter / ticket window|Fragen Sie bitte am Schalter drei.
+Travel|das Schiff|ship|Wir machen eine Reise mit dem Schiff.
+Travel|das Schild|sign|Das Schild ist rot.
+Travel|die Sehenswürdigkeit|sight / attraction|Wir besuchen viele Sehenswürdigkeiten.
+Travel|die Seilbahn|cable car|Mit der Seilbahn fahren wir auf den Berg.
+Travel|der Shuttlebus|shuttle bus|Der Shuttlebus bringt uns zum Hotel.
+Travel|der Sitzplatz|seat|Ist dieser Sitzplatz reserviert?
+Travel|der Speisewagen|dining car|Wir trinken einen Kaffee im Speisewagen.
+Travel|der Stadtbus|city bus|Der Stadtbus hält an der Ecke.
+Travel|der Stadtplan|city map|Ich brauche einen Stadtplan.
+Travel|das Stadtzentrum|city centre|Das Hotel liegt im Stadtzentrum.
+Travel|der Start|takeoff|Bitte schnallen Sie sich vor dem Start an.
+Travel|der Stau|traffic jam|Wir stehen seit einer Stunde im Stau.
+Travel|die Straßenbahn|tram|Die Straßenbahn hält direkt vor dem Haus.
+Travel|die Strecke|route / distance|Die Strecke ist sehr lang.
+Travel|die Tageskarte|day pass|Eine Tageskarte lohnt sich für heute.
+Travel|tanken|to refuel / get gas|Ich muss noch tanken.
+Travel|die Tankstelle|gas station|An der Tankstelle kann man auch Wasser kaufen.
+Travel|das Taxi|taxi|Wir nehmen ein Taxi.
+Travel|das Ticket|ticket|Zeigen Sie bitte Ihr Ticket.
+Travel|der Tourist|tourist|Im Sommer gibt es hier viele Touristen.
+Travel|die U-Bahn|subway / metro|Ich fahre mit der U-Bahn zur Arbeit.
+Travel|die Übernachtung|overnight stay|Die Übernachtung kostet 80 Euro.
+Travel|die Umleitung|detour|Wegen der Baustelle gibt es eine Umleitung.
+Travel|der Unfall|accident|Es gab einen Unfall auf der Straße.
+Travel|die Unterkunft|accommodation|Wir suchen eine günstige Unterkunft.
+Travel|der Urlaub|vacation / holiday|Im August mache ich zwei Wochen Urlaub.
+Travel|die Verbindung|connection|Die Verbindung nach Hamburg ist sehr schnell.
+Travel|der Verkehr|traffic|Heute ist viel Verkehr.
+Travel|die Verspätung|delay|Der Zug hat Verspätung.
+Travel|die Vorfahrt|right of way|Hier haben Sie Vorfahrt.
+Travel|die Währung|currency|Die Währung in Deutschland ist der Euro.
+Travel|der Wartesaal|waiting room|Wir sitzen im Wartesaal.
+Travel|die Wartezeit|waiting time|Die Wartezeit beträgt zehn Minuten.
+Travel|der Wechselkurs|exchange rate|Wie ist der aktuelle Wechselkurs?
+Travel|der Weg|way / path|Ich frage nach dem Weg.
+Travel|die Wochenkarte|weekly pass|Ich kaufe mir eine Wochenkarte.
+Travel|der Zoll|customs|Müssen wir etwas beim Zoll anmelden?
+Travel|der Zollbeamte|customs officer|Der Zollbeamte prüft unseren Koffer.
+Travel|die Zollkontrolle|customs check|Nach der Landung kommt die Zollkontrolle.
+Travel|der Zugbegleiter|train attendant|Der Zugbegleiter hilft uns mit dem Gepäck.
+Travel|der Zuschlag|surcharge|Für den ICE gibt es einen Zuschlag.
+Study & work|das Abitur|school-leaving exam|Er macht nächstes Jahr das Abitur.
+Study & work|der Abschluss|degree / graduation|Ich habe einen Abschluss in Betriebswirtschaft.
+Study & work|der Abschlussbericht|final report|Der Abschlussbericht ist endlich fertig.
+Study & work|der Abschnitt|section / paragraph|Lesen Sie bitte den ersten Abschnitt.
+Study & work|die Abstimmung|vote / coordination|Die Abstimmung findet heute statt.
+Study & work|die Abteilung|department|Ich arbeite in der IT-Abteilung.
+Study & work|die Akte|file / dossier|Die Akte liegt auf meinem Schreibtisch.
+Study & work|die Anforderung|requirement|Erfüllen Sie alle Anforderungen?
+Study & work|die Anfrage|inquiry / request|Ich habe eine Anfrage per E-Mail geschickt.
+Study & work|die Anlage|attachment / facility|Die Dateien sind in der Anlage.
 Study & work|die Anmeldung|registration|Die Anmeldung dauert zehn Minuten.
+Study & work|der Anspruch|claim / entitlement|Sie haben Anspruch auf Urlaub.
+Study & work|der Antrag|application|Ich stelle einen Antrag.
+Study & work|die Antwort|answer|Danke für die schnelle Antwort.
+Study & work|die Anwesenheit|attendance / presence|Anwesenheit ist im Kurs Pflicht.
+Study & work|die Arbeit|work / job|Die Arbeit macht Spaß.
+Study & work|arbeiten|to work|Ich arbeite heute.
+Study & work|der Arbeitgeber|employer|Mein Arbeitgeber bietet Homeoffice an.
+Study & work|der Arbeitnehmer|employee|Alle Arbeitnehmer haben Urlaubsanspruch.
+Study & work|die Arbeitslosigkeit|unemployment|Die Arbeitslosigkeit ist gesunken.
+Study & work|der Arbeitsplatz|workplace|Mein Arbeitsplatz ist sehr ruhig.
+Study & work|die Arbeitsprobe|work sample|Schicken Sie bitte eine Arbeitsprobe.
+Study & work|der Arbeitstag|workday|Mein Arbeitstag endet um fünf Uhr.
+Study & work|der Arbeitsvertrag|employment contract|Ich unterschreibe heute den Arbeitsvertrag.
+Study & work|die Arbeitsweise|working method|Ihre Arbeitsweise ist sehr effizient.
+Study & work|die Arbeitszeit|working hours|Meine Arbeitszeit beginnt um acht Uhr.
+Study & work|die Aufgabe|task / exercise|Die Aufgabe ist für morgen.
+Study & work|der Aufgabenbereich|area of responsibility|Das gehört zu meinem Aufgabenbereich.
+Study & work|die Aufgabenstellung|task description|Lies die Aufgabenstellung genau durch.
+Study & work|die Aufstiegsmöglichkeit|career opportunity|Die Firma bietet gute Aufstiegsmöglichkeiten.
+Study & work|der Auftrag|order / assignment|Wir haben einen neuen Auftrag bekommen.
+Study & work|die Ausbildung|vocational training|Er macht eine Ausbildung als Koch.
+Study & work|die Aushilfe|temporary worker|Er arbeitet als Aushilfe im Café.
+Study & work|die Aussprache|pronunciation|Deine Aussprache wird immer besser.
+Study & work|die Auswertung|evaluation / analysis|Die Auswertung der Daten dauert lange.
+Study & work|die Auszeit|time off / sabbatical|Sie nimmt eine kurze Auszeit vom Job.
+Study & work|der Auszubildende|apprentice / trainee|Der Auszubildende lernt schnell.
+Study & work|der Bachelor|bachelor’s degree|Ich habe einen Bachelor in Wirtschaft.
+Study & work|die Bedeutung|meaning|Was ist die Bedeutung von diesem Wort?
+Study & work|die Bedienung|service / operation|Die Bedienung des Programms ist leicht.
+Study & work|die Bedingung|condition / requirement|Das ist eine wichtige Bedingung.
+Study & work|die Beförderung|promotion|Sie freut sich über ihre Beförderung.
+Study & work|der Beisitzer|assessor / observer|Er sitzt als Beisitzer im Raum.
+Study & work|das Beispiel|example|Kannst du ein Beispiel nennen?
+Study & work|der Bericht|report|Ich schreibe den Bericht bis Freitag.
+Study & work|der Beruf|profession / job|Was sind Sie von Beruf?
+Study & work|der Berufsabschluss|vocational qualification|Ein Berufsabschluss ist oft nötig.
+Study & work|die Berufserfahrung|work experience|Ich habe drei Jahre Berufserfahrung.
+Study & work|die Bescheinigung|certificate / confirmation|Ich brauche eine Bescheinigung vom Kurs.
+Study & work|die Besprechung|meeting|Um zehn Uhr haben wir eine Besprechung.
+Study & work|die Bestätigung|confirmation|Ich warte auf die Bestätigung per E-Mail.
+Study & work|der Betreff|subject line (email)|Schreib das Thema in den Betreff.
+Study & work|die Beurteilung|assessment / review|Meine Beurteilung war sehr positiv.
+Study & work|der Bewerber|applicant|Es gibt viele Bewerber für die Stelle.
+Study & work|die Bewerbung|job / course application|Meine Bewerbung ist fertig.
+Study & work|die Bewerbungsfrist|application deadline|Die Bewerbungsfrist endet morgen.
+Study & work|die Bewertung|evaluation / rating|Die Bewertung der App ist sehr gut.
+Study & work|die Bibliografie|bibliography|Vergiss die Bibliografie am Ende nicht.
+Study & work|die Bibliothek|library|Die Bibliothek ist offen.
+Study & work|die Bilanz|balance sheet|Am Jahresende prüfen wir die Bilanz.
+Study & work|der Bildschirm|screen / monitor|Mein Bildschirm ist groß.
+Study & work|die Bildung|education|Bildung ist sehr wichtig.
+Study & work|der Bildungsurlaub|educational leave|Ich nehme eine Woche Bildungsurlaub.
+Study & work|der Bleistift|pencil|Kann ich mir deinen Bleistift leihen?
+Study & work|die Branche|industry / sector|In welcher Branche arbeiten Sie?
+Study & work|das Bruttogehalt|gross salary|Mein Bruttogehalt steht im Vertrag.
+Study & work|der Buchstabe|letter (of the alphabet)|Das Wort hat fünf Buchstaben.
+Study & work|das Budget|budget|Unser Budget ist begrenzt.
+Study & work|das Büro|office|Ich arbeite im Büro.
+Study & work|die Checkliste|checklist|Arbeite bitte die Checkliste ab.
+Study & work|der Chef|boss|Der Chef ist im Büro.
+Study & work|die Chefin|female boss|Die Chefin ist heute nicht im Büro.
+Study & work|die Datei|file|Ich sende dir die Datei per E-Mail.
+Study & work|die Daten|data|Bitte speichern Sie alle Daten.
+Study & work|der Datenschutz|data protection|Datenschutz ist in Deutschland sehr wichtig.
+Study & work|das Diagramm|chart / diagram|Das Diagramm zeigt einen Anstieg.
+Study & work|der Dialog|dialogue|Wir üben einen Dialog.
+Study & work|der Dienstplan|shift schedule|Der neue Dienstplan hängt im Büro.
+Study & work|die Dienstreise|business trip|Er ist auf einer Dienstreise in Wien.
+Study & work|das Diplom|diploma|Er hat sein Diplom bekommen.
+Study & work|der Direktor|director / principal|Der Direktor hält eine kurze Rede.
+Study & work|die Disziplin|discipline|Sprachen lernen braucht Disziplin.
+Study & work|der Dozent|lecturer / instructor|Der Dozent erklärt die Grammatik gut.
+Study & work|der Drucker|printer|Der Drucker hat kein Papier mehr.
+Study & work|der Ehrgeiz|ambition|Er hat viel Ehrgeiz im Studium.
+Study & work|die Eigenschaft|characteristic / quality|Geduld ist eine gute Eigenschaft.
+Study & work|die Eignung|suitability / aptitude|Der Test prüft die Eignung.
+Study & work|die Einarbeitung|onboarding / training|Die Einarbeitung dauert zwei Wochen.
+Study & work|das Einkommen|income|Sein Einkommen ist gestiegen.
+Study & work|die Einreichung|submission|Die Einreichung erfolgt online.
+Study & work|die E-Mail|email|Ich schreibe eine E-Mail.
+Study & work|der Empfang|reception|Melden Sie sich bitte am Empfang.
+Study & work|die Entwicklung|development|Die Entwicklung der App dauert drei Monate.
+Study & work|der Entwurf|draft / design|Das ist erst ein erster Entwurf.
+Study & work|die Erfahrung|experience|Ich habe zwei Jahre Erfahrung.
+Study & work|der Erfolg|success|Viel Erfolg bei der Prüfung!
+Study & work|das Ergebnis|result|Das Ergebnis der Prüfung ist gut.
+Study & work|die Erhebung|survey / data collection|Die Erhebung zeigt interessante Ergebnisse.
+Study & work|das Fach|subject|Mein Lieblingsfach ist Mathematik.
+Study & work|das Fachgebiet|field of expertise|Mein Fachgebiet ist Informatik.
+Study & work|die Fachliteratur|specialist literature|Ich lese viel Fachliteratur.
+Study & work|der Fachmann|specialist / expert|Wir fragen einen Fachmann um Rat.
+Study & work|das Fachwissen|specialist knowledge|Ihr Fachwissen ist beeindruckend.
+Study & work|die Fähigkeit|skill / ability|Teamarbeit ist eine wichtige Fähigkeit.
+Study & work|der Fehler|mistake / error|Ich habe einen Fehler gemacht.
+Study & work|die Firma|company / firm|Sie arbeitet in einer großen Firma.
+Study & work|die Förderung|support / funding|Das Projekt bekommt staatliche Förderung.
+Study & work|das Formular|form|Füllen Sie bitte dieses Formular aus.
+Study & work|die Forschung|research|Sie arbeitet in der medizinischen Forschung.
+Study & work|der Fortschritt|progress|Ich mache große Fortschritte in Deutsch.
+Study & work|die Frage|question|Ich habe eine kurze Frage.
+Study & work|die Freizeit|free time|In meiner Freizeit treibe ich Sport.
+Study & work|die Frist|deadline|Die Frist endet im Januar.
+Study & work|die Führungskraft|manager / executive|Er ist eine erfahrene Führungskraft.
+Study & work|die Gebühr|fee|Die Gebühr ist niedrig.
+Study & work|die Gebühren|fees|Die Gebühren müssen überwiesen werden.
+Study & work|das Gegenteil|opposite|Das Gegenteil von groß ist klein.
+Study & work|das Gehalt|salary|Das Gehalt kommt am Ende des Monats.
+Study & work|der Geschäftspartner|business partner|Unser Geschäftspartner kommt aus Wien.
+Study & work|das Gespräch|conversation / interview|Das Vorstellungsgespräch lief gut.
+Study & work|die Gewerkschaft|labor union|Er ist Mitglied einer Gewerkschaft.
+Study & work|der Gewinn|profit / gain|Die Firma hat dieses Jahr Gewinn gemacht.
+Study & work|die Grafik|graphic / chart|Die Grafik ist sehr übersichtlich.
+Study & work|die Grammatik|grammar|Die deutsche Grammatik braucht viel Übung.
+Study & work|der Grundsatz|principle|Das ist ein wichtiger Grundsatz.
+Study & work|die Gruppe|group|Wir arbeiten in einer kleinen Gruppe.
+Study & work|die Hausaufgaben|homework (pl.)|Ich mache meine Hausaufgaben.
+Study & work|das Heft|notebook|Ich schreibe die Vokabeln ins Heft.
+Study & work|der Hinweis|hint / notice|Danke für den hilfreichen Hinweis.
+Study & work|die Hochschule|university / college|Er studiert an einer technischen Hochschule.
+Study & work|der Hörsaal|lecture hall|Der Hörsaal ist voll.
+Study & work|der Jahresbericht|annual report|Wir lesen den neuen Jahresbericht.
+Study & work|der Kalender|calendar|Ich trage den Termin in den Kalender ein.
+Study & work|die Karriere|career|Sie macht eine tolle Karriere.
+Study & work|die Kenntnis|knowledge / skill|Gute Deutschkenntnisse sind hilfreich.
+Study & work|die Klasse|class / grade|In unserer Klasse sind zwölf Teilnehmer.
+Study & work|die Klausur|written exam|Nächste Woche schreibe ich eine Klausur.
+Study & work|der Kollege|colleague|Mein Kollege hilft mir.
+Study & work|die Kollegin|female colleague|Meine Kollegin hilft mir.
+Study & work|die Konferenz|conference|Die Konferenz findet online statt.
 Study & work|das Konto|bank account|Ich öffne ein Konto.
+Study & work|der Konzern|corporation / group|Er arbeitet bei einem internationalen Konzern.
+Study & work|die Kooperation|cooperation|Wir danken für die gute Kooperation.
+Study & work|der Kugelschreiber|ballpoint pen|Ich brauche einen Kugelschreiber.
+Study & work|der Kunde|customer / client|Der Kunde hat eine Frage.
+Study & work|die Kündigung|resignation / termination|Er hat seine Kündigung eingereicht.
+Study & work|die Kundin|female customer|Die Kundin ist sehr zufrieden.
+Study & work|der Kurs|course|Der Deutschkurs macht mir viel Spaß.
+Study & work|der Kursleiter|course instructor|Unser Kursleiter erklärt sehr gut.
+Study & work|der Lebenslauf|CV / résumé|Ich schicke meinen Lebenslauf.
+Study & work|die Lehre|apprenticeship|Sie macht eine Lehre als Köchin.
+Study & work|der Lehrer|teacher|Der Lehrer ist nett.
+Study & work|die Lehrerin|female teacher|Die Lehrerin erklärt die Grammatik.
+Study & work|die Leistung|performance / achievement|Das war eine tolle Leistung!
+Study & work|die Leitung|management / line|Die Leitung ist gerade besetzt.
+Study & work|lernen|to learn|Wir lernen Deutsch.
+Study & work|der Lieferschein|delivery note|Der Lieferschein liegt im Paket.
+Study & work|das Lineal|ruler|Ich brauche ein Lineal für die Zeichnung.
+Study & work|die Lizenz|license|Das Programm braucht eine gültige Lizenz.
+Study & work|der Lohn|wage|Der Lohn wird jede Woche bezahlt.
+Study & work|die Lohnabrechnung|payslip|Die Lohnabrechnung kommt per Post.
+Study & work|die Lösung|solution|Wir suchen eine gute Lösung.
+Study & work|die Maßnahme|measure / action|Das ist eine sinnvolle Maßnahme.
+Study & work|der Maßstab|scale / standard|Diese Arbeit setzt neue Maßstäbe.
+Study & work|der Master|master’s degree|Sie macht ihren Master in Berlin.
+Study & work|der Masterstudiengang|master’s programme|Ich bewerbe mich für einen Masterstudiengang.
+Study & work|die Maus|mouse|Die Maus liegt rechts neben dem Laptop.
+Study & work|die Mensa|university canteen|Wir essen in der Mensa.
+Study & work|die Methode|method|Diese Lernmethode funktioniert gut.
+Study & work|der Mitarbeiter|employee / staff member|Alle Mitarbeiter sind im Meeting.
+Study & work|die Nachricht|message / news|Sie haben eine neue Nachricht.
+Study & work|das Nettogehalt|net salary|Das Nettogehalt kommt aufs Konto.
+Study & work|das Niveau|level / standard|Mein Deutsch ist auf A2-Niveau.
+Study & work|die Note|grade|Meine Note ist gut.
+Study & work|die Notiz|note|Ich mache mir eine kurze Notiz.
+Study & work|der Ordner|folder|Speichere das Dokument in diesem Ordner.
+Study & work|das Passwort|password|Ich habe mein Passwort vergessen.
+Study & work|die Pause|break|Um zwölf Uhr machen wir Mittagspause.
+Study & work|die Pflicht|duty / obligation|Das ist eine gesetzliche Pflicht.
+Study & work|das Pflichtpraktikum|mandatory internship|Im Studium mache ich ein Pflichtpraktikum.
+Study & work|die Planung|planning|Die Planung dauert eine Woche.
+Study & work|das Praktikum|internship|Ich mache ein Praktikum.
+Study & work|die Präsentation|presentation|Morgen halte ich eine Präsentation.
+Study & work|die Probezeit|probation period|Die Probezeit dauert sechs Monate.
+Study & work|der Professor|professor|Der Professor hält eine Vorlesung.
+Study & work|das Projekt|project|Unser Projekt ist fast fertig.
+Study & work|das Protokoll|minutes / protocol|Sie schreibt das Protokoll der Sitzung.
+Study & work|die Prüfung|exam|Die Prüfung ist morgen.
+Study & work|die Qualität|quality|Die Qualität ist sehr hoch.
+Study & work|die Quelle|source|Nennen Sie bitte die Quelle.
+Study & work|der Radiergummi|eraser|Der Radiergummi liegt auf dem Tisch.
+Study & work|das Referat|presentation / report|Morgen halte ich ein Referat.
+Study & work|die Regel|rule|Diese Regel ist leicht zu merken.
+Study & work|die Richtlinie|guideline|Bitte beachten Sie die Richtlinien.
+Study & work|das Risiko|risk|Wir müssen das Risiko minimieren.
+Study & work|der Satz|sentence|Bitte lesen Sie diesen Satz laut vor.
+Study & work|die Schicht|shift|Er arbeitet diese Woche in der Frühschicht.
+Study & work|die Schreibtischlampe|desk lamp|Mach bitte die Schreibtischlampe an.
+Study & work|die Schule|school|Die Kinder gehen um acht Uhr zur Schule.
+Study & work|der Schüler|school student|Alle Schüler machen einen Ausflug.
+Study & work|die Schülerin|female pupil|Die Schülerin macht die Hausaufgaben.
+Study & work|die Schulung|training session|Morgen haben wir eine IT-Schulung.
+Study & work|das Semester|semester|Das Semester beginnt im Oktober.
+Study & work|das Seminar|seminar|Das Seminar findet online statt.
+Study & work|die Sitzung|meeting / session|Die Sitzung beginnt um neun Uhr.
+Study & work|die Sommerpause|summer break|Der Kurs macht eine kurze Sommerpause.
+Study & work|die Sprache|language|Ich spreche drei Sprachen.
+Study & work|die Stelle|position / job opening|Ich bewerbe mich um diese Stelle.
+Study & work|die Steuer|tax|In Deutschland sind die Steuern hoch.
+Study & work|der Stift|pen / pencil|Hast du einen Stift?
+Study & work|das Stipendium|scholarship|Ich beantrage ein Stipendium.
+Study & work|die Strategie|strategy|Wir brauchen eine gute Strategie.
+Study & work|der Student|university student|Er ist Student an der Universität.
+Study & work|die Studentin|female student|Die Studentin schreibt eine Prüfung.
+Study & work|die Studie|study / research paper|Laut einer Studie lernen wir morgens besser.
+Study & work|der Studiengang|degree programme|Der Studiengang ist beliebt.
+Study & work|studieren|to study|Ich studiere Informatik.
+Study & work|das Studium|studies|Das Studium dauert zwei Jahre.
+Study & work|die Tabelle|table / spreadsheet|Die Zahlen stehen in der Tabelle.
+Study & work|die Tafel|board / blackboard|Der Lehrer schreibt das Wort an die Tafel.
+Study & work|der Tarif|rate / tariff|Der neue Tarif ist günstiger.
+Study & work|die Tastatur|keyboard|Die Tastatur funktioniert nicht richtig.
+Study & work|der Teilnehmer|participant|Jeder Teilnehmer bekommt ein Zertifikat.
+Study & work|die Teilzeit|part-time|Sie arbeitet zwanzig Stunden in Teilzeit.
+Study & work|der Termin|appointment|Ich habe einen Termin.
+Study & work|der Test|test|Morgen schreiben wir einen Test.
+Study & work|das Thema|topic|Das Thema ist sehr interessant.
+Study & work|die Theorie|theory|In der Theorie klingt das einfach.
+Study & work|die Überstunden|overtime|Ich mache heute Überstunden.
+Study & work|die Übung|exercise / drill|Wir machen jetzt eine Hörverstehen-Übung.
+Study & work|die Universität|university|Die Universität ist neu.
+Study & work|die Unterlagen|documents|Ich schicke die Unterlagen.
+Study & work|das Unternehmen|enterprise / business|Das Unternehmen sucht neue Mitarbeiter.
+Study & work|der Unterricht|lessons / class|Der Unterricht beginnt um neun Uhr.
+Study & work|die Unterschrift|signature|Hier fehlt Ihre Unterschrift.
 Study & work|die Versicherung|insurance|Ich brauche eine Versicherung.
 Study & work|der Vertrag|contract|Bitte unterschreiben Sie den Vertrag.
-Food|das Frühstück|breakfast|Ich esse um acht Frühstück.
-Food|das Mittagessen|lunch|Das Mittagessen ist fertig.
-Food|das Abendessen|dinner|Wir kochen das Abendessen.
-Food|der Kaffee|coffee|Ich trinke Kaffee.
-Food|die Milch|milk|Die Milch ist kalt.
-Food|der Apfel|apple|Der Apfel ist rot.
-Food|das Gemüse|vegetables|Ich esse viel Gemüse.
-Food|die Rechnung|bill|Die Rechnung, bitte.
-Food|lecker|tasty|Das ist sehr lecker.
-Food|kochen|to cook|Ich koche gern.
-Food|trinken|to drink|Ich trinke Tee.
-Food|essen|to eat|Wir essen zusammen.
-Travel|der Bahnhof|train station|Der Bahnhof ist nah.
-Travel|der Flughafen|airport|Der Flughafen ist weit.
-Travel|die Fahrkarte|ticket|Ich kaufe eine Fahrkarte.
-Travel|das Gleis|platform|Der Zug fährt auf Gleis fünf.
-Travel|die Haltestelle|bus stop|Die Haltestelle ist hier.
-Travel|der Ausweis|ID card|Haben Sie Ihren Ausweis?
-Travel|der Reisepass|passport|Mein Reisepass ist gültig.
-Travel|das Gepäck|luggage|Mein Gepäck ist schwer.
-Travel|reisen|to travel|Ich reise gern.
-Travel|die Grenze|border|Wir erreichen die Grenze.
-Travel|das Hotel|hotel|Das Hotel ist günstig.
-Travel|abfahren|to depart|Der Zug fährt um zehn ab.
-Travel|ankommen|to arrive|Wir kommen um zwei an.
-Travel|die Verspätung|delay|Der Zug hat Verspätung.
-Travel|geöffnet|open|Das Büro ist geöffnet.
-Travel|geschlossen|closed|Das Geschäft ist geschlossen.
-Verbs|gehen|to go|Ich gehe nach Hause.
-Verbs|kommen|to come|Woher kommst du?
-Verbs|machen|to do / make|Was machst du?
-Verbs|sagen|to say|Was sagst du?
-Verbs|fragen|to ask|Ich frage den Lehrer.
-Verbs|antworten|to answer|Bitte antworten Sie.
-Verbs|geben|to give|Gib mir das Buch.
-Verbs|nehmen|to take|Ich nehme den Bus.
-Verbs|sehen|to see|Ich sehe einen Vogel.
-Verbs|hören|to hear|Hörst du das?
-Verbs|lesen|to read|Ich lese ein Buch.
-Verbs|schreiben|to write|Ich schreibe eine E-Mail.
-Verbs|helfen|to help|Kannst du mir helfen?
-Verbs|brauchen|to need|Ich brauche Hilfe.
-Verbs|wollen|to want|Ich will Deutsch lernen.
-Verbs|können|can / to be able to|Ich kann schwimmen.
-Verbs|müssen|must / have to|Ich muss arbeiten.
-Verbs|warten|to wait|Ich warte auf dich.
-Verbs|finden|to find|Ich finde den Schlüssel nicht.
-Verbs|suchen|to look for|Ich suche meine Tasche.
-Verbs|bleiben|to stay|Ich bleibe hier.
-Verbs|fahren|to drive / go (by vehicle)|Wir fahren nach Berlin.
-Verbs|schlafen|to sleep|Ich schlafe acht Stunden.
-Verbs|spielen|to play|Die Kinder spielen.
-Verbs|bezahlen|to pay|Ich bezahle mit Karte.
-Verbs|öffnen|to open|Bitte öffnen Sie die Tür.
-Verbs|schließen|to close|Ich schließe das Fenster.
-Verbs|denken|to think|Ich denke an dich.
-Verbs|wissen|to know (a fact)|Ich weiß es nicht.
-Verbs|kennen|to know (a person)|Ich kenne ihn.
-Verbs|anrufen|to call (phone)|Ich rufe dich an.
-Verbs|vergessen|to forget|Ich habe es vergessen.
-Family|die Familie|family|Meine Familie ist groß.
-Family|die Mutter|mother|Meine Mutter kocht gern.
-Family|der Vater|father|Mein Vater arbeitet viel.
-Family|der Bruder|brother|Mein Bruder wohnt in Köln.
-Family|die Schwester|sister|Meine Schwester studiert.
-Family|das Kind|child|Das Kind spielt.
-Family|der Mann|man / husband|Der Mann wartet.
-Family|die Frau|woman / wife|Die Frau liest.
-Family|der Lehrer|teacher|Der Lehrer ist nett.
-Family|der Nachbar|neighbor|Mein Nachbar ist freundlich.
-Family|der Chef|boss|Der Chef ist im Büro.
-Family|der Kollege|colleague|Mein Kollege hilft mir.
-Time & numbers|eins|one|Ich habe eins.
-Time & numbers|zwei|two|Zwei Kaffee, bitte.
-Time & numbers|drei|three|Es sind drei Uhr.
-Time & numbers|zehn|ten|Ich warte zehn Minuten.
-Time & numbers|hundert|hundred|Das kostet hundert Euro.
-Time & numbers|tausend|thousand|Tausend Dank!
-Time & numbers|die Woche|week|Die Woche ist lang.
-Time & numbers|der Monat|month|Nächsten Monat reise ich.
-Time & numbers|das Jahr|year|Ein Jahr hat zwölf Monate.
-Time & numbers|die Stunde|hour|Eine Stunde dauert sechzig Minuten.
-Time & numbers|die Minute|minute|Warte bitte eine Minute.
-Time & numbers|der Morgen|morning|Guten Morgen!
-Time & numbers|der Abend|evening|Guten Abend!
-Time & numbers|die Nacht|night|Gute Nacht!
-Time & numbers|gestern|yesterday|Gestern war ich müde.
-Time & numbers|jetzt|now|Ich habe jetzt Zeit.
-Time & numbers|immer|always|Er ist immer pünktlich.
-Time & numbers|nie|never|Ich bin nie zu spät.
-Time & numbers|oft|often|Ich gehe oft spazieren.
-Time & numbers|manchmal|sometimes|Manchmal koche ich.
-Adjectives|gut|good|Das Essen ist gut.
-Adjectives|schlecht|bad|Das Wetter ist schlecht.
-Adjectives|groß|big / tall|Die Stadt ist groß.
-Adjectives|klein|small|Mein Zimmer ist klein.
-Adjectives|neu|new|Ich habe ein neues Handy.
-Adjectives|alt|old|Das Haus ist alt.
-Adjectives|teuer|expensive|Das ist zu teuer.
-Adjectives|billig|cheap|Das Brot ist billig.
-Adjectives|schön|beautiful|Es ist ein schöner Tag.
-Adjectives|schwer|heavy / difficult|Die Prüfung ist schwer.
-Adjectives|leicht|easy / light|Die Aufgabe ist leicht.
-Adjectives|kalt|cold|Heute ist es kalt.
-Adjectives|warm|warm|Das Wasser ist warm.
-Adjectives|müde|tired|Ich bin müde.
-Adjectives|glücklich|happy|Wir sind glücklich.
-Daily life|die Tür|door|Die Tür ist offen.
-Daily life|der Tisch|table|Der Tisch ist groß.
-Daily life|der Stuhl|chair|Der Stuhl ist bequem.
-Daily life|das Bett|bed|Das Bett ist weich.
-Daily life|die Küche|kitchen|Die Küche ist sauber.
-Daily life|das Bad|bathroom|Das Bad ist links.
-Daily life|das Zimmer|room|Das Zimmer kostet 400 Euro.
-Daily life|das Auto|car|Das Auto ist neu.
-Daily life|der Bus|bus|Der Bus kommt gleich.
-Daily life|das Telefon|phone|Mein Telefon klingelt.
-Daily life|die Tasche|bag|Meine Tasche ist schwer.
-Daily life|das Buch|book|Das Buch ist spannend.
-Study & work|das Studium|studies|Das Studium dauert zwei Jahre.
-Study & work|der Studiengang|degree programme|Der Studiengang ist beliebt.
-Study & work|der Masterstudiengang|master's programme|Ich bewerbe mich für einen Masterstudiengang.
-Study & work|die Note|grade|Meine Note ist gut.
-Study & work|das Stipendium|scholarship|Ich beantrage ein Stipendium.
-Study & work|die Bibliothek|library|Die Bibliothek ist offen.
-Study & work|der Abschluss|degree / graduation|Ich habe einen Abschluss in Betriebswirtschaft.
-Study & work|die Frist|deadline|Die Frist endet im Januar.
-Study & work|das Praktikum|internship|Ich mache ein Praktikum.
-Study & work|die Unterlagen|documents|Ich schicke die Unterlagen.
-Verbs|aufstehen|to get up (sep.)|Ich stehe jeden Tag um sieben Uhr auf.
-Verbs|einkaufen|to shop (sep.)|Wir kaufen am Samstag zusammen ein.
-Verbs|aufräumen|to tidy up (sep.)|Ich räume mein Zimmer auf.
-Verbs|mitbringen|to bring along (sep.)|Bringst du etwas zu essen mit?
-Verbs|fernsehen|to watch TV (sep.)|Abends sehe ich gern fern.
-Verbs|umziehen|to move house (sep.)|Wir ziehen nächsten Monat um.
-Verbs|zurückkommen|to come back (sep.)|Wann kommst du zurück?
-Verbs|einladen|to invite (sep.)|Ich lade meine Freunde zum Essen ein.
-Verbs|vorstellen|to introduce (sep.)|Darf ich mich kurz vorstellen?
-Verbs|anfangen|to start / begin (sep.)|Der Kurs fängt um neun Uhr an.
-Verbs|aufhören|to stop / finish (sep.)|Der Regen hört endlich auf.
-Verbs|ausfüllen|to fill out (sep.)|Bitte füllen Sie dieses Formular aus.
-Basics|für (+ Akk)|for|Das Geschenk ist für dich.
-Basics|ohne (+ Akk)|without|Ich trinke Kaffee ohne Zucker.
-Basics|mit (+ Dat)|with|Ich fahre mit dem Bus zur Arbeit.
-Basics|nach (+ Dat)|after / to (cities)|Nach dem Unterricht gehe ich nach Hause.
-Basics|seit (+ Dat)|since / for|Ich lerne seit zwei Monaten Deutsch.
-Basics|bei (+ Dat)|at / near|Ich bin bei meinem Freund.
-Basics|aus (+ Dat)|from / out of|Ich komme aus Indien.
-Basics|von (+ Dat)|from / of|Das ist ein Buch von meinem Bruder.
-Basics|zu (+ Dat)|to|Ich gehe zum Bahnhof.
-Verbs|gegangen|gone (Partizip II)|Ich bin gestern ins Kino gegangen.
-Verbs|gekommen|come (Partizip II)|Sie ist pünktlich gekommen.
-Verbs|gegessen|eaten (Partizip II)|Hast du schon gegessen?
-Verbs|getrunken|drunk (Partizip II)|Ich habe einen Kaffee getrunken.
-Verbs|geschrieben|written (Partizip II)|Ich habe dir eine E-Mail geschrieben.
-Verbs|gelesen|read (Partizip II)|Hast du das Buch gelesen?
-Verbs|geschlafen|slept (Partizip II)|Ich habe gut geschlafen.
-Verbs|gesehen|seen (Partizip II)|Ich habe ihn heute gesehen.
-Verbs|getroffen|met (Partizip II)|Wir haben uns im Café getroffen.
-Daily life|der Umzug|move / relocation|Der Umzug war sehr anstrengend.
-Daily life|die Nachbarschaft|neighborhood|Die Nachbarschaft ist sehr ruhig.
-Daily life|der Terminkalender|calendar / planner|Ich schaue in meinen Terminkalender.
-Study & work|die Aufgabe|task / exercise|Die Aufgabe ist für morgen.
+Study & work|das Visum|visa|Ich brauche ein Visum.
+Study & work|die Vollzeit|full-time|Ich suche eine Stelle in Vollzeit.
+Study & work|die Vorlesung|lecture|Die Vorlesung beginnt um neun.
+Study & work|die Weiterbildung|further training|Ich mache eine berufliche Weiterbildung.
+Study & work|das Wort|word|Das Wort kenne ich nicht.
 Study & work|das Wörterbuch|dictionary|Ich benutze ein Wörterbuch.
+Study & work|der Wortschatz|vocabulary|Ich lerne jeden Tag neuen Wortschatz.
+Study & work|der Zeitplan|schedule / timeline|Wir sind genau im Zeitplan.
+Study & work|das Zertifikat|certificate|Nach der Prüfung bekomme ich das Zertifikat.
+Study & work|das Zeugnis|certificate / transcript|Ich brauche mein Zeugnis.
+Health|die Allergie|allergy|Ich habe eine Allergie gegen Nüsse.
+Health|das Antibiotikum|antibiotic|Nehmen Sie das Antibiotikum regelmäßig.
+Health|die Apotheke|pharmacy|Die Apotheke ist um die Ecke.
+Health|der Arm|arm|Er hat sich den Arm gebrochen.
+Health|der Arzt|doctor|Ich gehe morgen zum Arzt.
+Health|die Ärztin|female doctor|Die Ärztin ist sehr freundlich.
+Health|der Atem|breath|Ich bin außer Atem vom Laufen.
+Health|die Atemnot|shortness of breath|Bei Atemnot sofort den Arzt rufen.
+Health|die Atmung|breathing|Seine Atmung ist ruhig.
+Health|das Auge|eye|Meine Augen sind müde.
+Health|der Augenarzt|eye doctor / ophthalmologist|Der Augenarzt überprüft meine Brille.
+Health|der Ausschlag|rash|Ich habe einen Ausschlag am Arm.
+Health|die Balance|balance|Sport hilft der inneren Balance.
+Health|die Bandage|bandage / brace|Die Bandage stützt mein Knie.
+Health|der Bauch|stomach / belly|Er hat Bauchschmerzen.
+Health|die Bauchschmerzen|stomach ache|Ich habe Bauchschmerzen.
+Health|die Behandlung|treatment|Die Behandlung dauert drei Wochen.
+Health|das Bein|leg|Mein rechtes Bein tut weh.
+Health|die Besserung|recovery / improvement|Gute Besserung!
+Health|die Bewegung|exercise / movement|Bewegung an der frischen Luft ist gut.
+Health|das Blut|blood|Der Arzt nimmt Blut ab.
+Health|der Blutdruck|blood pressure|Der Arzt misst meinen Blutdruck.
+Health|der Blutdruckmesser|blood pressure monitor|Wir haben ein Blutdruckmesser zu Hause.
+Health|der Blutverlust|blood loss|Der Blutverlust war nicht groß.
+Health|die Brust|chest|Ich habe Schmerzen in der Brust.
+Health|der Chirurg|surgeon|Der Chirurg erklärt die Operation.
+Health|der Daumen|thumb|Ich habe mir den Daumen verletzt.
+Health|das Desinfektionsmittel|disinfectant|Benutzen Sie bitte das Desinfektionsmittel.
+Health|das Desinfektionstuch|disinfecting wipe|Ich habe Desinfektionstücher in der Tasche.
+Health|die Diagnose|diagnosis|Die Diagnose war schnell klar.
+Health|die Diät|diet|Er macht seit einem Monat eine Diät.
+Health|der Durchfall|diarrhea|Er hat seit gestern Durchfall.
+Health|der Ellenbogen|elbow|Mein Ellenbogen tut weh.
+Health|die Entzündung|inflammation|Der Arzt behandelt die Entzündung.
+Health|die Erholung|recovery / rest|Nach der Arbeit brauche ich Erholung.
+Health|die Erkältung|cold (illness)|Ich habe eine leichte Erkältung.
+Health|der Erkältungstee|cold relief tea|Ich trinke warmen Erkältungstee.
+Health|die Ernährung|nutrition / diet|Eine gesunde Ernährung ist wichtig.
+Health|das Fieber|fever|Das Kind hat Fieber.
+Health|das Fieberthermometer|thermometer|Das Fieberthermometer zeigt 38 Grad.
+Health|der Finger|finger|Ich habe mir in den Finger geschnitten.
+Health|die Fitness|fitness|Fitness ist ein wichtiger Teil meines Alltags.
+Health|der Fuß|foot|Meine Füße tun weh.
+Health|das Gelenk|joint|Meine Gelenke tun bei Kälte weh.
+Health|der Gelenkschmerz|joint pain|Bei Regen habe ich Gelenkschmerzen.
+Health|die Gelenkschmerzen|joint pain|Er hat oft Gelenkschmerzen.
+Health|die Genesung|recovery|Ich wünsche dir eine schnelle Genesung.
+Health|das Gesicht|face|Sie wäscht sich das Gesicht.
+Health|gesund|healthy|Obst und Gemüse sind gesund.
+Health|die Gesundheit|health|Gesundheit ist das Wichtigste.
+Health|die Gesundheitsvorsorge|preventive healthcare|Gesundheitsvorsorge ist sehr wichtig.
+Health|der Gips|cast (plaster)|Mein Bruder hat einen Gips am Bein.
+Health|die Grippe|flu|Er liegt mit Grippe im Bett.
+Health|die Grippeschutzimpfung|flu shot|Ich mache jedes Jahr die Grippeschutzimpfung.
+Health|die Haare|hair (pl.)|Ich wasche meine Haare jeden zweiten Tag.
+Health|der Hals|throat / neck|Mein Hals tut beim Schlucken weh.
+Health|das Halsbonbon|throat lozenge|Ein Halsbonbon hilft bei Husten.
+Health|die Hand|hand|Wasch dir bitte die Hände.
+Health|der Hausarzt|family doctor / GP|Zuerst gehe ich zu meinem Hausarzt.
+Health|die Haut|skin|Meine Haut ist im Winter trocken.
+Health|die Hautcreme|skin cream|Diese Hautcreme zieht schnell ein.
+Health|die Heilung|healing / recovery|Die Heilung dauert zwei Wochen.
+Health|das Herz|heart|Mein Herz schlägt schnell.
+Health|der Heuschnupfen|hay fever|Im Frühling habe ich Heuschnupfen.
+Health|die Homöopathie|homeopathy|Sie interessiert sich für Homöopathie.
+Health|der Husten|cough|Ich habe seit drei Tagen Husten.
+Health|das Hustenbonbon|cough drop|Hast du ein Hustenbonbon für mich?
+Health|der Hustenstiller|cough suppressant|Der Hustenstiller hilft in der Nacht.
+Health|das Immunsystem|immune system|Sport stärkt das Immunsystem.
+Health|die Impfpflicht|mandatory vaccination|Es gibt Diskussionen über die Impfpflicht.
+Health|die Impfung|vaccination|Hast du schon deine Impfung bekommen?
+Health|die Infektion|infection|Die Infektion wird mit Medikamenten behandelt.
+Health|das Knie|knee|Mein Knie tut weh.
+Health|die Knochen|bones|Milch ist gut für die Knochen.
+Health|die Kondition|stamina / fitness|Laufen verbessert meine Kondition.
+Health|der Kopf|head|Mein Kopf tut weh.
+Health|die Kopfschmerzen|headache|Ich habe starke Kopfschmerzen.
+Health|der Körper|body|Der Körper braucht Bewegung.
+Health|der Krampf|cramp|Ich habe einen Krampf im Fuß.
+Health|krank|sick|Ich bin heute leider krank.
+Health|das Krankenhaus|hospital|Er ist im Krankenhaus.
+Health|die Krankenkasse|health insurance company|Ich rufe morgen meine Krankenkasse an.
+Health|die Krankenschwester|nurse (female)|Die Krankenschwester misst das Fieber.
+Health|die Krankenversicherung|health insurance|Hast du eine deutsche Krankenversicherung?
+Health|der Krankenwagen|ambulance|Der Krankenwagen war schnell da.
+Health|die Krankheit|illness|Die Krankheit ist nicht gefährlich.
+Health|die Krankmeldung|sick note|Ich brauche eine Krankmeldung für die Arbeit.
+Health|die Krankschreibung|sick note|Ich brauche eine Krankschreibung.
+Health|der Kreislauf|circulation|Mein Kreislauf ist heute schwach.
+Health|das Labor|laboratory|Die Ergebnisse kommen aus dem Labor.
+Health|die Linderung|relief|Die Salbe bringt schnelle Linderung.
+Health|die Lippe|lip|Meine Lippe blutet.
+Health|die Lunge|lung|Frische Luft ist gut für die Lunge.
+Health|der Magen|stomach|Mein Magen tut nach dem Essen weh.
+Health|die Massage|massage|Nach dem Sport hilft eine Massage.
+Health|das Massageöl|massage oil|Das Massageöl riecht nach Lavendel.
+Health|das Medikament|medicine|Ich nehme das Medikament zweimal täglich.
+Health|die Migräne|migraine|Bei Migräne brauche ich Ruhe und Dunkelheit.
+Health|die Müdigkeit|tiredness / fatigue|Gegen Müdigkeit hilft viel Schlaf.
+Health|der Mund|mouth|Bitte öffnen Sie den Mund.
+Health|der Muskel|muscle|Nach dem Sport tun meine Muskeln weh.
+Health|der Muskelkater|sore muscles|Ich habe starken Muskelkater.
+Health|die Narbe|scar|Er hat eine kleine Narbe über dem Auge.
+Health|die Nase|nose|Meine Nase läuft heute.
+Health|das Nasenspray|nasal spray|Ich kaufe Nasenspray in der Apotheke.
+Health|die Notaufnahme|emergency room|Wir fahren sofort in die Notaufnahme.
+Health|der Notfall|emergency|Im Notfall rufen Sie bitte 112 an.
+Health|das Ohr|ear|Ich habe Schmerzen im Ohr.
+Health|die Operation|surgery / operation|Die Operation ist gut verlaufen.
+Health|der Patient|patient|Der Patient wartet im Wartezimmer.
+Health|das Pflaster|band-aid / plaster|Hast du ein Pflaster für meinen Finger?
+Health|das Pflasterset|band-aid kit|Im Auto liegt ein Pflasterset.
+Health|die Pflege|care / nursing|Die Pflege im Krankenhaus ist gut.
+Health|die Praxis|doctor’s office / clinic|Die Praxis ist ab acht Uhr geöffnet.
+Health|die Psychologie|psychology|Sie studiert Psychologie.
+Health|der Puls|pulse|Sein Puls ist normal.
+Health|das Rezept|prescription / recipe|Der Arzt gibt mir ein Rezept.
+Health|der Rollstuhl|wheelchair|Das Gebäude hat einen Zugang für Rollstühle.
+Health|der Rücken|back|Mein Rücken tut nach dem Training weh.
+Health|die Rückenschmerzen|back pain|Er hat oft Rückenschmerzen im Büro.
+Health|die Salbe|ointment / cream|Die Salbe hilft gegen die Schmerzen.
+Health|die Schlafstörung|sleep disorder|Stress verursacht oft Schlafstörungen.
+Health|der Schmerz|pain|Wo haben Sie Schmerzen?
+Health|die Schmerztablette|painkiller|Ich nehme eine Schmerztablette gegen Kopfweh.
+Health|der Schnupfen|runny nose / head cold|Ich habe starken Schnupfen.
+Health|die Schulter|shoulder|Meine Schulter tut weh.
+Health|der Schwindel|dizziness|Ich habe Schwindel.
+Health|der Sehnerv|optic nerve|Der Arzt prüft den Sehnerv.
+Health|die Sehstärke|visual acuity / eyesight|Meine Sehstärke hat sich geändert.
+Health|der Sonnenbrand|sunburn|Nimm Creme gegen Sonnenbrand mit.
+Health|der Sonnenstich|sunstroke|Trink viel Wasser gegen Sonnenstich.
+Health|die Sprechstunde|consultation hours|Die Sprechstunde ist vormittags.
+Health|die Spritze|injection / shot|Die Spritze tut nur kurz weh.
+Health|der Stoffwechsel|metabolism|Sport regt den Stoffwechsel an.
+Health|die Tablette|pill / tablet|Nehmen Sie eine Tablette nach dem Essen.
+Health|die Temperatur|temperature|Ihre Temperatur ist normal.
+Health|die Therapie|therapy|Die Therapie hilft ihm sehr.
+Health|die Übelkeit|nausea|Die Tablette hilft gegen Übelkeit.
+Health|die Untersuchung|medical exam / checkup|Die Untersuchung dauert nicht lange.
+Health|der Verband|bandage|Der Arzt legt einen Verband an.
+Health|die Verdauung|digestion|Tee ist gut für die Verdauung.
+Health|die Verletzung|injury|Die Verletzung ist nicht schlimm.
+Health|die Versichertenkarte|insurance card|Bitte bringen Sie Ihre Versichertenkarte mit.
+Health|die Verstopfung|constipation|Viel Obst hilft bei Verstopfung.
+Health|der Vitaminmangel|vitamin deficiency|Der Arzt prüft auf Vitaminmangel.
+Health|die Vorsorge|preventive care|Vorsorge ist sehr wichtig.
+Health|das Wartezimmer|waiting room|Bitte warten Sie im Wartezimmer.
+Health|die Wunde|wound|Die Wunde muss sauber bleiben.
+Health|der Zahn|tooth|Ich habe einen Termin beim Zahnarzt.
+Health|der Zahnarzt|dentist|Ich gehe zweimal im Jahr zum Zahnarzt.
+Health|das Zahnfleisch|gums|Mein Zahnfleisch blutet manchmal.
+Health|der Zahnschmerz|toothache|Ich habe starke Zahnschmerzen.
+Health|die Zehe|toe|Ich habe mir die Zehe gestoßen.
+Health|die Zunge|tongue|Ich habe mir auf die Zunge gebissen.
+Weather & Hobbies|angeln|to fish (angling)|Mein Vater angelt gern am See.
+Weather & Hobbies|die Ausstellung|exhibition|Die Ausstellung ist kostenlos.
+Weather & Hobbies|der Ball|ball|Der Ball ist rund.
+Weather & Hobbies|der Baum|tree|Der Baum ist sehr alt.
+Weather & Hobbies|der Berg|mountain|Wir wandern auf den Berg.
+Weather & Hobbies|bewölkt|cloudy|Der Himmel ist bewölkt.
+Weather & Hobbies|der Blitz|lightning|Hast du den Blitz gesehen?
+Weather & Hobbies|die Blume|flower|Die Blume riecht gut.
+Weather & Hobbies|das Cricket|cricket|In Indien spielen viele Menschen Cricket.
+Weather & Hobbies|der Donner|thunder|Der Donner war sehr laut.
+Weather & Hobbies|die Dürre|drought|Die Dürre dauert schon lange.
+Weather & Hobbies|sich entspannen|to relax|Am Wochenende entspanne ich mich.
+Weather & Hobbies|der Film|movie|Der Film war sehr spannend.
+Weather & Hobbies|das Fitnessstudio|gym|Ich gehe morgens ins Fitnessstudio.
+Weather & Hobbies|der Fluss|river|Der Fluss fließt durch die Stadt.
+Weather & Hobbies|das Foto|photo|Das Foto ist sehr schön.
+Weather & Hobbies|der Frühling|spring|Im Frühling blühen die Blumen.
+Weather & Hobbies|der Fußball|football / soccer|Ich spiele gern Fußball.
+Weather & Hobbies|das Gewitter|thunderstorm|Heute Abend gibt es ein Gewitter.
+Weather & Hobbies|die Gitarre|guitar|Er spielt Gitarre.
+Weather & Hobbies|das Glatteis|black ice|Vorsicht, es gibt Glatteis!
+Weather & Hobbies|der Grad|degree|Heute sind es zwanzig Grad.
+Weather & Hobbies|das Gras|grass|Das Gras ist nass.
+Weather & Hobbies|der Hagel|hail|Der Hagel war sehr laut.
+Weather & Hobbies|der Herbst|autumn / fall|Im Herbst fallen die Blätter.
+Weather & Hobbies|der Himmel|sky|Der Himmel ist heute blau.
+Weather & Hobbies|die Hitze|heat|Im Sommer ist die Hitze anstrengend.
+Weather & Hobbies|das Hobby|hobby|Mein Hobby ist Lesen.
+Weather & Hobbies|der Hügel|hill|Das Haus steht auf einem Hügel.
+Weather & Hobbies|der Hund|dog|Der Hund spielt im Garten.
+Weather & Hobbies|die Jahreszeit|season|Welche Jahreszeit magst du am liebsten?
+Weather & Hobbies|joggen|to jog|Ich jogge jeden Morgen im Park.
+Weather & Hobbies|die Kälte|cold|Ich mag die Kälte im Winter nicht.
+Weather & Hobbies|die Kamera|camera|Die Kamera ist neu.
+Weather & Hobbies|die Katze|cat|Die Katze schläft auf dem Sofa.
+Weather & Hobbies|das Kino|cinema|Wir gehen heute Abend ins Kino.
+Weather & Hobbies|das Klavier|piano|Meine Tochter übt jeden Tag Klavier.
+Weather & Hobbies|klettern|to climb|Am Wochenende klettern wir in den Bergen.
+Weather & Hobbies|das Konzert|concert|Wir gehen am Samstag ins Konzert.
+Weather & Hobbies|kühl|cool|Heute ist es kühl.
+Weather & Hobbies|das Lied|song|Das Lied gefällt mir sehr.
+Weather & Hobbies|malen|to paint|Meine Tochter malt gern Bilder.
+Weather & Hobbies|die Mannschaft|team|Unsere Mannschaft hat gewonnen.
+Weather & Hobbies|das Meer|sea / ocean|Ich liebe das Meer.
+Weather & Hobbies|der Mond|moon|Der Mond ist heute Nacht hell.
+Weather & Hobbies|das Museum|museum|Das Museum ist montags geschlossen.
+Weather & Hobbies|die Musik|music|Ich höre gern Musik.
+Weather & Hobbies|die Natur|nature|Ich liebe die Natur.
+Weather & Hobbies|der Nebel|fog|Wegen des Nebels sieht man wenig.
+Weather & Hobbies|neblig|foggy|Am Morgen ist es neblig.
+Weather & Hobbies|der Park|park|Wir gehen im Park spazieren.
+Weather & Hobbies|die Party|party|Die Party beginnt um acht Uhr.
+Weather & Hobbies|das Pferd|horse|Das Pferd läuft schnell.
+Weather & Hobbies|die Pflanze|plant|Die Pflanze braucht Wasser.
+Weather & Hobbies|das Picknick|picnic|Wir machen ein Picknick im Park.
+Weather & Hobbies|Rad fahren|to cycle|Am Sonntag fahren wir Rad.
+Weather & Hobbies|der Regen|rain|Es gibt heute viel Regen.
+Weather & Hobbies|regnen|to rain|Es regnet schon den ganzen Tag.
+Weather & Hobbies|regnerisch|rainy|Das Wetter ist regnerisch.
+Weather & Hobbies|die Ruhe|quiet / rest|Ich brauche am Abend Ruhe.
+Weather & Hobbies|das Schach|chess|Mein Opa spielt gern Schach.
+Weather & Hobbies|scheinen|to shine / to seem|Die Sonne scheint.
+Weather & Hobbies|der Schnee|snow|Im Winter fällt Schnee.
+Weather & Hobbies|schneien|to snow|Im Winter schneit es oft.
+Weather & Hobbies|das Schwimmbad|swimming pool|Am Sonntag gehen wir ins Schwimmbad.
+Weather & Hobbies|schwimmen|to swim|Ich schwimme gern im See.
+Weather & Hobbies|der See|lake|Im Sommer schwimmen wir im See.
+Weather & Hobbies|segeln|to sail|Im Sommer segeln wir auf dem See.
+Weather & Hobbies|der Sommer|summer|Im Sommer fahren wir ans Meer.
+Weather & Hobbies|die Sonne|sun|Die Sonne scheint heute.
+Weather & Hobbies|die Sonnenbrille|sunglasses|Ich brauche eine Sonnenbrille.
+Weather & Hobbies|sonnig|sunny|Der Tag ist sonnig.
+Weather & Hobbies|spazieren gehen|to go for a walk|Am Abend gehen wir spazieren.
+Weather & Hobbies|der Spaziergang|walk / stroll|Nach dem Essen machen wir einen Spaziergang.
+Weather & Hobbies|das Spiel|game|Das Spiel beginnt um acht Uhr.
+Weather & Hobbies|der Sport|sport|Ich mache gern Sport.
+Weather & Hobbies|der Stern|star|Nachts sieht man viele Sterne.
+Weather & Hobbies|der Strand|beach|Wir liegen den ganzen Tag am Strand.
+Weather & Hobbies|der Sturm|storm|Der Sturm war sehr stark.
+Weather & Hobbies|das Tal|valley|Das Dorf liegt in einem Tal.
+Weather & Hobbies|das Tennis|tennis|Am Samstag spiele ich Tennis.
+Weather & Hobbies|das Theater|theatre|Das Theater beginnt um neunzehn Uhr.
+Weather & Hobbies|das Tier|animal|Ich mag Tiere.
+Weather & Hobbies|trainieren|to work out / train|Ich trainiere dreimal pro Woche.
+Weather & Hobbies|die Überschwemmung|flood|Nach dem Regen gab es eine Überschwemmung.
+Weather & Hobbies|der Vogel|bird|Der Vogel singt am Morgen.
+Weather & Hobbies|der Wald|forest|Ich gehe gern im Wald spazieren.
+Weather & Hobbies|wandern|to hike|Am Sonntag gehen wir wandern.
+Weather & Hobbies|das Wetter|weather|Wie ist das Wetter heute?
+Weather & Hobbies|der Wetterbericht|weather report|Der Wetterbericht sagt Regen.
+Weather & Hobbies|die Wettervorhersage|weather forecast|Die Wettervorhersage für morgen ist gut.
+Weather & Hobbies|die Wiese|meadow|Die Kinder spielen auf der Wiese.
+Weather & Hobbies|der Wind|wind|Der Wind ist sehr stark.
+Weather & Hobbies|windig|windy|Heute ist es sehr windig.
+Weather & Hobbies|der Winter|winter|Im Winter schneit es oft.
+Weather & Hobbies|die Wolke|cloud|Es gibt keine Wolken am Himmel.
+Weather & Hobbies|das Yoga|yoga|Ich mache jeden Morgen Yoga.
+Weather & Hobbies|zeichnen|to draw|Sie zeichnet ein Haus.
+Verbs|abbrechen|to cancel / drop out (sep.)|Er musste das Studium abbrechen.
+Verbs|abgeben|to hand in / drop off (sep.)|Ich muss die Hausaufgabe morgen abgeben.
+Verbs|abheben|to withdraw (money) (sep.)|Ich hebe Geld am Automaten ab.
+Verbs|abholen|to pick up (sep.)|Ich hole dich am Bahnhof ab.
+Verbs|ablaufen|to expire / run out (sep.)|Mein Pass läuft nächsten Monat ab.
+Verbs|ablehnen|to reject / decline|Leider muss ich die Einladung ablehnen.
+Verbs|abmelden|to log out / deregister (sep.)|Vergiss nicht, dich abzumelden.
+Verbs|abnehmen|to lose weight / pick up (sep.)|Ich möchte fünf Kilo abnehmen.
+Verbs|absagen|to cancel (sep.)|Leider muss ich den Termin absagen.
+Verbs|abschalten|to switch off (sep.)|Schalte bitte das Handy ab.
+Verbs|abschließen|to lock / complete (sep.)|Vergiss nicht, die Tür abzuschließen.
+Verbs|abwaschen|to wash up (dishes) (sep.)|Nach dem Essen wasche ich ab.
+Verbs|achtgeben|to pay attention (sep.)|Gib im Straßenverkehr bitte acht!
+Verbs|akzeptieren|to accept|Wir akzeptieren nur Barzahlung.
+Verbs|anbieten|to offer (sep.)|Darf ich Ihnen einen Kaffee anbieten?
+Verbs|anbringen|to attach / mount (sep.)|Wir bringen ein Bild an der Wand an.
+Verbs|ändern|to change / alter|Kannst du den Termin ändern?
+Verbs|anerkennen|to recognize / acknowledge (sep.)|Die Firma erkennt meinen Abschluss an.
+Verbs|anfangen|to start / begin (sep.)|Der Kurs fängt um neun Uhr an.
+Verbs|anfassen|to touch (sep.)|Bitte das Bild nicht anfassen!
+Verbs|angreifen|to attack (sep.)|Der Hund greift den Mann an.
+Verbs|anhören|to listen to (sep.)|Ich höre mir gern Podcasts an.
+Verbs|anklicken|to click (sep.)|Klicke auf den blauen Link.
+Verbs|anlegen|to put on / invest (sep.)|Bitte legen Sie den Sicherheitsgurt an.
+Verbs|anmachen|to turn on (sep.)|Mach bitte das Licht an.
+Verbs|anmelden|to register (sep.)|Ich melde mich für die Prüfung an.
+Verbs|annehmen|to accept / assume (sep.)|Er nimmt das Angebot gern an.
+Verbs|anrufen|to call (phone)|Ich rufe dich an.
+Verbs|anschauen|to look at / watch (sep.)|Wir schauen uns heute einen Film an.
+Verbs|anschließen|to connect / plug in (sep.)|Ich schließe das Kabel an.
+Verbs|ansehen|to view / watch (sep.)|Sieh dir dieses Foto an!
+Verbs|ansprechen|to address / talk to (sep.)|Er hat mich auf der Straße angesprochen.
+Verbs|antreten|to start / take up (sep.)|Er tritt seine neue Stelle im Mai an.
+Verbs|antworten|to answer|Bitte antworten Sie.
+Verbs|anwenden|to apply / use (sep.)|Du kannst diese Regel hier anwenden.
+Verbs|anziehen|to attract / put on (sep.)|Im Winter ziehe ich einen warmen Mantel an.
+Verbs|sich anziehen|to get dressed|Zieh dich schnell an!
+Verbs|anzünden|to light (sep.)|Wir zünden eine Kerze an.
+Verbs|aufbauen|to build up / assemble (sep.)|Wir bauen den neuen Schrank auf.
+Verbs|auffallen|to stand out / notice (sep.)|Mir ist der Fehler sofort aufgefallen.
+Verbs|auffordern|to ask / urge (sep.)|Der Lehrer fordert uns zum Lesen auf.
+Verbs|aufgeben|to give up / send (sep.)|Gib niemals auf!
+Verbs|aufhängen|to hang up (sep.)|Ich hänge die nasse Wäsche auf.
+Verbs|aufheben|to pick up / keep (sep.)|Heb bitte die Quittung auf.
+Verbs|aufhören|to stop / finish (sep.)|Der Regen hört endlich auf.
+Verbs|aufklären|to clarify / solve (sep.)|Wir müssen dieses Problem aufklären.
+Verbs|aufladen|to charge (battery) (sep.)|Ich muss mein Handy aufladen.
+Verbs|auflösen|to dissolve / resolve (sep.)|Der Zucker löst sich im Tee auf.
+Verbs|aufmachen|to open (sep.)|Machst du bitte die Tür auf?
+Verbs|aufnehmen|to record / take in (sep.)|Ich nehme die Nachricht auf.
+Verbs|aufpassen|to pay attention / watch out (sep.)|Pass bitte im Unterricht gut auf!
+Verbs|aufräumen|to tidy up (sep.)|Ich räume mein Zimmer auf.
+Verbs|aufregen|to upset / get excited (sep.)|Reg dich nicht so auf!
+Verbs|aufschreiben|to write down (sep.)|Ich schreibe mir das Wort auf.
+Verbs|aufstehen|to get up (sep.)|Ich stehe jeden Tag um sieben Uhr auf.
+Verbs|auftreten|to appear / perform (sep.)|Die Band tritt heute Abend auf.
+Verbs|aufwachen|to wake up (sep.)|Ich wache oft vor dem Wecker auf.
+Verbs|ausdenken|to think up / invent (sep.)|Sie denkt sich eine tolle Geschichte aus.
+Verbs|ausdrucken|to print out (sep.)|Ich drucke die Fahrkarte aus.
+Verbs|ausfallen|to be canceled / fail (sep.)|Der Unterricht fällt heute aus.
+Verbs|ausfüllen|to fill out (sep.)|Bitte füllen Sie dieses Formular aus.
+Verbs|ausgeben|to spend (money) (sep.)|Ich gebe nicht viel Geld aus.
+Verbs|ausgehen|to go out (sep.)|Heute Abend gehen wir essen aus.
+Verbs|aushalten|to endure / bear (sep.)|Die Hitze ist kaum auszuhalten.
+Verbs|auskennen|to know one’s way around (sep.)|Kennst du dich hier gut aus?
+Verbs|ausleihen|to borrow / lend (sep.)|Kann ich mir dein Buch ausleihen?
+Verbs|ausmachen|to turn off (sep.)|Mach bitte den Fernseher aus.
+Verbs|auspacken|to unpack (sep.)|Ich packe meinen Koffer aus.
+Verbs|ausprobieren|to try out (sep.)|Ich probiere das neue Rezept aus.
+Verbs|ausreichen|to suffice / be enough (sep.)|Das Geld reicht für den Urlaub aus.
+Verbs|ausruhen|to rest (sep.)|Am Sonntag ruhe ich mich aus.
+Verbs|ausschalten|to switch off (sep.)|Schalte bitte das Licht aus.
+Verbs|ausschließen|to exclude / rule out (sep.)|Wir können das nicht ausschließen.
+Verbs|aussehen|to look / appear (sep.)|Du siehst heute sehr müde aus.
+Verbs|aussprechen|to pronounce (sep.)|Wie spricht man dieses Wort aus?
+Verbs|aussteigen|to get off (sep.)|Ich steige an der nächsten Haltestelle aus.
+Verbs|ausstellen|to exhibit / issue (sep.)|Die Behörde stellt den Pass aus.
+Verbs|auswählen|to select / choose (sep.)|Wählen Sie eine Sprache aus.
+Verbs|ausziehen|to move out / take off (sep.)|Er zieht nächste Woche aus.
+Verbs|backen|to bake|Meine Oma backt Kuchen.
+Verbs|beachten|to notice / observe|Bitte beachten Sie die Regeln.
+Verbs|beantragen|to apply for|Ich muss ein neues Visum beantragen.
+Verbs|beantworten|to answer (a question)|Ich beantworte deine E-Mail morgen.
+Verbs|sich bedanken|to say thank you|Ich bedanke mich für die Hilfe.
+Verbs|bedeuten|to mean|Was bedeutet dieses Wort?
+Verbs|bedienen|to serve / operate|Der Kellner bedient uns freundlich.
+Verbs|sich beeilen|to hurry|Beeil dich, der Bus kommt gleich!
+Verbs|befinden|to be located (sich befinden)|Die Bank befindet sich dort.
+Verbs|befreien|to free / exempt|Sie wurde von der Gebühr befreit.
+Verbs|begegnen|to meet / encounter|Ich bin ihm gestern begegnet.
+Verbs|beginnen|to begin|Der Kurs beginnt nächste Woche.
+Verbs|begleiten|to accompany|Darf ich dich zum Bahnhof begleiten?
+Verbs|begrüßen|to greet / welcome|Der Chef begrüßt die neuen Kunden.
+Verbs|behalten|to keep|Du kannst das Buch gern behalten.
+Verbs|behandeln|to treat|Der Arzt behandelt die Wunde.
+Verbs|behaupten|to claim / assert|Er behauptet, dass es stimmt.
+Verbs|beibringen|to teach (sep.)|Kannst du mir das beibringen?
+Verbs|beitragen|to contribute (sep.)|Jeder trägt etwas zum Projekt bei.
+Verbs|beklagen|to complain (sich beklagen)|Sie beklagt sich über den Lärm.
+Verbs|bekommen|to receive / get|Ich habe ein Geschenk bekommen.
+Verbs|belasten|to burden / strain|Der Stress belastet ihn sehr.
+Verbs|belegen|to prove / take (a course)|Ich belege einen Deutschkurs.
+Verbs|beleidigen|to insult|Ich wollte dich nicht beleidigen.
+Verbs|bemerken|to notice|Ich habe den Fehler sofort bemerkt.
+Verbs|benennen|to name|Wie benennen wir diese Datei?
+Verbs|benutzen|to use|Ich benutze diese App jeden Tag.
+Verbs|beobachten|to observe / watch|Wir beobachten die Vögel im Park.
+Verbs|beraten|to advise|Der Mitarbeiter berät uns gut.
+Verbs|berechnen|to calculate / charge|Die Firma berechnet zehn Euro extra.
+Verbs|bereiten|to prepare / cause|Die Aufgabe bereitet mir Freude.
+Verbs|berichten|to report|Die Nachrichten berichten über das Wetter.
+Verbs|beschäftigen|to employ / occupy (sich beschäftigen)|Ich beschäftige mich mit deutscher Grammatik.
+Verbs|beschließen|to decide / resolve|Wir haben beschlossen zu bleiben.
+Verbs|beschreiben|to describe|Können Sie das Bild kurz beschreiben?
+Verbs|sich beschweren|to complain|Er beschwert sich über den Lärm.
+Verbs|besitzen|to own / possess|Er besitzt ein kleines Auto.
+Verbs|bestätigen|to confirm|Bitte bestätigen Sie den Termin.
+Verbs|bestehen|to pass (an exam)|Ich will die A1-Prüfung bestehen!
+Verbs|bestellen|to order|Ich bestelle eine Pizza.
+Verbs|besuchen|to visit|Am Wochenende besuchen wir Freunde.
+Verbs|betrachten|to look at / consider|Wir betrachten das Problem genau.
+Verbs|betreffen|to concern / affect|Das betrifft uns alle.
+Verbs|betreiben|to operate / pursue|Sie betreibt viel Sport.
+Verbs|beweisen|to prove|Kannst du das beweisen?
+Verbs|bewerben|to apply (sich bewerben)|Ich bewerbe mich um ein Stipendium.
+Verbs|bezahlen|to pay|Ich bezahle mit Karte.
+Verbs|beziehen|to refer to / obtain (sich beziehen)|Die Frage bezieht sich auf den Text.
+Verbs|bilden|to form / educate|Bilden Sie bitte einen Satz.
+Verbs|bitten|to ask / request|Darf ich Sie um Hilfe bitten?
+Verbs|bleiben|to stay|Ich bleibe hier.
+Verbs|blühen|to bloom / blossom|Die Blumen blühen im Garten.
+Verbs|braten|to fry / roast|Ich brate die Kartoffeln in Öl.
+Verbs|brauchen|to need|Ich brauche Hilfe.
+Verbs|brechen|to break|Er hat sich das Bein gebrochen.
+Verbs|brennen|to burn|Die Kerze brennt auf dem Tisch.
+Verbs|bringen|to bring|Kannst du mir das Buch bringen?
+Verbs|buchen|to book|Wir buchen ein Hotel.
+Verbs|buchstabieren|to spell|Können Sie Ihren Namen buchstabieren?
+Verbs|bügeln|to iron|Ich muss noch mein Hemd bügeln.
+Verbs|danken|to thank|Ich danke dir für deine Hilfe.
+Verbs|darstellen|to depict / represent (sep.)|Das Bild stellt einen Park dar.
+Verbs|dauern|to last / take (time)|Der Weg dauert nur zehn Minuten.
+Verbs|decken|to cover / set (a table)|Ich decke den Tisch für das Abendessen.
+Verbs|demonstrieren|to demonstrate|Viele Menschen demonstrieren auf dem Platz.
+Verbs|denken|to think|Ich denke an dich.
+Verbs|dienen|to serve|Das Messer dient zum Schneiden.
+Verbs|diskutieren|to discuss|Wir diskutieren über das Thema.
+Verbs|drehen|to turn / film|Dreh den Schlüssel nach rechts.
+Verbs|drohen|to threaten|Es droht ein schweres Gewitter.
+Verbs|drucken|to print|Ich muss das Ticket noch drucken.
+Verbs|drücken|to push / press|Drücken Sie den grünen Knopf.
+Verbs|duften|to smell nice / be fragrant|Der Kaffee duftet wunderbar.
+Verbs|durchführen|to carry out / conduct (sep.)|Wir führen eine Umfrage durch.
+Verbs|durchsuchen|to search through|Er durchsucht seine Tasche.
+Verbs|dürfen|may / to be allowed to|Darf ich hier sitzen?
+Verbs|sich duschen|to take a shower|Ich dusche mich jeden Morgen.
+Verbs|eilen|to hurry / rush|Wir müssen zum Bahnhof eilen.
+Verbs|einfallen|to occur to / come to mind (sep.)|Mir fällt das Wort gerade nicht ein.
+Verbs|einkaufen|to shop (sep.)|Wir kaufen am Samstag zusammen ein.
+Verbs|einladen|to invite (sep.)|Ich lade meine Freunde zum Essen ein.
+Verbs|einpacken|to pack / wrap (sep.)|Ich packe die Geschenke ein.
+Verbs|einschalten|to switch on (sep.)|Schalte bitte den Fernseher ein.
+Verbs|einschlafen|to fall asleep (sep.)|Ich bin gestern schnell eingeschlafen.
+Verbs|einsteigen|to get on / board (sep.)|Wir steigen am Bahnhof in den Zug ein.
+Verbs|einziehen|to move in (sep.)|Wir ziehen nächsten Monat ein.
+Verbs|empfehlen|to recommend|Können Sie ein Restaurant empfehlen?
+Verbs|enden|to end|Die Vorlesung endet um zwölf Uhr.
+Verbs|entscheiden|to decide|Wir müssen uns heute entscheiden.
+Verbs|sich entschuldigen|to apologize|Ich möchte mich entschuldigen.
+Verbs|entwickeln|to develop|Die Firma entwickelt eine neue App.
+Verbs|erhalten|to receive / preserve|Sie erhalten eine Bestätigung per E-Mail.
+Verbs|erinnern|to remind / remember|Das erinnert mich an meinen Urlaub.
+Verbs|sich erinnern|to remember|Erinnerst du dich an mich?
+Verbs|erkennen|to recognize|Ich habe dich sofort erkannt.
+Verbs|erklären|to explain|Kannst du das bitte erklären?
+Verbs|erlauben|to allow / permit|Mein Chef erlaubt Homeoffice.
+Verbs|erleben|to experience|Wir haben viel Schönes erlebt.
+Verbs|erledigen|to take care of / finish|Ich muss noch Einkäufe erledigen.
+Verbs|ermöglichen|to enable / make possible|Die App ermöglicht schnelles Lernen.
+Verbs|ernennen|to appoint / name|Er wurde zum Leiter ernannt.
+Verbs|eröffnen|to open / launch|Morgen eröffnet ein neues Café.
+Verbs|erraten|to guess|Kannst du die richtige Antwort erraten?
+Verbs|erreichen|to reach|Wie kann ich Sie erreichen?
+Verbs|erscheinen|to appear / be published|Das Buch erscheint im Herbst.
+Verbs|ersetzen|to replace|Wir müssen die alte Lampe ersetzen.
+Verbs|erstellen|to create / draw up|Ich erstelle eine neue Tabelle.
+Verbs|erwarten|to expect|Ich erwarte heute einen Anruf.
+Verbs|erweitern|to expand / extend|Ich möchte meinen Wortschatz erweitern.
+Verbs|erzählen|to tell (a story)|Erzähl mir von deinem Wochenende!
+Verbs|erzeugen|to produce / generate|Solaranlagen erzeugen grünen Strom.
+Verbs|erziehen|to raise / educate|Die Eltern erziehen ihre Kinder gut.
+Verbs|fahren|to drive / go (by vehicle)|Wir fahren nach Berlin.
+Verbs|fallen|to fall|Das Glas ist auf den Boden gefallen.
+Verbs|fehlen|to be missing / lack|Mir fehlt noch ein Wort im Satz.
+Verbs|feiern|to celebrate|Wir feiern heute seinen Geburtstag.
+Verbs|fernsehen|to watch TV (sep.)|Abends sehe ich gern fern.
+Verbs|feststellen|to notice / determine (sep.)|Ich habe einen Fehler festgestellt.
+Verbs|finden|to find|Ich finde den Schlüssel nicht.
+Verbs|fliegen|to fly|Wir fliegen nächste Woche nach München.
+Verbs|folgen|to follow|Bitte folgen Sie dem Schild.
+Verbs|fordern|to demand / require|Der Kurs fordert viel Übung.
+Verbs|fördern|to promote / support|Lesen fördert die Konzentration.
+Verbs|fortsetzen|to continue (sep.)|Wir setzen das Gespräch morgen fort.
+Verbs|fotografieren|to take photos|Ich fotografiere gern Gebäude.
+Verbs|fragen|to ask|Ich frage den Lehrer.
+Verbs|sich freuen|to be happy / look forward to|Ich freue mich auf das Wochenende.
+Verbs|frieren|to freeze / be cold|Ich friere ohne meine Jacke.
+Verbs|frühstücken|to have breakfast|Ich frühstücke jeden Tag um sieben Uhr.
+Verbs|fühlen|to feel|Wie fühlst du dich heute?
+Verbs|sich fühlen|to feel|Wie fühlst du dich heute?
+Verbs|führen|to lead / guide|Der Weg führt direkt zum Bahnhof.
+Verbs|füllen|to fill|Ich fülle die Flasche mit Wasser.
+Verbs|funktionieren|to work / function|Mein Laptop funktioniert wieder.
+Verbs|füttern|to feed|Er füttert die Katze morgens.
+Verbs|garantieren|to guarantee|Niemand kann das sicher garantieren.
+Verbs|geben|to give|Gib mir das Buch.
+Verbs|gefallen|to please / like|Die neue Wohnung gefällt mir sehr.
+Verbs|gegangen|gone (Partizip II)|Ich bin gestern ins Kino gegangen.
+Verbs|gegessen|eaten (Partizip II)|Hast du schon gegessen?
+Verbs|gehen|to go|Ich gehe nach Hause.
+Verbs|gehören|to belong to|Gehört dieser Stift dir?
+Verbs|gekommen|come (Partizip II)|Sie ist pünktlich gekommen.
+Verbs|gelesen|read (Partizip II)|Hast du das Buch gelesen?
+Verbs|gelingen|to succeed|Das Essen ist dir gut gelungen!
+Verbs|genießen|to enjoy|Ich genieße das schöne Wetter.
+Verbs|geraten|to get into|Wir sind in einen Stau geraten.
+Verbs|geschehen|to happen / occur|Was ist hier geschehen?
+Verbs|geschlafen|slept (Partizip II)|Ich habe gut geschlafen.
+Verbs|geschrieben|written (Partizip II)|Ich habe dir eine E-Mail geschrieben.
+Verbs|gesehen|seen (Partizip II)|Ich habe ihn heute gesehen.
+Verbs|gestalten|to design / shape|Er gestaltet seine Freizeit aktiv.
+Verbs|gestehen|to confess / admit|Ich muss gestehen, dass ich müde bin.
+Verbs|getroffen|met (Partizip II)|Wir haben uns im Café getroffen.
+Verbs|getrunken|drunk (Partizip II)|Ich habe einen Kaffee getrunken.
+Verbs|gewinnen|to win|Unsere Mannschaft will gewinnen.
+Verbs|gewöhnen|to get used to (sich gewöhnen)|Ich gewöhne mich an das kalte Wetter.
+Verbs|gießen|to water / pour|Vergiss nicht, die Blumen zu gießen.
+Verbs|glänzen|to shine / gleam|Die Sonne glänzt auf dem Wasser.
+Verbs|glauben|to believe / think|Ich glaube, das ist richtig.
+Verbs|gratulieren|to congratulate|Ich gratuliere dir zum Geburtstag!
+Verbs|grillen|to barbecue / grill|Im Sommer grillen wir oft im Park.
+Verbs|gründen|to found / establish|Sie gründet eine eigene Firma.
+Verbs|grüßen|to greet|Grüß deine Eltern von mir!
+Verbs|halten|to hold / stop|Der Bus hält hier.
+Verbs|handeln|to act / trade / be about|Der Film handelt von einer Reise.
+Verbs|hängen|to hang|Das Bild hängt an der Wand.
+Verbs|hassen|to hate|Ich hasse Regenwetter.
+Verbs|heilen|to heal|Die Wunde heilt sehr schnell.
+Verbs|heiraten|to marry|Meine Schwester heiratet im Juni.
+Verbs|heißen|to be called|Wie heißen Sie?
+Verbs|helfen|to help|Kannst du mir helfen?
+Verbs|herstellen|to manufacture (sep.)|Die Fabrik stellt Fahrräder her.
+Verbs|hinsetzen|to sit down (sep.)|Ich setze mich kurz hin.
+Verbs|hinweisen|to point out (sep.)|Ich weise auf den Fehler hin.
+Verbs|hoffen|to hope|Ich hoffe, du kommst bald.
+Verbs|holen|to fetch / get|Ich hole schnell Wasser.
+Verbs|hören|to hear|Hörst du das?
+Verbs|informieren|to inform|Bitte informiere mich rechtzeitig.
+Verbs|interessieren|to interest (sich interessieren)|Ich interessiere mich für Musik.
+Verbs|investieren|to invest|Er investiert viel Zeit ins Lernen.
+Verbs|kämpfen|to fight / struggle|Die Mannschaft kämpft bis zum Schluss.
+Verbs|kennen|to know (a person)|Ich kenne ihn.
+Verbs|kennenlernen|to get to know (sep.)|Ich möchte neue Leute kennenlernen.
+Verbs|klingeln|to ring|Das Telefon klingelt schon wieder.
+Verbs|klopfen|to knock|Jemand klopft an die Tür.
+Verbs|knicken|to fold / bend|Bitte das Papier nicht knicken.
+Verbs|kommen|to come|Woher kommst du?
+Verbs|können|can / to be able to|Ich kann schwimmen.
+Verbs|kontrollieren|to check / inspect|Der Lehrer kontrolliert die Aufgaben.
+Verbs|konzentrieren|to concentrate (sich konzentrieren)|Ich kann mich hier gut konzentrieren.
+Verbs|kopieren|to copy|Bitte kopieren Sie dieses Blatt zweimal.
+Verbs|korrigieren|to correct|Der Lehrer korrigiert unsere Texte.
+Verbs|kosten|to cost|Was kostet das?
+Verbs|kündigen|to quit / give notice|Ich möchte meinen Vertrag kündigen.
+Verbs|lächeln|to smile|Sie lächelt freundlich.
+Verbs|lachen|to laugh|Alle lachen über den Witz.
+Verbs|landen|to land|Das Flugzeug landet um zehn Uhr.
+Verbs|laufen|to run / walk|Er läuft jeden Morgen im Park.
+Verbs|leben|to live|Er lebt seit zwei Jahren in Berlin.
+Verbs|legen|to lay / put (flat)|Ich lege das Handy auf den Tisch.
+Verbs|lesen|to read|Ich lese ein Buch.
+Verbs|lieben|to love|Ich liebe meine Familie.
+Verbs|liegen|to lie / be located|Das Buch liegt auf dem Tisch.
+Verbs|löschen|to delete|Ich habe das Foto versehentlich gelöscht.
+Verbs|lösen|to solve|Wir lösen das Problem.
+Verbs|losgehen|to start / set off (sep.)|Wann gehen wir los?
+Verbs|machen|to do / make|Was machst du?
+Verbs|meinen|to mean / think|Was meinst du?
+Verbs|merken|to notice|Ich merke den Fehler sofort.
+Verbs|messen|to measure|Ich messe das Zimmer.
+Verbs|mieten|to rent|Wir mieten eine kleine Wohnung.
+Verbs|mitbringen|to bring along (sep.)|Bringst du etwas zu essen mit?
+Verbs|mitkommen|to come along (sep.)|Kommst du heute Abend mit?
+Verbs|mitmachen|to participate / join in (sep.)|Machst du beim Spiel mit?
+Verbs|mitnehmen|to take along (sep.)|Nimmst du deinen Regenschirm mit?
+Verbs|möchten|would like to|Ich möchte einen Kaffee.
+Verbs|mögen|to like|Ich mag italienisches Essen.
+Verbs|müssen|must / have to|Ich muss arbeiten.
+Verbs|nachdenken|to think over / reflect (sep.)|Ich muss darüber noch nachdenken.
+Verbs|nehmen|to take|Ich nehme den Bus.
+Verbs|nennen|to name / call|Wie nennt man das auf Deutsch?
+Verbs|öffnen|to open|Bitte öffnen Sie die Tür.
+Verbs|packen|to pack|Ich packe meinen Koffer.
+Verbs|parken|to park|Hier darf man nicht parken.
+Verbs|passieren|to happen|Was ist gestern passiert?
+Verbs|probieren|to try / taste|Probieren Sie den Kuchen.
+Verbs|produzieren|to produce|Deutschland produziert viele Autos.
+Verbs|putzen|to clean|Am Samstag putze ich die Wohnung.
+Verbs|raten|to guess / advise|Rate mal, wer da ist!
+Verbs|rauchen|to smoke|Hier darf man nicht rauchen.
+Verbs|reiten|to ride (a horse)|Sie reitet jeden Sonntag.
+Verbs|reparieren|to repair / fix|Mein Bruder kann das Fahrrad reparieren.
+Verbs|reservieren|to reserve|Ich möchte einen Tisch reservieren.
+Verbs|riechen|to smell|Die Suppe riecht gut.
+Verbs|rufen|to call / shout|Die Mutter ruft die Kinder.
+Verbs|sagen|to say|Was sagst du?
+Verbs|schaffen|to manage / accomplish|Du schaffst das!
+Verbs|schauen|to look|Schau mal, das Foto!
+Verbs|schenken|to give (as a gift)|Ich schenke meiner Mutter Blumen.
+Verbs|schicken|to send|Ich schicke dir den Link.
+Verbs|schlafen|to sleep|Ich schlafe acht Stunden.
+Verbs|schlagen|to hit|Er schlägt den Ball.
+Verbs|schließen|to close|Ich schließe das Fenster.
+Verbs|schmecken|to taste|Das Essen schmeckt gut.
+Verbs|schneiden|to cut|Ich schneide das Brot.
+Verbs|schreiben|to write|Ich schreibe eine E-Mail.
+Verbs|sehen|to see|Ich sehe einen Vogel.
+Verbs|sich setzen|to sit down|Bitte setzen Sie sich.
+Verbs|singen|to sing|Er singt unter der Dusche.
+Verbs|sitzen|to sit|Ich sitze am Fenster.
+Verbs|sollen|should / to be supposed to|Du sollst mehr schlafen.
+Verbs|sorgen|to care (for)|Ich sorge für meine Eltern.
+Verbs|sparen|to save (money)|Ich spare Geld für den Urlaub.
+Verbs|speichern|to save (a file)|Vergiss nicht, die Datei zu speichern!
+Verbs|spielen|to play|Die Kinder spielen.
+Verbs|springen|to jump|Das Kind springt ins Wasser.
+Verbs|starten|to start / take off|Das Flugzeug startet um zehn Uhr.
+Verbs|stattfinden|to take place (sep.)|Das Treffen findet im Raum B statt.
+Verbs|stehen|to stand|Das Auto steht vor dem Haus.
+Verbs|stellen|to put (upright)|Stell die Flasche auf den Tisch.
+Verbs|sterben|to die|Die Pflanze stirbt ohne Wasser.
+Verbs|stoppen|to stop|Der Bus stoppt an der Ampel.
+Verbs|stören|to disturb / bother|Stört es dich, wenn ich das Fenster öffne?
+Verbs|streiten|to argue|Die Kinder streiten oft.
+Verbs|suchen|to look for|Ich suche meine Tasche.
+Verbs|tanzen|to dance|Wir tanzen gern zusammen.
+Verbs|teilen|to share|Wir teilen die Pizza.
+Verbs|teilnehmen|to take part (sep.)|Ich nehme an einem Workshop teil.
+Verbs|telefonieren|to phone|Ich telefoniere mit meiner Mutter.
+Verbs|testen|to test|Wir testen das neue Handy.
+Verbs|tragen|to carry / wear|Er trägt eine blaue Jacke.
+Verbs|träumen|to dream|Ich träume von einem Urlaub.
+Verbs|sich treffen|to meet up|Wir treffen uns um sechs Uhr.
+Verbs|trennen|to separate|Man muss den Müll trennen.
+Verbs|tun|to do|Was soll ich tun?
+Verbs|üben|to practise|Ich übe jeden Tag Deutsch.
+Verbs|überlegen|to think over|Ich muss kurz überlegen.
+Verbs|übersetzen|to translate|Kannst du das ins Englische übersetzen?
+Verbs|umsteigen|to change (trains) (sep.)|In Köln müssen Sie umsteigen.
+Verbs|umziehen|to move house (sep.)|Wir ziehen nächsten Monat um.
+Verbs|sich unterhalten|to chat / converse|Wir unterhalten uns oft.
+Verbs|unterrichten|to teach|Sie unterrichtet Englisch.
+Verbs|unterscheiden|to distinguish|Man kann die Zwillinge kaum unterscheiden.
+Verbs|unterschreiben|to sign|Bitte unterschreiben Sie hier.
+Verbs|unterstützen|to support|Meine Familie unterstützt mich immer.
+Verbs|untersuchen|to examine / inspect|Der Arzt untersucht mein Ohr.
+Verbs|verändern|to change|Der Umzug hat mein Leben verändert.
+Verbs|verbessern|to improve|Ich will mein Deutsch verbessern.
+Verbs|verbieten|to forbid|Rauchen ist hier verboten.
+Verbs|verdienen|to earn|Er verdient gut.
+Verbs|vereinbaren|to arrange / make (appt.)|Ich möchte einen Termin vereinbaren.
+Verbs|vergessen|to forget|Ich habe es vergessen.
+Verbs|vergleichen|to compare|Ich vergleiche die Preise online.
+Verbs|verkaufen|to sell|Er verkauft sein Auto.
+Verbs|verlassen|to leave|Er verlässt das Haus um sieben Uhr.
+Verbs|verlieren|to lose|Ich habe meinen Schlüssel verloren.
+Verbs|vermissen|to miss|Ich vermisse meine Familie.
+Verbs|verpassen|to miss (bus/train)|Ich habe den Zug verpasst.
+Verbs|verreisen|to go away (on a trip)|Wir verreisen im Sommer.
+Verbs|verschieben|to postpone|Können wir den Termin verschieben?
+Verbs|versprechen|to promise|Ich verspreche es dir.
+Verbs|verstecken|to hide|Ich verstecke das Geschenk im Schrank.
+Verbs|versuchen|to try|Ich versuche es noch einmal.
+Verbs|vorbereiten|to prepare (sep.)|Ich bereite mich auf die Prüfung vor.
+Verbs|vorschlagen|to suggest (sep.)|Ich schlage einen Spaziergang vor.
+Verbs|vorstellen|to introduce (sep.)|Darf ich mich kurz vorstellen?
+Verbs|wachsen|to grow|Die Kinder wachsen schnell.
+Verbs|wählen|to choose / dial / vote|Bitte wählen Sie eine Nummer.
+Verbs|warten|to wait|Ich warte auf dich.
+Verbs|waschen|to wash|Ich wasche meine Hände.
+Verbs|weggehen|to go away / leave (sep.)|Ich gehe heute Abend weg.
+Verbs|wehtun|to hurt (sep.)|Mein Rücken tut weh.
+Verbs|weinen|to cry|Warum weint das Baby?
+Verbs|weitergehen|to continue / move on (sep.)|Der Kurs geht am Montag weiter.
+Verbs|werden|to become / will|Ich werde müde.
+Verbs|werfen|to throw|Wirf den Ball zu mir!
+Verbs|wiederholen|to repeat|Bitte wiederholen Sie den Satz.
+Verbs|wiegen|to weigh|Das Paket wiegt zwei Kilo.
+Verbs|wissen|to know (a fact)|Ich weiß es nicht.
+Verbs|wollen|to want|Ich will Deutsch lernen.
+Verbs|wünschen|to wish|Ich wünsche dir viel Glück.
+Verbs|zahlen|to pay|Ich zahle mit Karte.
+Verbs|zählen|to count|Kannst du bis zehn zählen?
+Verbs|zeigen|to show|Kannst du mir den Weg zeigen?
+Verbs|ziehen|to pull / move|Bitte an der Tür ziehen.
+Verbs|zuhören|to listen (sep.)|Hör bitte gut zu!
+Verbs|zumachen|to close (sep.)|Mach bitte die Tür zu.
+Verbs|zurückfahren|to drive/go back (sep.)|Wir fahren am Sonntag zurück.
+Verbs|zurückgeben|to give back / return (sep.)|Wann gibst du mir das Buch zurück?
+Verbs|zurückkehren|to return (sep.)|Er kehrt im Mai nach Hause zurück.
+Verbs|zurückkommen|to come back (sep.)|Wann kommst du zurück?
+Verbs|zusammenarbeiten|to collaborate (sep.)|Wir arbeiten sehr gut zusammen.
+Adjectives|abhängig|dependent|Das Ergebnis ist vom Wetter abhängig.
+Adjectives|absolut|absolute|Das ist absolut richtig.
+Adjectives|ähnlich|similar|Die beiden Wörter sind sehr ähnlich.
+Adjectives|aktuell|current / up-to-date|Hast du die aktuellen Nachrichten gehört?
+Adjectives|allgemein|general|Das ist eine allgemeine Regel.
+Adjectives|alt|old|Das Haus ist alt.
+Adjectives|angenehm|pleasant|Es ist heute ein angenehmer Tag.
+Adjectives|anstrengend|exhausting / tiring|Der Umzug war sehr anstrengend.
+Adjectives|arbeitslos|unemployed|Er ist seit zwei Monaten arbeitslos.
+Adjectives|aufgeregt|excited / nervous|Vor der Reise bin ich aufgeregt.
+Adjectives|aufmerksam|attentive|Die Studenten sind sehr aufmerksam.
+Adjectives|ausführlich|detailed|Danke für die ausführliche Antwort.
+Adjectives|ausgezeichnet|excellent|Das Essen war ausgezeichnet!
+Adjectives|automatisch|automatic|Die Tür öffnet automatisch.
+Adjectives|bedeutend|significant / important|Das ist ein bedeutender Schritt.
+Adjectives|begeistert|enthusiastic|Ich bin von der App begeistert.
+Adjectives|behilflich|helpful|Kann ich Ihnen behilflich sein?
+Adjectives|beide|both|Beide Bücher sind sehr gut.
+Adjectives|bekannt|well-known / famous|Das Restaurant ist hier sehr bekannt.
+Adjectives|bekanntlich|as is known|Bekanntlich ist Übung der beste Lehrer.
+Adjectives|beliebt|popular|Diese App ist sehr beliebt.
+Adjectives|bequem|comfortable|Der Stuhl ist sehr bequem.
+Adjectives|bereit|ready|Bist du bereit zu gehen?
+Adjectives|bereitwillig|willingly|Er hat uns bereitwillig geholfen.
+Adjectives|berufstätig|employed / working|Beide Eltern sind berufstätig.
+Adjectives|berühmt|famous|Berlin ist eine berühmte Stadt.
+Adjectives|besetzt|occupied / busy|Der Platz ist leider besetzt.
+Adjectives|besorgt|worried|Meine Mutter ist etwas besorgt.
+Adjectives|besser|better|Heute geht es mir besser.
+Adjectives|billig|cheap|Das Brot ist billig.
+Adjectives|bitter|bitter|Schwarzer Kaffee ist manchmal bitter.
+Adjectives|blau|blue|Der Himmel ist blau.
+Adjectives|böse|angry / evil|Sei nicht böse!
+Adjectives|braun|brown|Der Hund ist braun.
+Adjectives|breit|wide|Die Straße ist sehr breit.
+Adjectives|bunt|colourful|Das Kleid ist sehr bunt.
+Adjectives|dankbar|grateful|Ich bin für deine Hilfe sehr dankbar.
+Adjectives|deutlich|clear / distinct|Bitte sprechen Sie deutlich.
+Adjectives|dick|thick / fat|Ich lese ein dickes Buch.
+Adjectives|direkt|direct(ly)|Der Zug fährt direkt nach München.
+Adjectives|doppelt|double|Das ist doppelt so teuer.
+Adjectives|dringend|urgent|Ich muss dringend mit dir sprechen.
+Adjectives|dumm|stupid|Das war ein dummer Fehler.
+Adjectives|dunkel|dark|Im Winter wird es früh dunkel.
+Adjectives|dünn|thin|Die Jacke ist zu dünn für den Winter.
+Adjectives|durstig|thirsty|Bist du durstig?
+Adjectives|echt|real / genuine|Das ist echtes Leder.
+Adjectives|ehrlich|honest|Sei bitte ehrlich zu mir.
+Adjectives|eigene|own|Ich habe mein eigenes Zimmer.
+Adjectives|eilig|hurried|Ich habe es eilig.
+Adjectives|einfach|simple / easy|Die Erklärung ist sehr einfach.
+Adjectives|einmalig|unique / one-time|Das ist ein einmaliges Angebot.
+Adjectives|einsam|lonely|Manchmal fühlt sie sich einsam.
+Adjectives|einzeln|single / individual|Wir bezahlen einzeln.
+Adjectives|elektrisch|electric|Das ist ein elektrisches Auto.
+Adjectives|empfindlich|sensitive|Meine Haut ist sehr empfindlich.
+Adjectives|eng|narrow / tight|Die Hose ist mir zu eng.
+Adjectives|entscheidend|decisive|Das war der entscheidende Moment.
+Adjectives|entspannt|relaxed|Im Urlaub bin ich immer entspannt.
+Adjectives|erfolgreich|successful|Das Projekt war sehr erfolgreich.
+Adjectives|ernst|serious|Das ist eine ernste Situation.
+Adjectives|ernsthaft|serious|Er meint es wirklich ernsthaft.
+Adjectives|erstaunlich|amazing / astonishing|Dein Deutsch ist erstaunlich gut!
+Adjectives|fachlich|professional / technical|Sie hat viel fachliches Wissen.
+Adjectives|falsch|wrong / false|Die Telefonnummer ist falsch.
+Adjectives|faul|lazy|Am Sonntag bin ich gern etwas faul.
+Adjectives|fern|distant|Das ist ein fernes Land.
+Adjectives|fertig|finished / done|Ich bin mit der Arbeit fertig.
+Adjectives|fest|firm / solid|Das Seil ist fest gebunden.
+Adjectives|feucht|damp / humid|Die Luft ist heute sehr feucht.
+Adjectives|flach|flat / shallow|Das Wasser am Strand ist flach.
+Adjectives|fleißig|hardworking|Sie lernt jeden Tag sehr fleißig.
+Adjectives|frei|free / vacant|Ist dieser Platz noch frei?
+Adjectives|freiwillig|voluntary|Er arbeitet freiwillig im Tierheim.
+Adjectives|fremd|foreign / strange|In einer fremden Stadt ist eine Karte nützlich.
+Adjectives|freundlich|friendly|Die Verkäuferin ist freundlich.
+Adjectives|frisch|fresh|Ich kaufe jeden Tag frisches Obst.
+Adjectives|froh|glad / happy|Ich bin froh, dass du da bist.
+Adjectives|gebildet|educated|Sie ist eine sehr gebildete Frau.
+Adjectives|geduldig|patient|Der Lehrer ist sehr geduldig.
+Adjectives|geeignet|suitable|Dieser Film ist für Kinder geeignet.
+Adjectives|gefährlich|dangerous|Die Straße ist nachts gefährlich.
+Adjectives|geheim|secret|Das ist eine geheime Information.
+Adjectives|gelb|yellow|Die Banane ist gelb.
+Adjectives|gemeinsam|common / joint|Wir haben ein gemeinsames Ziel.
+Adjectives|gemütlich|cozy / comfortable|Das Café ist sehr gemütlich.
+Adjectives|genügend|sufficient / enough|Wir haben genügend Essen für alle.
+Adjectives|gerecht|fair / just|Das ist eine gerechte Entscheidung.
+Adjectives|gering|low / small|Das Risiko ist sehr gering.
+Adjectives|geschäftlich|business (adj.)|Ich bin geschäftlich in Berlin.
+Adjectives|geschickt|skillful / clever|Er ist handwerklich sehr geschickt.
+Adjectives|gesetzlich|legal / statutory|Das ist gesetzlich vorgeschrieben.
+Adjectives|gestresst|stressed|Ich bin heute sehr gestresst.
+Adjectives|gewöhnlich|ordinary / usual|Das ist ein gewöhnlicher Tag.
+Adjectives|glänzend|shiny / brilliant|Deine Schuhe sind ganz glänzend.
+Adjectives|glatt|smooth / slippery|Vorsicht, der Boden ist glatt!
+Adjectives|glücklich|happy|Wir sind glücklich.
+Adjectives|grau|grey|Der Himmel ist heute grau.
+Adjectives|groß|big / tall|Die Stadt ist groß.
+Adjectives|großzügig|generous|Mein Onkel ist sehr großzügig.
+Adjectives|grün|green|Das Gras ist grün.
+Adjectives|gründlich|thorough|Mach bitte eine gründliche Reinigung.
+Adjectives|günstig|affordable / favorable|Das Hotel ist sehr günstig.
+Adjectives|gut|good|Das Essen ist gut.
+Adjectives|haltbar|durable / long-lasting|Diese Milch ist lange haltbar.
+Adjectives|hart|hard|Das Brot ist schon ganz hart.
+Adjectives|hässlich|ugly|Das Haus ist hässlich.
+Adjectives|häufig|frequent|Das ist ein häufiger Fehler.
+Adjectives|heftig|violent / intense|Es gibt einen heftigen Regen.
+Adjectives|heimlich|secret|Das war ein heimliches Treffen.
+Adjectives|heiß|hot|Das Wasser ist zu heiß.
+Adjectives|hell|bright / light|Mein Zimmer ist sehr hell.
+Adjectives|herrlich|wonderful|Das Wetter ist herrlich.
+Adjectives|herzlich|warm / cordial|Herzlichen Glückwunsch!
+Adjectives|hilfreich|helpful|Deine Tipps sind sehr hilfreich.
+Adjectives|hoch|high|Der Berg ist sehr hoch.
+Adjectives|höflich|polite|Es ist wichtig, höflich zu sein.
+Adjectives|hübsch|pretty|Das ist ein hübsches Kleid.
+Adjectives|hungrig|hungry|Ich bin sehr hungrig.
+Adjectives|identisch|identical|Die beiden Texte sind identisch.
+Adjectives|illegal|illegal|Das ist hier illegal.
+Adjectives|indirekt|indirect|Das war eine indirekte Antwort.
+Adjectives|inhaltlich|in terms of content|Inhaltlich ist der Text super.
+Adjectives|intensiv|intensive|Ich mache einen Intensivkurs.
+Adjectives|interessant|interesting|Das Buch ist sehr interessant.
+Adjectives|international|international|Es ist ein internationaler Kurs.
+Adjectives|jährlich|annual / yearly|Wir zahlen eine jährliche Gebühr.
+Adjectives|jung|young|Mein Bruder ist noch sehr jung.
+Adjectives|kalt|cold|Heute ist es kalt.
+Adjectives|kaputt|broken|Mein Handy ist kaputt.
+Adjectives|klar|clear|Alles ist mir klar.
+Adjectives|klein|small|Mein Zimmer ist klein.
+Adjectives|klug|clever|Das Mädchen ist sehr klug.
+Adjectives|komisch|strange / funny|Das ist wirklich komisch.
+Adjectives|kompliziert|complicated|Das Formular ist kompliziert.
+Adjectives|kostenlos|free (of charge)|Der Kurs ist kostenlos.
+Adjectives|kräftig|strong / hearty|Er ist groß und kräftig.
+Adjectives|künstlich|artificial|Es hat einen künstlichen Geschmack.
+Adjectives|kurz|short|Das war ein kurzer Film.
+Adjectives|lang|long|Die Schlange an der Kasse ist lang.
+Adjectives|langweilig|boring|Der Film war langweilig.
+Adjectives|laut|loud / noisy|Die Musik ist zu laut.
+Adjectives|lebendig|alive / lively|Die Stadt ist abends sehr lebendig.
+Adjectives|leer|empty|Die Flasche ist leer.
+Adjectives|leicht|easy / light|Die Aufgabe ist leicht.
+Adjectives|leise|quiet|Bitte seid leise!
+Adjectives|lieb|dear / kind|Meine Oma ist sehr lieb.
+Adjectives|lila|purple|Die Blume ist lila.
+Adjectives|locker|relaxed / loose|Der Lehrer ist sehr locker.
+Adjectives|lokal|local|Wir kaufen lokales Gemüse.
+Adjectives|lustig|funny|Die Geschichte ist sehr lustig.
+Adjectives|modern|modern|Das Büro ist sehr modern.
+Adjectives|möglich|possible|Ist das morgen möglich?
+Adjectives|müde|tired|Ich bin müde.
+Adjectives|mutig|brave|Das Mädchen ist mutig.
+Adjectives|nah|near / close|Der Bahnhof ist ganz nah.
+Adjectives|nass|wet|Meine Schuhe sind nass.
+Adjectives|nervös|nervous|Vor der Prüfung bin ich nervös.
+Adjectives|nett|nice / kind|Dein Kollege ist wirklich nett.
+Adjectives|neu|new|Ich habe ein neues Handy.
+Adjectives|neugierig|curious|Die Kinder sind neugierig.
+Adjectives|niedrig|low|Die Preise sind hier niedrig.
+Adjectives|nötig|necessary|Das ist nicht nötig.
+Adjectives|nützlich|useful|Das Wörterbuch ist sehr nützlich.
+Adjectives|offen|open|Das Geschäft ist offen.
+Adjectives|öffentlich|public|Ich benutze öffentliche Verkehrsmittel.
+Adjectives|orange (colour)|orange|Die Wand ist orange.
+Adjectives|ordentlich|tidy|Sein Zimmer ist ordentlich.
+Adjectives|perfekt|perfect|Das Ergebnis ist perfekt.
+Adjectives|persönlich|personal(ly)|Ich möchte persönlich mit dir sprechen.
+Adjectives|praktisch|practical / handy|Ein Rucksack ist auf Reisen praktisch.
+Adjectives|privat|private|Das ist eine private Nummer.
+Adjectives|pünktlich|punctual / on time|Der Zug ist selten pünktlich.
+Adjectives|realistisch|realistic|Das ist ein realistischer Plan.
+Adjectives|regelmäßig|regular|Ich lerne regelmäßig jeden Morgen.
+Adjectives|reich|rich|Er ist sehr reich.
+Adjectives|reif|ripe / mature|Die Bananen sind schon reif.
+Adjectives|rein|pure / clean|Das ist reine Baumwolle.
+Adjectives|richtig|correct / right|Deine Antwort ist richtig.
+Adjectives|riesig|huge / enormous|Die Bibliothek ist riesig.
+Adjectives|rosa|pink|Sie trägt ein rosa Kleid.
+Adjectives|rot|red|Die Rose ist rot.
+Adjectives|ruhig|calm / quiet|Heute ist es hier sehr ruhig.
+Adjectives|sachlich|objective / factual|Bitte bleiben Sie sachlich.
+Adjectives|salzig|salty|Die Suppe ist zu salzig.
+Adjectives|sämtlich|all / entire|Sämtliche Unterlagen liegen bereit.
+Adjectives|satt|full (after eating)|Danke, ich bin satt.
+Adjectives|sauber|clean|Die Küche ist sauber.
+Adjectives|sauer|sour|Die Zitrone ist sauer.
+Adjectives|scharf|spicy / sharp|Das indische Essen ist scharf.
+Adjectives|schlank|slim|Sie ist schlank.
+Adjectives|schlecht|bad|Das Wetter ist schlecht.
+Adjectives|schmal|narrow|Die Straße ist sehr schmal.
+Adjectives|schmutzig|dirty|Die Schuhe sind schmutzig.
+Adjectives|schön|beautiful|Es ist ein schöner Tag.
+Adjectives|schrecklich|terrible|Das Wetter ist schrecklich.
+Adjectives|schwach|weak|Ich fühle mich heute schwach.
+Adjectives|schwarz|black|Meine Tasche ist schwarz.
+Adjectives|schwer|heavy / difficult|Die Prüfung ist schwer.
+Adjectives|schwierig|difficult|Die Aufgabe ist etwas schwierig.
+Adjectives|selbstständig|independent|Er arbeitet selbstständig als Designer.
+Adjectives|selten|rare|Das ist ein seltenes Wort.
+Adjectives|sensibel|sensitive|Sie reagiert sehr sensibel auf Kälte.
+Adjectives|sicher|safe / sure|Bist du sicher?
+Adjectives|sicherlich|certainly|Du wirst das sicherlich schaffen.
+Adjectives|sinnvoll|meaningful / sensible|Diese Übung ist sehr sinnvoll.
+Adjectives|sorgfältig|careful / thorough|Bitte arbeite sehr sorgfältig.
+Adjectives|spannend|exciting / thrilling|Der Film war bis zum Ende spannend.
+Adjectives|sparsam|thrifty / economical|Mein neues Auto ist sehr sparsam.
+Adjectives|spontan|spontaneous|Das war eine spontane Entscheidung.
+Adjectives|sportlich|sporty|Er ist sehr sportlich.
+Adjectives|stabil|stable|Das Internet ist heute endlich stabil.
+Adjectives|stark|strong|Ich brauche einen starken Kaffee.
+Adjectives|streng|strict|Unser Lehrer ist nett, aber streng.
+Adjectives|stressig|stressful|Meine Woche war sehr stressig.
+Adjectives|stumm|mute / silent|Mein Handy ist auf stumm gestellt.
+Adjectives|super|great|Das Essen ist super!
+Adjectives|süß|sweet|Der Kuchen ist sehr süß.
+Adjectives|sympathisch|likeable / nice|Dein Bruder ist mir sehr sympathisch.
+Adjectives|tätig|active / working|Sie ist als Ärztin tätig.
+Adjectives|teuer|expensive|Das ist zu teuer.
+Adjectives|tief|deep|Der See ist hier sehr tief.
+Adjectives|tot|dead|Die Pflanze ist tot.
+Adjectives|traditionell|traditional|Ich probiere gern traditionelles Essen.
+Adjectives|traurig|sad|Warum bist du traurig?
+Adjectives|typisch|typical|Das ist typisch für das Wetter hier.
+Adjectives|überrascht|surprised|Ich bin sehr überrascht.
+Adjectives|üblich|usual / customary|Das ist hier so üblich.
+Adjectives|übrig|left over|Ist noch Kuchen übrig?
+Adjectives|umfangreich|extensive / comprehensive|Der Bericht ist sehr umfangreich.
+Adjectives|unangenehm|unpleasant|Die Kälte ist heute sehr unangenehm.
+Adjectives|unbedingt|absolutely / definitely|Du musst diesen Film unbedingt sehen.
+Adjectives|unbekannt|unknown|Der Autor ist mir unbekannt.
+Adjectives|unbequem|uncomfortable|Das Bett im Hotel war unbequem.
+Adjectives|undeutlich|unclear / indistinct|Deine Schrift ist etwas undeutlich.
+Adjectives|unfreundlich|unfriendly|Der Kellner war leider unfreundlich.
+Adjectives|ungewöhnlich|unusual|Es ist ungewöhnlich warm für Dezember.
+Adjectives|unglaublich|unbelievable / incredible|Das Ergebnis ist unglaublich gut!
+Adjectives|unglücklich|unhappy|Er ist unglücklich.
+Adjectives|unmöglich|impossible|Ohne Lernen ist es fast unmöglich.
+Adjectives|unsicher|unsure / unsafe|Ich bin mir noch etwas unsicher.
+Adjectives|verantwortlich|responsible|Wer ist für das Projekt verantwortlich?
+Adjectives|verboten|forbidden|Rauchen ist hier verboten.
+Adjectives|verfügbar|available|Ist das Zimmer morgen noch verfügbar?
+Adjectives|vernünftig|reasonable / sensible|Das klingt nach einer vernünftigen Idee.
+Adjectives|verrückt|crazy|Das ist eine verrückte Geschichte.
+Adjectives|verschieden|different / various|Es gibt verschiedene Möglichkeiten.
+Adjectives|verständnisvoll|understanding|Mein Chef ist sehr verständnisvoll.
+Adjectives|vertraut|familiar|Die Stimme klingt mir sehr vertraut.
+Adjectives|voll|full|Der Bus ist voll.
+Adjectives|vorsichtig|careful|Fahr bitte vorsichtig!
+Adjectives|wach|awake|Ich bin schon wach.
+Adjectives|warm|warm|Das Wasser ist warm.
+Adjectives|weich|soft|Das Kissen ist sehr weich.
+Adjectives|weiß|white|Der Schnee ist weiß.
+Adjectives|weit|far / wide|Der Bahnhof ist nicht weit.
+Adjectives|wertvoll|valuable|Die Uhr ist sehr wertvoll.
+Adjectives|wichtig|important|Pünktlichkeit ist in Deutschland wichtig.
+Adjectives|wunderbar|wonderful|Das ist ein wunderbarer Tag.
+Adjectives|wütend|angry|Er ist heute wütend.
+Adjectives|zufrieden|satisfied / happy|Ich bin mit dem Kurs zufrieden.
+Adjectives|zuständig|responsible / in charge|Dafür bin ich nicht zuständig.
